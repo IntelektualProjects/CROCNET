@@ -1,0 +1,19 @@
+catch { setDesignMode -bottomRoutingLayer METAL2 }
+catch { setDesignMode -powerEffort none }
+catch { setDesignMode -process 180 }
+catch { setAnalysisMode -analysisType single }
+catch { setAnalysisMode -asyncChecks noAsync }
+catch { setOptMode -leakageToDynamicRatio 1 }
+catch { setOptMode -spatialPowerDriven false }
+catch { setExtractRCMode  -layerIndependent 1 -engine preRoute -total_c_th 5 -relative_c_th 0.03 -coupling_c_th 3 }
+catch { setPlaceMode -place_global_reorder_scan false }
+catch { setIlmMode -keepHighFanoutPorts true -keepLoopBack false -keepInstInSdc false -keepFlatten true }
+catch { setDelayCalMode -engine aae }
+catch { setImportMode -discardFloatingVNets false }
+catch { setImportMode -keepEmptyModule true }
+catch { setFPlanMode -cellsForExtraSites {} }
+catch { setFPlanMode -defaultTechSite core7T }
+catch { setFPlanMode -extraSites {} }
+catch { setFPlanMode -maxIoHeight false }
+catch { setFPlanMode -place_check_ignore_fixed_cell_list {} }
+catch { setFPlanMode -powerRailLayer {} }

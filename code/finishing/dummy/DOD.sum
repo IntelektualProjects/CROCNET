@@ -1,0 +1,472 @@
+
+
+==================================================================================
+=== CALIBRE::DRC-H SUMMARY REPORT
+===
+Execution Date/Time:       Fri Dec 11 03:51:40 2026
+Calibre Version:           v2022.3_33.19    Tue Sep 6 12:10:05 PDT 2022
+Rule File Pathname:        Dummy_OD_PO_Calibre_0.18um.215_2a
+Rule File Title:           
+Layout System:             GDS
+Layout Path(s):            ../sealring/chip_sr.gds
+Layout Primary Cell:       chip_sr
+Current Directory:         /home/jmsuarez/finaltest2/finalproject-IntelektualProjects-main/code/finishing/dummy
+User Name:                 jmsuarez
+Maximum Results/RuleCheck: ALL
+Maximum Result Vertices:   4096
+DRC Results Database:      DOD.gds (GDS w/LIBNAME drc.db)
+Layout Depth:              ALL
+Text Depth:                PRIMARY
+Summary Report File:       DOD.sum (REPLACE)
+Geometry Flagging:         ACUTE = NO  SKEW = NO  ANGLED = NO  OFFGRID = NO
+                           NONSIMPLE POLYGON = NO  NONSIMPLE PATH = NO
+Excluded Cells:           
+CheckText Mapping:         COMMENT TEXT + RULE FILE INFORMATION
+Layers:                    MEMORY-BASED
+Keep Empty Checks:         NO
+----------------------------------------------------------------------------------
+--- RUNTIME WARNINGS
+---
+Layer 3 contains unmapped objects and is the source layer of LAYER MAP == 3 DATATYPE == 7.
+Layer 3 contains unmapped objects and is the source layer of LAYER MAP == 3 DATATYPE == 1.
+Layer 13 contains unmapped objects and is the source layer of LAYER MAP == 13 DATATYPE == 1.
+Layer 16 contains unmapped objects and is the source layer of LAYER MAP == 16 DATATYPE == 1.
+Layer 16 contains unmapped objects and is the source layer of LAYER MAP == 16 DATATYPE == 2.
+Layer 18 contains unmapped objects and is the source layer of LAYER MAP == 18 DATATYPE == 1.
+Layer 18 contains unmapped objects and is the source layer of LAYER MAP == 18 DATATYPE == 2.
+Layer 28 contains unmapped objects and is the source layer of LAYER MAP == 28 DATATYPE == 1.
+Layer 28 contains unmapped objects and is the source layer of LAYER MAP == 28 DATATYPE == 2.
+Layer 31 contains unmapped objects and is the source layer of LAYER MAP == 31 DATATYPE == 1.
+Layer 31 contains unmapped objects and is the source layer of LAYER MAP == 31 DATATYPE == 2.
+Layer 33 contains unmapped objects and is the source layer of LAYER MAP == 33 DATATYPE == 1.
+Layer 33 contains unmapped objects and is the source layer of LAYER MAP == 33 DATATYPE == 2.
+Layer 38 contains unmapped objects and is the source layer of LAYER MAP == 38 DATATYPE == 1.
+Layer 38 contains unmapped objects and is the source layer of LAYER MAP == 38 DATATYPE == 2.
+RuleCheck DummyRule.ChipWindow output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.NWELi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.DIFFi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.EODi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.DOD output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.ODBLK output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.PDIFFi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.NDIFFi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.OD2i output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.POLYi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.DPO output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.POBLK output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.PPi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.NPi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.prBoundary output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.FLASH output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.HVNWi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.HVOXi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.HVDMYi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.NLVTi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.HVSHNi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.BIAS25VNDMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.HV60DMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.CTMDMYUD output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.RFDUMMYUD output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.DTi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.DTBLK output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.NLD output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.SOILDi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.SOIBTi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.SOIDRNi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.SOILGi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.SOI1Gi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.HVD_Ni output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.HVS_Ni output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.HV_PBi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.HVD2_Ni output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.HVD_ND6i output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.CB2i output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.RVi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.APi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.PM1i output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.PM2i output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.CU_PPI_10UM output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.CU_PPI_4UM output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.BJTDUMMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.DIODUMMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.RPDUMMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.COi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M1i output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.VIA1i output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M2i output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.VIA2i output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M3i output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.VIA3i output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M4i output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.VIA4i output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M5i output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.VIA5i output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M6i output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M1_PIN_TEXT output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M2_PIN_TEXT output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M3_PIN_TEXT output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M4_PIN_TEXT output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M5_PIN_TEXT output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M6_PIN_TEXT output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.VIADi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.MDi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.CBi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.CBDi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.UBMi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.PPIi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.RPOi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.NTNi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.PLMIDEi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.DNWi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.VTMPi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.VTMNi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.PV_P output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.PV_N output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.HRIi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M1DMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M2DMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M3DMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M4DMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M5DMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M6DMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.MDDMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M1SLOTi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M2SLOTi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M3SLOTi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M4SLOTi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M5SLOTi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.M6SLOTi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.MDSLOTi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.CTM1i output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.CTM2i output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.CTM3i output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.CTM4i output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.CTM5i output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.HOTWL output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.EXCLi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.DRCDMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.RWDMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.DPDMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.PLDMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.SDI output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.ESD1DMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.ESD2DMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.ESD3DMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.CTMDMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.RLPPDMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.DMN2V output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.DMP2V output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.VARDMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.PMDMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.FWi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.LMARK output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.LWI output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.WBDMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.ESDi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.ESDIMPi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.INDDMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.SEALRING output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.LOGO output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.LUPWDMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.VDDDMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.VSSDMY output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.TSVi output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.DM1EXCL output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.DM2EXCL output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.DM3EXCL output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.DM4EXCL output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.DM5EXCL output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.DM6EXCL output to GDSII results database DOD.gds with default layer 0, datatype 0.
+RuleCheck DummyRule.DMDEXCL output to GDSII results database DOD.gds with default layer 0, datatype 0.
+Layer frameL_DOD CREATED with an exclusive FLAT instantiation.
+Layer frameS_DOD CREATED with an exclusive FLAT instantiation.
+Layer frameL_DPO CREATED with an exclusive FLAT instantiation.
+Layer frameS_DPO CREATED with an exclusive FLAT instantiation.
+----------------------------------------------------------------------------------
+--- ORIGINAL LAYER STATISTICS
+---
+LAYER M1SLOTi ....... TOTAL Original Geometry Count = 0      (0)
+LAYER M1DMY ......... TOTAL Original Geometry Count = 0      (0)
+LAYER M1i ........... TOTAL Original Geometry Count = 71647  (4653297)
+LAYER M2SLOTi ....... TOTAL Original Geometry Count = 0      (0)
+LAYER M2DMY ......... TOTAL Original Geometry Count = 0      (0)
+LAYER M2i ........... TOTAL Original Geometry Count = 382052 (3410744)
+LAYER M3SLOTi ....... TOTAL Original Geometry Count = 0      (0)
+LAYER M3DMY ......... TOTAL Original Geometry Count = 0      (0)
+LAYER M3i ........... TOTAL Original Geometry Count = 256567 (2136640)
+LAYER M4SLOTi ....... TOTAL Original Geometry Count = 0      (0)
+LAYER M4DMY ......... TOTAL Original Geometry Count = 0      (0)
+LAYER M4i ........... TOTAL Original Geometry Count = 80567  (1294893)
+LAYER M5SLOTi ....... TOTAL Original Geometry Count = 0      (0)
+LAYER M5DMY ......... TOTAL Original Geometry Count = 0      (0)
+LAYER M5i ........... TOTAL Original Geometry Count = 8016   (44746)
+LAYER M6SLOTi ....... TOTAL Original Geometry Count = 0      (0)
+LAYER M6DMY ......... TOTAL Original Geometry Count = 0      (0)
+LAYER M6i ........... TOTAL Original Geometry Count = 7993   (26466)
+LAYER MDSLOTi ....... TOTAL Original Geometry Count = 0      (0)
+LAYER MDDMY ......... TOTAL Original Geometry Count = 0      (0)
+LAYER MDi ........... TOTAL Original Geometry Count = 0      (0)
+LAYER PDIFFi ........ TOTAL Original Geometry Count = 106    (1470996)
+LAYER NDIFFi ........ TOTAL Original Geometry Count = 78     (521169)
+LAYER DIFFi ......... TOTAL Original Geometry Count = 8640   (686058)
+LAYER POLYi ......... TOTAL Original Geometry Count = 1324   (584417)
+LAYER ODBLK ......... TOTAL Original Geometry Count = 0      (0)
+LAYER POBLK ......... TOTAL Original Geometry Count = 0      (0)
+LAYER NWELi ......... TOTAL Original Geometry Count = 247    (186085)
+LAYER FWi ........... TOTAL Original Geometry Count = 0      (0)
+LAYER HVSHNi ........ TOTAL Original Geometry Count = 0      (0)
+LAYER BIAS25VNDMY ... TOTAL Original Geometry Count = 0      (0)
+LAYER HVNWi ......... TOTAL Original Geometry Count = 0      (0)
+LAYER NLVTi ......... TOTAL Original Geometry Count = 0      (0)
+LAYER HV60DMY ....... TOTAL Original Geometry Count = 0      (0)
+LAYER HVDMYi ........ TOTAL Original Geometry Count = 0      (0)
+LAYER HVOXi ......... TOTAL Original Geometry Count = 0      (0)
+LAYER TSVi .......... TOTAL Original Geometry Count = 0      (0)
+LAYER DTi ........... TOTAL Original Geometry Count = 0      (0)
+LAYER LOGO .......... TOTAL Original Geometry Count = 0      (0)
+LAYER FLASH ......... TOTAL Original Geometry Count = 0      (0)
+LAYER BJTDUMMY ...... TOTAL Original Geometry Count = 0      (0)
+LAYER CTM2i ......... TOTAL Original Geometry Count = 0      (0)
+LAYER CTM3i ......... TOTAL Original Geometry Count = 0      (0)
+LAYER CTM4i ......... TOTAL Original Geometry Count = 0      (0)
+LAYER CTM5i ......... TOTAL Original Geometry Count = 0      (0)
+LAYER LMARK ......... TOTAL Original Geometry Count = 0      (0)
+LAYER RWDMY ......... TOTAL Original Geometry Count = 0      (0)
+LAYER INDDMY ........ TOTAL Original Geometry Count = 0      (0)
+LAYER DOD ........... TOTAL Original Geometry Count = 0      (0)
+LAYER DPO ........... TOTAL Original Geometry Count = 0      (0)
+LAYER ChipWindow .... TOTAL Original Geometry Count = 0      (0)
+LAYER EODi .......... TOTAL Original Geometry Count = 0      (0)
+LAYER OD2i .......... TOTAL Original Geometry Count = 41     (6249)
+LAYER PPi ........... TOTAL Original Geometry Count = 8258   (214776)
+LAYER NPi ........... TOTAL Original Geometry Count = 301    (204663)
+LAYER prBoundary .... TOTAL Original Geometry Count = 1      (1)
+LAYER CTMDMYUD ...... TOTAL Original Geometry Count = 0      (0)
+LAYER RFDUMMYUD ..... TOTAL Original Geometry Count = 0      (0)
+LAYER DTBLK ......... TOTAL Original Geometry Count = 0      (0)
+LAYER NLD ........... TOTAL Original Geometry Count = 0      (0)
+LAYER SOILDi ........ TOTAL Original Geometry Count = 0      (0)
+LAYER SOIBTi ........ TOTAL Original Geometry Count = 0      (0)
+LAYER SOIDRNi ....... TOTAL Original Geometry Count = 0      (0)
+LAYER SOILGi ........ TOTAL Original Geometry Count = 0      (0)
+LAYER SOI1Gi ........ TOTAL Original Geometry Count = 0      (0)
+LAYER HVD_Ni ........ TOTAL Original Geometry Count = 0      (0)
+LAYER HVS_Ni ........ TOTAL Original Geometry Count = 0      (0)
+LAYER HV_PBi ........ TOTAL Original Geometry Count = 0      (0)
+LAYER HVD2_Ni ....... TOTAL Original Geometry Count = 0      (0)
+LAYER HVD_ND6i ...... TOTAL Original Geometry Count = 0      (0)
+LAYER CB2i .......... TOTAL Original Geometry Count = 0      (0)
+LAYER RVi ........... TOTAL Original Geometry Count = 0      (0)
+LAYER APi ........... TOTAL Original Geometry Count = 0      (0)
+LAYER PM1i .......... TOTAL Original Geometry Count = 0      (0)
+LAYER PM2i .......... TOTAL Original Geometry Count = 0      (0)
+LAYER CU_PPI_10UM ... TOTAL Original Geometry Count = 0      (0)
+LAYER CU_PPI_4UM .... TOTAL Original Geometry Count = 0      (0)
+LAYER DIODUMMY ...... TOTAL Original Geometry Count = 11     (411)
+LAYER RPDUMMY ....... TOTAL Original Geometry Count = 12     (974)
+LAYER COi ........... TOTAL Original Geometry Count = 28289  (3465420)
+LAYER VIA1i ......... TOTAL Original Geometry Count = 16654  (1854133)
+LAYER VIA2i ......... TOTAL Original Geometry Count = 25381  (1390930)
+LAYER VIA3i ......... TOTAL Original Geometry Count = 17569  (2424197)
+LAYER VIA4i ......... TOTAL Original Geometry Count = 25891  (185097)
+LAYER VIA5i ......... TOTAL Original Geometry Count = 17013  (151277)
+LAYER M1_PIN_TEXT ... TOTAL Original Geometry Count = 0      (0)
+LAYER M2_PIN_TEXT ... TOTAL Original Geometry Count = 0      (0)
+LAYER M3_PIN_TEXT ... TOTAL Original Geometry Count = 0      (0)
+LAYER M4_PIN_TEXT ... TOTAL Original Geometry Count = 0      (0)
+LAYER M5_PIN_TEXT ... TOTAL Original Geometry Count = 0      (0)
+LAYER M6_PIN_TEXT ... TOTAL Original Geometry Count = 0      (0)
+LAYER VIADi ......... TOTAL Original Geometry Count = 0      (0)
+LAYER CBi ........... TOTAL Original Geometry Count = 7925   (7987)
+LAYER CBDi .......... TOTAL Original Geometry Count = 0      (0)
+LAYER UBMi .......... TOTAL Original Geometry Count = 0      (0)
+LAYER PPIi .......... TOTAL Original Geometry Count = 0      (0)
+LAYER RPOi .......... TOTAL Original Geometry Count = 7941   (10355)
+LAYER NTNi .......... TOTAL Original Geometry Count = 0      (0)
+LAYER PLMIDEi ....... TOTAL Original Geometry Count = 0      (0)
+LAYER DNWi .......... TOTAL Original Geometry Count = 0      (0)
+LAYER VTMPi ......... TOTAL Original Geometry Count = 0      (0)
+LAYER VTMNi ......... TOTAL Original Geometry Count = 0      (0)
+LAYER PV_P .......... TOTAL Original Geometry Count = 0      (0)
+LAYER PV_N .......... TOTAL Original Geometry Count = 0      (0)
+LAYER HRIi .......... TOTAL Original Geometry Count = 0      (0)
+LAYER CTM1i ......... TOTAL Original Geometry Count = 0      (0)
+LAYER HOTWL ......... TOTAL Original Geometry Count = 0      (0)
+LAYER EXCLi ......... TOTAL Original Geometry Count = 0      (0)
+LAYER DRCDMY ........ TOTAL Original Geometry Count = 0      (0)
+LAYER DPDMY ......... TOTAL Original Geometry Count = 0      (0)
+LAYER PLDMY ......... TOTAL Original Geometry Count = 0      (0)
+LAYER SDI ........... TOTAL Original Geometry Count = 2      (94)
+LAYER ESD1DMY ....... TOTAL Original Geometry Count = 0      (0)
+LAYER ESD2DMY ....... TOTAL Original Geometry Count = 2      (94)
+LAYER ESD3DMY ....... TOTAL Original Geometry Count = 1      (47)
+LAYER CTMDMY ........ TOTAL Original Geometry Count = 0      (0)
+LAYER RLPPDMY ....... TOTAL Original Geometry Count = 0      (0)
+LAYER DMN2V ......... TOTAL Original Geometry Count = 0      (0)
+LAYER DMP2V ......... TOTAL Original Geometry Count = 12     (974)
+LAYER VARDMY ........ TOTAL Original Geometry Count = 0      (0)
+LAYER PMDMY ......... TOTAL Original Geometry Count = 0      (0)
+LAYER LWI ........... TOTAL Original Geometry Count = 0      (0)
+LAYER WBDMY ......... TOTAL Original Geometry Count = 1      (63)
+LAYER ESDi .......... TOTAL Original Geometry Count = 0      (0)
+LAYER ESDIMPi ....... TOTAL Original Geometry Count = 0      (0)
+LAYER SEALRING ...... TOTAL Original Geometry Count = 7924   (7924)
+LAYER LUPWDMY ....... TOTAL Original Geometry Count = 0      (0)
+LAYER VDDDMY ........ TOTAL Original Geometry Count = 0      (0)
+LAYER VSSDMY ........ TOTAL Original Geometry Count = 0      (0)
+LAYER DM1EXCL ....... TOTAL Original Geometry Count = 0      (0)
+LAYER DM2EXCL ....... TOTAL Original Geometry Count = 0      (0)
+LAYER DM3EXCL ....... TOTAL Original Geometry Count = 0      (0)
+LAYER DM4EXCL ....... TOTAL Original Geometry Count = 0      (0)
+LAYER DM5EXCL ....... TOTAL Original Geometry Count = 0      (0)
+LAYER DM6EXCL ....... TOTAL Original Geometry Count = 0      (0)
+LAYER DMDEXCL ....... TOTAL Original Geometry Count = 0      (0)
+----------------------------------------------------------------------------------
+--- RULECHECK RESULTS STATISTICS
+---
+RULECHECK DummyRule.ChipWindow .... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.NWELi ......... TOTAL Result Count = 2     (2)
+RULECHECK DummyRule.DIFFi ......... TOTAL Result Count = 20    (20)
+RULECHECK DummyRule.EODi .......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.DOD ........... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.ODBLK ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.PDIFFi ........ TOTAL Result Count = 82    (82)
+RULECHECK DummyRule.NDIFFi ........ TOTAL Result Count = 52    (52)
+RULECHECK DummyRule.OD2i .......... TOTAL Result Count = 70    (70)
+RULECHECK DummyRule.POLYi ......... TOTAL Result Count = 371   (371)
+RULECHECK DummyRule.DPO ........... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.POBLK ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.PPi ........... TOTAL Result Count = 114   (922)
+RULECHECK DummyRule.NPi ........... TOTAL Result Count = 52    (52)
+RULECHECK DummyRule.prBoundary .... TOTAL Result Count = 120   (1046)
+RULECHECK DummyRule.FLASH ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.HVNWi ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.HVOXi ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.HVDMYi ........ TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.NLVTi ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.HVSHNi ........ TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.BIAS25VNDMY ... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.HV60DMY ....... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.CTMDMYUD ...... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.RFDUMMYUD ..... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.DTi ........... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.DTBLK ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.NLD ........... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.SOILDi ........ TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.SOIBTi ........ TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.SOIDRNi ....... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.SOILGi ........ TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.SOI1Gi ........ TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.HVD_Ni ........ TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.HVS_Ni ........ TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.HV_PBi ........ TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.HVD2_Ni ....... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.HVD_ND6i ...... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.CB2i .......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.RVi ........... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.APi ........... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.PM1i .......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.PM2i .......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.CU_PPI_10UM ... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.CU_PPI_4UM .... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.BJTDUMMY ...... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.DIODUMMY ...... TOTAL Result Count = 4     (4)
+RULECHECK DummyRule.RPDUMMY ....... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.COi ........... TOTAL Result Count = 17784 (17784)
+RULECHECK DummyRule.M1i ........... TOTAL Result Count = 864   (1294)
+RULECHECK DummyRule.VIA1i ......... TOTAL Result Count = 30192 (30192)
+RULECHECK DummyRule.M2i ........... TOTAL Result Count = 1064  (1494)
+RULECHECK DummyRule.VIA2i ......... TOTAL Result Count = 23356 (23356)
+RULECHECK DummyRule.M3i ........... TOTAL Result Count = 57    (115)
+RULECHECK DummyRule.VIA3i ......... TOTAL Result Count = 33320 (33320)
+RULECHECK DummyRule.M4i ........... TOTAL Result Count = 91    (149)
+RULECHECK DummyRule.VIA4i ......... TOTAL Result Count = 16056 (16056)
+RULECHECK DummyRule.M5i ........... TOTAL Result Count = 83    (83)
+RULECHECK DummyRule.VIA5i ......... TOTAL Result Count = 4039  (4039)
+RULECHECK DummyRule.M6i ........... TOTAL Result Count = 83    (83)
+RULECHECK DummyRule.M1_PIN_TEXT ... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.M2_PIN_TEXT ... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.M3_PIN_TEXT ... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.M4_PIN_TEXT ... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.M5_PIN_TEXT ... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.M6_PIN_TEXT ... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.VIADi ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.MDi ........... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.CBi ........... TOTAL Result Count = 20    (20)
+RULECHECK DummyRule.CBDi .......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.UBMi .......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.PPIi .......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.RPOi .......... TOTAL Result Count = 204   (204)
+RULECHECK DummyRule.NTNi .......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.PLMIDEi ....... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.DNWi .......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.VTMPi ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.VTMNi ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.PV_P .......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.PV_N .......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.HRIi .......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.M1DMY ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.M2DMY ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.M3DMY ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.M4DMY ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.M5DMY ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.M6DMY ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.MDDMY ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.M1SLOTi ....... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.M2SLOTi ....... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.M3SLOTi ....... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.M4SLOTi ....... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.M5SLOTi ....... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.M6SLOTi ....... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.MDSLOTi ....... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.CTM1i ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.CTM2i ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.CTM3i ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.CTM4i ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.CTM5i ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.HOTWL ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.EXCLi ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.DRCDMY ........ TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.RWDMY ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.DPDMY ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.PLDMY ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.SDI ........... TOTAL Result Count = 23    (23)
+RULECHECK DummyRule.ESD1DMY ....... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.ESD2DMY ....... TOTAL Result Count = 23    (23)
+RULECHECK DummyRule.ESD3DMY ....... TOTAL Result Count = 23    (23)
+RULECHECK DummyRule.CTMDMY ........ TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.RLPPDMY ....... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.DMN2V ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.DMP2V ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.VARDMY ........ TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.PMDMY ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.FWi ........... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.LMARK ......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.LWI ........... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.WBDMY ......... TOTAL Result Count = 31    (31)
+RULECHECK DummyRule.ESDi .......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.ESDIMPi ....... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.INDDMY ........ TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.SEALRING ...... TOTAL Result Count = 20    (20)
+RULECHECK DummyRule.LOGO .......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.LUPWDMY ....... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.VDDDMY ........ TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.VSSDMY ........ TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.TSVi .......... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.DM1EXCL ....... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.DM2EXCL ....... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.DM3EXCL ....... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.DM4EXCL ....... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.DM5EXCL ....... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.DM6EXCL ....... TOTAL Result Count = 0     (0)
+RULECHECK DummyRule.DMDEXCL ....... TOTAL Result Count = 0     (0)
+RULECHECK GEN_DOD ................. TOTAL Result Count = 5907  (5907)
+RULECHECK GEN_DPO ................. TOTAL Result Count = 11910 (11910)
+----------------------------------------------------------------------------------
+--- SUMMARY
+---
+TOTAL CPU Time:                  47
+TOTAL REAL Time:                 11
+TOTAL Original Layer Geometries: 980466 (24941177)
+TOTAL DRC RuleChecks Executed:   138
+TOTAL DRC Results Generated:     146037 (148747)

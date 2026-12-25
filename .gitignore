@@ -1,0 +1,13 @@
+*.vcd
+*.wlf
+svdb/
+*.gds
+*.oas
+*.spef
+*.sdf
+*netlist*
+*.db/
+*.dat
+*.log
+work/
+transcript

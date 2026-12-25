@@ -1,0 +1,215 @@
+# virtuoso
+#   CONT		drawing		15	0
+#   CONT		pin		15	1
+
+CONT		PIN				15		1
+CONT		LEFPIN			15		1
+CONT		FILL			15		0
+CONT		FILLOPC			15		0
+CONT		VIA				15		0
+CONT		VIAFILL			15		0
+CONT		VIAFILLOPC		15		0
+
+# virtuoso
+#   METAL1	drawing		16	0
+#   METAL1	dummy		16	1
+#   METAL1	slot		16	2
+#   METAL1	pin			40	0
+#   METAL1	BSL			16	100
+#   METAL1	BSD			16	101
+#   METAL1	BSP			40	100
+#   METAL1	HV60		16	200
+#   METAL1	boundary	151	0
+
+METAL1		NET				16		0
+METAL1		SPNET			16		0
+METAL1		PIN				40		0
+METAL1		LEFPIN			40		0
+METAL1		FILL			16		0
+METAL1		FILLOPC			16		0
+METAL1		VIA				16		0
+METAL1		VIAFILL			16		0
+METAL1		VIAFILLOPC		16		0
+METAL1		LEFOBS			16		0
+# NAME		METAL1/NET		40		0
+# NAME		METAL1/SPNET	40		0
+NAME		METAL1/PIN		40   	0
+NAME		METAL1/LEFPIN	40		0
+
+# virtuoso
+#   VIA12        drawing         17      0
+#   VIA12        pin             17      1
+#   VIA12        boundary        161     0
+
+VIA12		PIN				17		1
+VIA12		LEFPIN			17		1
+VIA12		FILL			17		0
+VIA12		FILLOPC			17		0
+VIA12		VIA				17		0
+VIA12		VIAFILL			17		0
+VIA12		VIAFILLOPC		17		0
+
+# virtuoso
+#   METAL2       drawing         18      0
+#   METAL2       pin             41      0
+#   METAL2       boundary        152     0
+#   METAL2       dummy           18      1
+#   METAL2       slot            18      2
+
+METAL2		NET				18		0
+METAL2		SPNET			18		0
+METAL2		PIN				41		0
+METAL2		LEFPIN			41		0
+METAL2		FILL			18		0
+METAL2		FILLOPC			18		0
+METAL2		VIA				18		0
+METAL2		VIAFILL			18		0
+METAL2		VIAFILLOPC		18		0
+METAL2		LEFOBS			18		0
+# NAME		METAL2/NET		41		0
+# NAME		METAL2/SPNET	41		0
+NAME		METAL2/PIN		41		0
+NAME		METAL2/LEFPIN	41		0
+
+# virtuoso
+#   VIA23        drawing         27      0
+#   VIA23        pin             27      1
+#   VIA23        boundary        162     0
+
+VIA23		PIN				27		1
+VIA23		LEFPIN			27		1
+VIA23		FILL			27		0
+VIA23		FILLOPC			27		0
+VIA23		VIA				27		0
+VIA23		VIAFILL			27		0
+VIA23		VIAFILLOPC		27		0
+
+# virtuoso
+#   METAL3       drawing         28      0
+#   METAL3       pin             42      0
+#   METAL3       boundary        153     0
+#   METAL3       dummy           28      1
+#   METAL3       slot            28      2
+
+METAL3		NET				28		0
+METAL3		SPNET			28		0
+METAL3		PIN				42		0
+METAL3		LEFPIN			42		0
+METAL3		FILL			28		0
+METAL3		FILLOPC			28		0
+METAL3		VIA				28		0
+METAL3		VIAFILL			28		0
+METAL3		VIAFILLOPC		28		0
+METAL3		LEFOBS			28		0
+# NAME		METAL3/NET		42		0
+# NAME		METAL3/SPNET	42		0
+NAME		METAL3/PIN		42		0
+NAME		METAL3/LEFPIN	42		0
+
+# virtuoso
+#   VIA34        drawing         29      0
+#   VIA34        pin             29      1
+#   VIA34        boundary        163     0
+
+VIA34		PIN				29		1
+VIA34		LEFPIN			29		1
+VIA34		FILL			20		0
+VIA34		FILLOPC			29		0
+VIA34		VIA				29		0
+VIA34		VIAFILL			29		0
+VIA34		VIAFILLOPC		29		0
+
+# virtuoso
+#   METAL4       drawing         31      0
+#   METAL4       pin             43      0
+#   METAL4       boundary        154     0
+#   METAL4       dummy           31      1
+#   METAL4       slot            31      2
+
+METAL4		NET				31		0
+METAL4		SPNET			31		0
+METAL4		PIN				43		0
+METAL4		LEFPIN			43		0
+METAL4		FILL			31		0
+METAL4		FILLOPC			31		0
+METAL4		VIA				31		0
+METAL4		VIAFILL			31		0
+METAL4		VIAFILLOPC		31		0
+METAL4		LEFOBS			31		0
+# NAME		METAL4/NET		43		0
+# NAME		METAL4/SPNET	43		0
+NAME		METAL4/PIN		43		0
+NAME		METAL4/LEFPIN	43		0
+
+# virtuoso
+#   VIA45        drawing         32      0
+#   VIA45        pin             32      1
+#   VIA45        boundary        164     0
+
+VIA45		PIN				32		1
+VIA45		LEFPIN			32		1
+VIA45		FILL			32		0
+VIA45		FILLOPC			32		0
+VIA45		VIA				32		0
+VIA45		VIAFILL			32		0
+VIA45		VIAFILLOPC		32		0
+
+# virtuoso
+#   METAL5       drawing         33      0
+#   METAL5       pin             44      0
+#   METAL5       boundary        155     0
+#   METAL5       dummy           33      1
+#   METAL5       slot            33      2
+
+METAL5		NET				33		0
+METAL5		SPNET			33		0
+METAL5		PIN				44		0
+METAL5		LEFPIN			44		0
+METAL5		FILL			33		0
+METAL5		FILLOPC			33		0
+METAL5		VIA				33		0
+METAL5		VIAFILL			33		0
+METAL5		VIAFILLOPC		33		0
+METAL5		LEFOBS			33		0
+# NAME		METAL5/NET		44		0
+# NAME		METAL5/SPNET	44		0
+NAME		METAL5/PIN		44		0
+NAME		METAL5/LEFPIN	44		0
+
+# virtuoso
+#   VIA56        drawing         39      0
+#   VIA56        boundary        165     0
+
+VIA56		PIN				39		1
+VIA56		LEFPIN			39		1
+VIA56		FILL			39		0
+VIA56		FILLOPC			39		0
+VIA56		VIA				39		0
+VIA56		VIAFILL			39		0
+VIA56		VIAFILLOPC		39		0
+
+# virtuoso
+#   METAL6       drawing         38      0
+#   METAL6       pin             45      0
+#   METAL6       boundary        156     0
+#   METAL6       dummy           38      1
+#   METAL6       slot            38      2
+
+METAL6		NET				38		0
+METAL6		SPNET			38		0
+METAL6		PIN				45		0
+METAL6		LEFPIN			45		0
+METAL6		FILL			38		0
+METAL6		FILLOPC			38		0
+METAL6		VIA				38		0
+METAL6		VIAFILL			38		0
+METAL6		VIAFILLOPC		38		0
+METAL6		LEFOBS			38		0
+# NAME		METAL6/NET		45		0
+# NAME		METAL6/SPNET	45		0
+NAME		METAL6/PIN		45		0
+NAME		METAL6/LEFPIN	45		0
+
+NAME		COMP			59		0
+COMP		ALL				59		0
+DIEAREA		ALL				62		0

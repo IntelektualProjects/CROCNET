@@ -1,0 +1,1 @@
+/home/jmsuarez/finaltest2/finalproject-IntelektualProjects-main/code/syn/syn_output/db/chip.default_emulate_constraint_mode.sdc

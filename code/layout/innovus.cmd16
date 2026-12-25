@@ -1,0 +1,36 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Fri Dec 11 03:29:21 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.19-s058_1 (64bit) 04/04/2024 09:59 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.19-s058_1 NR231113-0413/21_19-UB (database version 18.20.605) {superthreading v2.17}
+#@(#)CDS: AAE 21.19-s004 (64bit) 04/04/2024 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.19-s010_1 () Mar 27 2024 01:55:37 ( )
+#@(#)CDS: SYNTECH 21.19-s002_1 () Sep  6 2023 22:17:00 ( )
+#@(#)CDS: CPE v21.19-s026
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s966 (64bit) Wed Mar 8 10:22:20 PST 2023 (Linux 3.10.0-693.el7.x86_64)
+
+#@ source run_lvsprep.tcl
+#@ Begin verbose source (pre): source run_lvsprep.tcl
+if {![info exists ::env(STD_CELL_SPI)] } {...}
+if {![info exists ::env(IO_CELL_SPI)] } {...}
+read_db out/final_route.db
+write_netlist \
+        -exclude_leaf_cells \
+	-phys \
+	-flatten_bus \
+	-exclude_insts_of_cells {TAPCELLBWP7T FILL64BWP7T FILL32BWP7T FILL16BWP7T FILL8BWP7T FILL4BWP7T FILL2BWP7T FILL1BWP7T PFILLER20 PFILLER10 PFILLER5 PFILLER1 PFILLER05 PFILLER0005 PCORNER PAD50LAU_TRL} \
+	./out/lvs_source_netlist.v
+v2lvs -log ./reports/v2lvs.log \
+	-v ./out/lvs_source_netlist.v \
+    -lsp [getenv STD_CELL_SPI] \
+	-s [getenv STD_CELL_SPI] \
+    -lsp [getenv IO_CELL_SPI] \
+	-s [getenv IO_CELL_SPI] \
+	-s0 VSS \
+	-s1 VDD \
+	-o ./out/lvs_source_netlist.spi
+exit

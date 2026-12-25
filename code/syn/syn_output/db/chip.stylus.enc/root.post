@@ -1,0 +1,12 @@
+::db::check_and_set_root_attr design_bottom_routing_layer METAL2
+::db::check_and_set_root_attr design_power_effort none
+::db::check_and_set_root_attr extract_rc_coupling_cap_threshold 3.0
+::db::check_and_set_root_attr extract_rc_layer_independent 1
+::db::check_and_set_root_attr extract_rc_relative_cap_threshold 0.03
+::db::check_and_set_root_attr extract_rc_total_cap_threshold 5.0
+::db::check_and_set_root_attr floorplan_default_tech_site core7T
+::db::check_and_set_root_attr floorplan_max_io_height false
+::db::check_and_set_root_attr opt_leakage_to_dynamic_ratio 1.0
+::db::check_and_set_root_attr opt_spatial_power_driven false
+::db::check_and_set_root_attr place_global_reorder_scan false
+::db::check_and_set_root_attr write_def_stream_check_uncolored false

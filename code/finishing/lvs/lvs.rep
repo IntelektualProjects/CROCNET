@@ -1,0 +1,1770 @@
+
+
+
+                  ##################################################
+                  ##                                              ##
+                  ##         C A L I B R E    S Y S T E M         ##
+                  ##                                              ##
+                  ##             L V S   R E P O R T              ##
+                  ##                                              ##
+                  ##################################################
+
+
+
+REPORT FILE NAME:         lvs.rep
+LAYOUT NAME:              layout_netlist.spi ('chip')
+SOURCE NAME:              ../../layout/out/lvs_source_netlist.spi ('chip')
+RULE FILE:                calibre.lvs
+CREATION TIME:            Fri Dec 11 03:54:57 2026
+CURRENT DIRECTORY:        /home/jmsuarez/finaltest2/finalproject-IntelektualProjects-main/code/finishing/lvs
+USER NAME:                jmsuarez
+CALIBRE VERSION:          v2022.3_33.19    Tue Sep 6 12:10:05 PDT 2022
+
+
+
+                               OVERALL COMPARISON RESULTS
+
+
+
+                         #       ###################       _   _   
+                        #        #                 #       *   *   
+                   #   #         #     CORRECT     #         |     
+                    # #          #                 #       \___/  
+                     #           ###################               
+
+
+  Warning:  Components with non-identical power or ground pins.
+  Warning:  Unbalanced smashed mosfets were matched.
+  Warning:  Ambiguity points were found and resolved arbitrarily.
+
+
+**************************************************************************************************************
+                                      CELL  SUMMARY
+**************************************************************************************************************
+
+  Result         Layout                        Source
+  -----------    -----------                   --------------
+  CORRECT        chip                          chip
+
+
+
+**************************************************************************************************************
+                                      LVS PARAMETERS
+**************************************************************************************************************
+
+
+o LVS Setup:
+
+   // LVS COMPONENT TYPE PROPERTY
+   // LVS COMPONENT SUBTYPE PROPERTY
+   // LVS PIN NAME PROPERTY
+   LVS POWER NAME                         "VDD" "VDDPST" "POC" "AVD33" "AVD33B" "AVD33G" "AVD33R" "AVD33WELL" "AVDD" "AVDDB"
+                                          "AVDDBG" "AVDDG" "AVDDR" "AVDWELL" "DVDD" "TAVD33" "TAVD33PST" "TAVDD" "TAVDDPST" "VD33"
+                                          "VD33WELL" "VDD5V" "VDDG" "VDDM" "VDDSA" "VDWELL"
+   LVS GROUND NAME                        "VSS" "VSSPST" "AGND" "AVS33" "AVS33B" "AVS33G" "AVS33R" "AVS33SUB" "AVSS" "AVSSB"
+                                          "AVSSBG" "AVSSG" "AVSSR" "AVSSUB" "DVSS" "GND" "TAVSS" "TAVSSPST" "VS33" "VS33SUB" "VSSG"
+                                          "VSSM" "VSSUB"
+   LVS CELL SUPPLY                        NO
+   LVS RECOGNIZE GATES                    NONE
+   // LVS HCELL REPORT
+   LVS IGNORE PORTS                       NO
+   LVS CHECK PORT NAMES                   YES
+   LVS IGNORE TRIVIAL NAMED PORTS         NO
+   LVS BUILTIN DEVICE PIN SWAP            YES
+   LVS ALL CAPACITOR PINS SWAPPABLE       YES
+   LVS DISCARD PINS BY DEVICE             NO
+   LVS SOFT SUBSTRATE PINS                NO
+   LVS INJECT LOGIC                       YES
+   LVS EXPAND UNBALANCED CELLS            YES
+   LVS FLATTEN INSIDE CELL                NO
+   LVS EXPAND SEED PROMOTIONS             NO
+   LVS PRESERVE PARAMETERIZED CELLS       NO
+   LVS GLOBALS ARE PORTS                  YES
+   LVS RELAX INITIAL CPOINTS              NONE
+   LVS REVERSE WL                         NO
+   // LVS NETLIST FILTER DEVICES          NO
+   // LVS PRESERVE BOX PORTS              NO
+   LVS SPICE PREFER PINS                  YES
+   LVS SPICE SLASH IS SPACE               YES
+   LVS SPICE ALLOW FLOATING PINS          YES
+   // LVS SPICE ALLOW INLINE PARAMETERS     
+   LVS SPICE ALLOW UNQUOTED STRINGS       NO
+   LVS SPICE CONDITIONAL LDD              NO
+   LVS SPICE CULL PRIMITIVE SUBCIRCUITS   NO
+   // LVS SPICE EXCLUDE CELL SOURCE
+   // LVS SPICE EXCLUDE CELL LAYOUT
+   LVS SPICE IMPLIED MOS AREA             NO
+   // LVS SPICE MULTIPLIER NAME
+   LVS SPICE OVERRIDE GLOBALS             NO
+   LVS SPICE REDEFINE PARAM               NO
+   LVS SPICE REPLICATE DEVICES            NO
+   LVS SPICE SCALE X PARAMETERS           NO
+   LVS SPICE STRICT WL                    NO
+   // LVS SPICE OPTION
+   LVS STRICT SUBTYPES                    NO
+   LVS EXACT SUBTYPES                     NO
+   LAYOUT CASE                            YES
+   SOURCE CASE                            YES
+   LVS COMPARE CASE                       NO
+   LVS COMPARE CASE STRICT                NO
+   LVS DOWNCASE DEVICE                    NO
+   LVS REPORT MAXIMUM                     1000
+   LVS PROPERTY RESOLUTION MAXIMUM        1000
+   // LVS SIGNATURE MAXIMUM
+   LVS FILTER UNUSED OPTION               AG RC RE RG
+   LVS REPORT OPTION                      S
+   LVS REPORT UNITS                       YES
+   // LVS NON USER NAME PORT
+   // LVS NON USER NAME NET
+   // LVS NON USER NAME INSTANCE
+   // LVS IGNORE DEVICE PIN
+   // LVS PREFER NETS FILTER SOURCE
+   // LVS PREFER NETS FILTER LAYOUT
+   LVS PREFER PORT NETS                   NO
+   LVS EXPAND ON ERROR                    NO
+   LVS EXPAND AMBIGUOUSLY HIGH SHORTED HCELLS NO
+
+   // Device Type Map
+
+   LVS DEVICE TYPE                        RESISTOR "rnod_m" "rnodrpo_m" "rnodw_m" "rnpo1_dis" "rnpo1rpo_dis" "rnpo1w_dis" "rnwod_m"
+                                                   "rnwsti_m" "rpod_m" "rpodrpo_m" "rpodw_m" "rppo1_dis" "rppo1rpo_dis"
+                                                   "rppo1w_dis" "rppolyhri_dis" "rppolyhri_rf" "rppolyl_rf" "rppolys_rf"
+                                                   "rppolywo_rf" [ POS=PLUS NEG=MINUS ]  SOURCE LAYOUT
+
+   // Reduction
+
+   LVS REDUCE SERIES MOS                  NO
+   LVS REDUCE PARALLEL MOS                YES
+   LVS REDUCE SEMI SERIES MOS             NO
+   LVS REDUCE SPLIT GATES                 NO
+   LVS REDUCE PARALLEL BIPOLAR            YES
+   LVS REDUCE SERIES CAPACITORS           YES
+   LVS REDUCE PARALLEL CAPACITORS         YES
+   LVS REDUCE SERIES RESISTORS            YES
+   LVS REDUCE PARALLEL RESISTORS          YES
+   LVS REDUCE PARALLEL DIODES             YES
+
+   LVS REDUCE  rnod_m  PARALLEL [ TOLERANCE lr 0 ]
+   LVS REDUCE  rnod_m  SERIES PLUS MINUS [ TOLERANCE wr 0 ]
+   LVS REDUCE  rnodrpo_m  PARALLEL [ TOLERANCE lr 0 ]
+   LVS REDUCE  rnodrpo_m  SERIES PLUS MINUS [ TOLERANCE wr 0 ]
+   LVS REDUCE  rnodw_m  PARALLEL [ TOLERANCE lr 0 ]
+   LVS REDUCE  rnodw_m  SERIES PLUS MINUS [ TOLERANCE wr 0 ]
+   LVS REDUCE  rnpo1_dis  PARALLEL [ TOLERANCE lr 0 ]
+   LVS REDUCE  rnpo1_dis  SERIES PLUS MINUS [ TOLERANCE wr 0 ]
+   LVS REDUCE  rnpo1rpo_dis  PARALLEL [ TOLERANCE lr 0 ]
+   LVS REDUCE  rnpo1rpo_dis  SERIES PLUS MINUS [ TOLERANCE wr 0 ]
+   LVS REDUCE  rnpo1w_dis  PARALLEL [ TOLERANCE lr 0 ]
+   LVS REDUCE  rnpo1w_dis  SERIES PLUS MINUS [ TOLERANCE wr 0 ]
+   LVS REDUCE  rnwod_m  PARALLEL [ TOLERANCE lr 0 ]
+   LVS REDUCE  rnwod_m  SERIES PLUS MINUS [ TOLERANCE wr 0 ]
+   LVS REDUCE  rnwsti_m  PARALLEL [ TOLERANCE lr 0 ]
+   LVS REDUCE  rnwsti_m  SERIES PLUS MINUS [ TOLERANCE wr 0 ]
+   LVS REDUCE  rpod_m  PARALLEL [ TOLERANCE lr 0 ]
+   LVS REDUCE  rpod_m  SERIES PLUS MINUS [ TOLERANCE wr 0 ]
+   LVS REDUCE  rpodrpo_m  PARALLEL [ TOLERANCE lr 0 ]
+   LVS REDUCE  rpodrpo_m  SERIES PLUS MINUS [ TOLERANCE wr 0 ]
+   LVS REDUCE  rpodw_m  PARALLEL [ TOLERANCE lr 0 ]
+   LVS REDUCE  rpodw_m  SERIES PLUS MINUS [ TOLERANCE wr 0 ]
+   LVS REDUCE  rppo1_dis  PARALLEL [ TOLERANCE lr 0 ]
+   LVS REDUCE  rppo1_dis  SERIES PLUS MINUS [ TOLERANCE wr 0 ]
+   LVS REDUCE  rppo1rpo_dis  PARALLEL [ TOLERANCE lr 0 ]
+   LVS REDUCE  rppo1rpo_dis  SERIES PLUS MINUS [ TOLERANCE wr 0 ]
+   LVS REDUCE  rppo1w_dis  PARALLEL [ TOLERANCE lr 0 ]
+   LVS REDUCE  rppo1w_dis  SERIES PLUS MINUS [ TOLERANCE wr 0 ]
+   LVS REDUCE  rppolyhri_dis  PARALLEL [ TOLERANCE lr 0 ]
+   LVS REDUCE  rppolyhri_dis  SERIES PLUS MINUS [ TOLERANCE wr 0 ]
+   LVS REDUCE  rppolyhri_rf  PARALLEL NO
+   LVS REDUCE  rppolyhri_rf  SERIES PLUS MINUS NO
+   LVS REDUCE  rppolyl_rf  PARALLEL NO
+   LVS REDUCE  rppolyl_rf  SERIES PLUS MINUS NO
+   LVS REDUCE  rppolys_rf  PARALLEL NO
+   LVS REDUCE  rppolys_rf  SERIES PLUS MINUS NO
+   LVS REDUCE  rppolywo_rf  PARALLEL NO
+   LVS REDUCE  rppolywo_rf  SERIES PLUS MINUS NO
+   LVS REDUCTION PRIORITY                 PARALLEL
+   
+   LVS SHORT EQUIVALENT NODES             NO
+
+   // Trace Property
+
+   TRACE PROPERTY  mn(n)  l l 0
+   TRACE PROPERTY  mn(n)  w w 0
+   TRACE PROPERTY  mn(n1)  l l 0
+   TRACE PROPERTY  mn(n1)  w w 0
+   TRACE PROPERTY  mn(n2)  l l 0
+   TRACE PROPERTY  mn(n2)  w w 0
+   TRACE PROPERTY  mn(na)  l l 0
+   TRACE PROPERTY  mn(na)  w w 0
+   TRACE PROPERTY  mn(nb)  l l 0
+   TRACE PROPERTY  mn(nb)  w w 0
+   TRACE PROPERTY  mn(nd)  l l 0
+   TRACE PROPERTY  mn(nd)  w w 0
+   TRACE PROPERTY  mn(nl)  l l 0
+   TRACE PROPERTY  mn(nl)  w w 0
+   TRACE PROPERTY  mn(nn)  l l 0
+   TRACE PROPERTY  mn(nn)  w w 0
+   TRACE PROPERTY  mp(p)  l l 0
+   TRACE PROPERTY  mp(p)  w w 0
+   TRACE PROPERTY  mp(pa)  l l 0
+   TRACE PROPERTY  mp(pa)  w w 0
+   TRACE PROPERTY  mp(pd)  l l 0
+   TRACE PROPERTY  mp(pd)  w w 0
+   TRACE PROPERTY  d(d1)  a a 0
+   TRACE PROPERTY  d(d2)  a a 0
+   TRACE PROPERTY  d(d3)  a a 0
+   TRACE PROPERTY  d(db)  a a 0
+   TRACE PROPERTY  d(dn)  a a 0
+   TRACE PROPERTY  d(dp)  a a 0
+   TRACE PROPERTY  d(dw)  a a 0
+   TRACE PROPERTY  d(ndio_3m)  a a 0
+   TRACE PROPERTY  d(ndio_m)  a a 0
+   TRACE PROPERTY  d(pdio_m)  a a 0
+   TRACE PROPERTY  r(lr)  r r 0
+   TRACE PROPERTY  r(m1)  r r 0
+   TRACE PROPERTY  r(m2)  r r 0
+   TRACE PROPERTY  r(m3)  r r 0
+   TRACE PROPERTY  r(m4)  r r 0
+   TRACE PROPERTY  r(m5)  r r 0
+   TRACE PROPERTY  r(nd)  r r 0
+   TRACE PROPERTY  r(ni)  r r 0
+   TRACE PROPERTY  r(nr)  r r 0
+   TRACE PROPERTY  r(ns)  r r 0
+   TRACE PROPERTY  r(pd)  r r 0
+   TRACE PROPERTY  r(pi)  r r 0
+   TRACE PROPERTY  r(pr)  r r 0
+   TRACE PROPERTY  r(ps)  r r 0
+   TRACE PROPERTY  r(mt)  r r 0
+   TRACE PROPERTY  q(nv)  a a 0
+   TRACE PROPERTY  q(nv_mis)  a a 0
+   TRACE PROPERTY  q(p1)  a a 0
+   TRACE PROPERTY  q(pv)  a a 0
+   TRACE PROPERTY  q(pv_mis)  a a 0
+   TRACE PROPERTY  r(wo)  r r 0
+   TRACE PROPERTY  r(wr)  r r 0
+   TRACE PROPERTY  crtmom  nv nv 0
+   TRACE PROPERTY  crtmom  nh nh 0
+   TRACE PROPERTY  crtmom  s s 0
+   TRACE PROPERTY  crtmom  w w 0
+   TRACE PROPERTY  crtmom  stm stm 0
+   TRACE PROPERTY  crtmom  spm spm 0
+   TRACE PROPERTY  cfmom  nr nr 0
+   TRACE PROPERTY  cfmom  s s 0
+   TRACE PROPERTY  cfmom  w w 0
+   TRACE PROPERTY  cfmom  lr lr 0
+   TRACE PROPERTY  cfmom  stm stm 0
+   TRACE PROPERTY  cfmom  spm spm 0
+   TRACE PROPERTY  cfmom_rf  nr nr 0
+   TRACE PROPERTY  cfmom_rf  s s 0
+   TRACE PROPERTY  cfmom_rf  w w 0
+   TRACE PROPERTY  cfmom_rf  lr lr 0
+   TRACE PROPERTY  cfmom_rf  stm stm 0
+   TRACE PROPERTY  cfmom_rf  spm spm 0
+   TRACE PROPERTY  cfmom_mx  nr nr 0
+   TRACE PROPERTY  cfmom_mx  s s 0
+   TRACE PROPERTY  cfmom_mx  w w 0
+   TRACE PROPERTY  cfmom_mx  lr lr 0
+   TRACE PROPERTY  cfmom_mx  stm stm 0
+   TRACE PROPERTY  cfmom_mx  spm spm 0
+   TRACE PROPERTY  mimcap_1p0_sin  lt lt 0
+   TRACE PROPERTY  mimcap_1p0_sin  wt wt 0
+   TRACE PROPERTY  mimcap_1p0_sin_3t  lt lt 0
+   TRACE PROPERTY  mimcap_1p0_sin_3t  wt wt 0
+   TRACE PROPERTY  mimcap_1p0_sin_3t  lay lay 0
+   TRACE PROPERTY  moscap_rf  lr lr 0
+   TRACE PROPERTY  moscap_rf  wr wr 0
+   TRACE PROPERTY  moscap_rf  br br 0
+   TRACE PROPERTY  moscap_rf  gr gr 0
+   TRACE PROPERTY  moscap_rf33  lr lr 0
+   TRACE PROPERTY  moscap_rf33  wr wr 0
+   TRACE PROPERTY  moscap_rf33  br br 0
+   TRACE PROPERTY  moscap_rf33  gr gr 0
+   TRACE PROPERTY  moscap_rf33_nw  lr lr 0
+   TRACE PROPERTY  moscap_rf33_nw  wr wr 0
+   TRACE PROPERTY  moscap_rf33_nw  br br 0
+   TRACE PROPERTY  moscap_rf33_nw  gr gr 0
+   TRACE PROPERTY  moscap_rf_nw  lr lr 0
+   TRACE PROPERTY  moscap_rf_nw  wr wr 0
+   TRACE PROPERTY  moscap_rf_nw  br br 0
+   TRACE PROPERTY  moscap_rf_nw  gr gr 0
+   TRACE PROPERTY  nmos_rf  lr lr 0
+   TRACE PROPERTY  nmos_rf  wr wr 0
+   TRACE PROPERTY  nmos_rf  nr nr 0
+   TRACE PROPERTY  nmos_rf33  lr lr 0
+   TRACE PROPERTY  nmos_rf33  wr wr 0
+   TRACE PROPERTY  nmos_rf33  nr nr 0
+   TRACE PROPERTY  nmos_rf33_6t  wr wr 0
+   TRACE PROPERTY  nmos_rf33_6t  lr lr 0
+   TRACE PROPERTY  nmos_rf33_6t  nr nr 0
+   TRACE PROPERTY  nmos_rf_6t  wr wr 0
+   TRACE PROPERTY  nmos_rf_6t  lr lr 0
+   TRACE PROPERTY  nmos_rf_6t  nr nr 0
+   TRACE PROPERTY  nmoscap  lr lr 0
+   TRACE PROPERTY  nmoscap  wr wr 0
+   TRACE PROPERTY  nmoscap  mr mr 0
+   TRACE PROPERTY  nmoscap_33  lr lr 0
+   TRACE PROPERTY  nmoscap_33  wr wr 0
+   TRACE PROPERTY  nmoscap_33  mr mr 0
+   TRACE PROPERTY  pmos_rf  lr lr 0
+   TRACE PROPERTY  pmos_rf  wr wr 0
+   TRACE PROPERTY  pmos_rf  nr nr 0
+   TRACE PROPERTY  pmos_rf33  lr lr 0
+   TRACE PROPERTY  pmos_rf33  wr wr 0
+   TRACE PROPERTY  pmos_rf33  nr nr 0
+   TRACE PROPERTY  pmos_rf33_5t  wr wr 0
+   TRACE PROPERTY  pmos_rf33_5t  lr lr 0
+   TRACE PROPERTY  pmos_rf33_5t  nr nr 0
+   TRACE PROPERTY  pmos_rf33_nw  lr lr 0
+   TRACE PROPERTY  pmos_rf33_nw  wr wr 0
+   TRACE PROPERTY  pmos_rf33_nw  nr nr 0
+   TRACE PROPERTY  pmos_rf33_nw_5t  wr wr 0
+   TRACE PROPERTY  pmos_rf33_nw_5t  lr lr 0
+   TRACE PROPERTY  pmos_rf33_nw_5t  nr nr 0
+   TRACE PROPERTY  pmos_rf_5t  wr wr 0
+   TRACE PROPERTY  pmos_rf_5t  lr lr 0
+   TRACE PROPERTY  pmos_rf_5t  nr nr 0
+   TRACE PROPERTY  pmos_rf_nw  lr lr 0
+   TRACE PROPERTY  pmos_rf_nw  wr wr 0
+   TRACE PROPERTY  pmos_rf_nw  nr nr 0
+   TRACE PROPERTY  pmos_rf_nw_5t  wr wr 0
+   TRACE PROPERTY  pmos_rf_nw_5t  lr lr 0
+   TRACE PROPERTY  pmos_rf_nw_5t  nr nr 0
+   TRACE PROPERTY  rnod_m  wr wr 0
+   TRACE PROPERTY  rnod_m  lr lr 0
+   TRACE PROPERTY  rnodrpo_m  wr wr 0
+   TRACE PROPERTY  rnodrpo_m  lr lr 0
+   TRACE PROPERTY  rnodw_m  wr wr 0
+   TRACE PROPERTY  rnodw_m  lr lr 0
+   TRACE PROPERTY  rnpo1_dis  wr wr 0
+   TRACE PROPERTY  rnpo1_dis  lr lr 0
+   TRACE PROPERTY  rnpo1rpo_dis  wr wr 0
+   TRACE PROPERTY  rnpo1rpo_dis  lr lr 0
+   TRACE PROPERTY  rnpo1w_dis  wr wr 0
+   TRACE PROPERTY  rnpo1w_dis  lr lr 0
+   TRACE PROPERTY  rnwod_m  wr wr 0
+   TRACE PROPERTY  rnwod_m  lr lr 0
+   TRACE PROPERTY  rnwsti_m  wr wr 0
+   TRACE PROPERTY  rnwsti_m  lr lr 0
+   TRACE PROPERTY  rpod_m  wr wr 0
+   TRACE PROPERTY  rpod_m  lr lr 0
+   TRACE PROPERTY  rpodrpo_m  wr wr 0
+   TRACE PROPERTY  rpodrpo_m  lr lr 0
+   TRACE PROPERTY  rpodw_m  wr wr 0
+   TRACE PROPERTY  rpodw_m  lr lr 0
+   TRACE PROPERTY  rppo1_dis  wr wr 0
+   TRACE PROPERTY  rppo1_dis  lr lr 0
+   TRACE PROPERTY  rppo1rpo_dis  wr wr 0
+   TRACE PROPERTY  rppo1rpo_dis  lr lr 0
+   TRACE PROPERTY  rppo1w_dis  wr wr 0
+   TRACE PROPERTY  rppo1w_dis  lr lr 0
+   TRACE PROPERTY  rppolyhri_dis  wr wr 0
+   TRACE PROPERTY  rppolyhri_dis  lr lr 0
+   TRACE PROPERTY  rppolyhri_rf  w w 0
+   TRACE PROPERTY  rppolyhri_rf  l l 0
+   TRACE PROPERTY  rppolyl_rf  w w 0
+   TRACE PROPERTY  rppolyl_rf  l l 0
+   TRACE PROPERTY  rppolys_rf  w w 0
+   TRACE PROPERTY  rppolys_rf  l l 0
+   TRACE PROPERTY  rppolywo_rf  w w 0
+   TRACE PROPERTY  rppolywo_rf  l l 0
+   TRACE PROPERTY  sbd_rf  nf nf 0
+   TRACE PROPERTY  sbd_rf  w w 0
+   TRACE PROPERTY  sbd_rf  l l 0
+   TRACE PROPERTY  sbd_rf_nw  nf nf 0
+   TRACE PROPERTY  sbd_rf_nw  w w 0
+   TRACE PROPERTY  sbd_rf_nw  l l 0
+   TRACE PROPERTY  spiral_std_mu_x_20k  lay lay 0
+   TRACE PROPERTY  spiral_std_mu_x_20k  w w 0
+   TRACE PROPERTY  spiral_std_mu_x_20k  spacing spacing 0
+   TRACE PROPERTY  spiral_std_mu_x_20k  nr nr 0
+   TRACE PROPERTY  spiral_std_mu_x_20k  rad rad 0
+   TRACE PROPERTY  spiral_std_mu_x_20k  gdis gdis 0
+   TRACE PROPERTY  spiral_sym_ct_mu_x_20k  lay lay 0
+   TRACE PROPERTY  spiral_sym_ct_mu_x_20k  w w 0
+   TRACE PROPERTY  spiral_sym_ct_mu_x_20k  spacing spacing 0
+   TRACE PROPERTY  spiral_sym_ct_mu_x_20k  nr nr 0
+   TRACE PROPERTY  spiral_sym_ct_mu_x_20k  rad rad 0
+   TRACE PROPERTY  spiral_sym_ct_mu_x_20k  gdis gdis 0
+   TRACE PROPERTY  spiral_sym_mu_x_20k  lay lay 0
+   TRACE PROPERTY  spiral_sym_mu_x_20k  w w 0
+   TRACE PROPERTY  spiral_sym_mu_x_20k  spacing spacing 0
+   TRACE PROPERTY  spiral_sym_mu_x_20k  nr nr 0
+   TRACE PROPERTY  spiral_sym_mu_x_20k  rad rad 0
+   TRACE PROPERTY  spiral_sym_mu_x_20k  gdis gdis 0
+   TRACE PROPERTY  xjvar_nr36  nr nr 0
+   TRACE PROPERTY  xjvar_nr36  w w 0
+   TRACE PROPERTY  xjvar_w40  nr nr 0
+   TRACE PROPERTY  xjvar_w40  w w 0
+
+
+
+**************************************************************************************************************
+                               INFORMATION AND WARNINGS
+**************************************************************************************************************
+
+
+o Component types with non-identical power or ground pins:
+
+      (Cells with the same ( or corresponding ) name that have different voltage
+       pin names are listed below.  Pins that do not appear in all corresponding
+       cells in both source and layout are ignored by the comparison algorithm.)
+
+Layout Component Type:  PDDW0812SCDG (12 pins): vsspst vss vddpst pad i oen ds pe ie c vdd poc
+Extra Pins:  VSSPST VSS VDDPST VDD POC
+Source Component Type:  PDDW0812SCDG (7 pins): c pad ds i ie oen pe
+
+
+
+**************************************************************************************************************
+                               INFORMATION AND WARNINGS
+**************************************************************************************************************
+
+
+o Component types with non-identical power or ground pins:
+
+      (Cells with the same ( or corresponding ) name that have different voltage
+       pin names are listed below.  Pins that do not appear in all corresponding
+       cells in both source and layout are ignored by the comparison algorithm.)
+
+Layout Component Type:  PVDD1CDG (5 pins): vsspst vss vdd vddpst poc
+Extra Pins:  VSSPST VSS VDDPST POC
+Source Component Type:  PVDD1CDG (1 pins): vdd
+
+
+
+**************************************************************************************************************
+                               INFORMATION AND WARNINGS
+**************************************************************************************************************
+
+
+o Component types with non-identical power or ground pins:
+
+      (Cells with the same ( or corresponding ) name that have different voltage
+       pin names are listed below.  Pins that do not appear in all corresponding
+       cells in both source and layout are ignored by the comparison algorithm.)
+
+Layout Component Type:  PVDD2CDG (5 pins): vsspst vss vddpst vdd poc
+Extra Pins:  VSSPST VSS VDD POC
+Source Component Type:  PVDD2CDG (1 pins): vddpst
+
+
+
+**************************************************************************************************************
+                               INFORMATION AND WARNINGS
+**************************************************************************************************************
+
+
+o Component types with non-identical power or ground pins:
+
+      (Cells with the same ( or corresponding ) name that have different voltage
+       pin names are listed below.  Pins that do not appear in all corresponding
+       cells in both source and layout are ignored by the comparison algorithm.)
+
+Layout Component Type:  PVDD2POC (5 pins): vsspst vss vddpst vdd poc
+Extra Pins:  VSSPST VSS VDD POC
+Source Component Type:  PVDD2POC (1 pins): vddpst
+
+
+
+**************************************************************************************************************
+                               INFORMATION AND WARNINGS
+**************************************************************************************************************
+
+
+o Component types with non-identical power or ground pins:
+
+      (Cells with the same ( or corresponding ) name that have different voltage
+       pin names are listed below.  Pins that do not appear in all corresponding
+       cells in both source and layout are ignored by the comparison algorithm.)
+
+Layout Component Type:  PVSS1CDG (5 pins): vsspst vss vddpst vdd poc
+Extra Pins:  VSSPST VDDPST VDD POC
+Source Component Type:  PVSS1CDG (1 pins): vss
+
+
+
+**************************************************************************************************************
+                               INFORMATION AND WARNINGS
+**************************************************************************************************************
+
+
+o Component types with non-identical power or ground pins:
+
+      (Cells with the same ( or corresponding ) name that have different voltage
+       pin names are listed below.  Pins that do not appear in all corresponding
+       cells in both source and layout are ignored by the comparison algorithm.)
+
+Layout Component Type:  PVSS2CDG (5 pins): vsspst vss vddpst vdd poc
+Extra Pins:  VSS VDDPST VDD POC
+Source Component Type:  PVSS2CDG (1 pins): vsspst
+
+
+
+                   CELL COMPARISON RESULTS ( TOP LEVEL )
+
+
+
+                         #       ###################       _   _   
+                        #        #                 #       *   *   
+                   #   #         #     CORRECT     #         |     
+                    # #          #                 #       \___/  
+                     #           ###################               
+
+
+  Warning:  Unbalanced smashed mosfets were matched.
+  Warning:  Ambiguity points were found and resolved arbitrarily.
+
+LAYOUT CELL NAME:         chip
+SOURCE CELL NAME:         chip
+
+--------------------------------------------------------------------------------------------------------------
+
+INITIAL NUMBERS OF OBJECTS
+--------------------------
+
+                Layout    Source         Component Type
+                ------    ------         --------------
+ Ports:             51        52    *
+
+ Nets:          421088    421071    *
+
+ Instances:     416068    413651    *    MN (4 pins)
+                416652    413331    *    MP (4 pins)
+                   219       219         D (2 pins)
+                    47        47         PDDW0812SCDG (7 pins)
+                     4         4         PVDD1CDG (1 pins)
+                     4         4         PVDD2CDG (1 pins)
+                     1         1         PVDD2POC (1 pins)
+                     4         4         PVSS1CDG (1 pins)
+                     4         4         PVSS2CDG (1 pins)
+                ------    ------
+ Total Inst:    833003    827265
+
+
+NUMBERS OF OBJECTS AFTER TRANSFORMATION
+---------------------------------------
+
+                Layout    Source         Component Type
+                ------    ------         --------------
+ Ports:             51        51
+
+ Nets:          244848    244848
+
+ Instances:      12193     12193         MN (4 pins)
+                 17467     17467         MP (4 pins)
+                    29        29         D (2 pins)
+                    47        47         PDDW0812SCDG (7 pins)
+                     4         4         PVDD1CDG (1 pins)
+                     4         4         PVDD2CDG (1 pins)
+                     1         1         PVDD2POC (1 pins)
+                     4         4         PVSS1CDG (1 pins)
+                     4         4         PVSS2CDG (1 pins)
+                 37726     37726         _invb (6 pins)
+                136374    136374         _invv (4 pins)
+                   773       773         _invx2v (4 pins)
+                     5         5         _invx3v (4 pins)
+                    48        48         _invx4v (4 pins)
+                     4         4         _invx5v (4 pins)
+                 12171     12171         _nand2b (7 pins)
+                 10337     10337         _nand2v (5 pins)
+                   231       231         _nand3b (8 pins)
+                   669       669         _nand3v (6 pins)
+                  2831      2831         _nand4v (7 pins)
+                  1958      1958         _nor2b (7 pins)
+                  2951      2951         _nor2v (5 pins)
+                   220       220         _nor3b (8 pins)
+                   341       341         _nor3v (6 pins)
+                   405       405         _nor4v (7 pins)
+                   772       772         _pdw2v (4 pins)
+                    80        80         _pdw3v (5 pins)
+                   587       587         _pmn2b (5 pins)
+                     6         6         _pmn3b (6 pins)
+                  1245      1245         _pmp2b (5 pins)
+                     6         6         _pmp3b (6 pins)
+                 14173     14173         _pup2v (4 pins)
+                    29        29         _pup3v (5 pins)
+                 66557     66557         _sdw2v (4 pins)
+                  5312      5312         _sdw3v (5 pins)
+                     2         2         _sdw4v (6 pins)
+                     6         6         _smn2b (5 pins)
+                     6         6         _smp2b (5 pins)
+                 57733     57733         _sup2v (4 pins)
+                   147       147         _sup3v (5 pins)
+                   117       117         _tgmb (7 pins)
+                     2         2         _xr2v (5 pins)
+                ------    ------
+ Total Inst:    383577    383577
+
+
+       * = Number of objects in layout different from number in source.
+
+
+
+**************************************************************************************************************
+                               INFORMATION AND WARNINGS
+**************************************************************************************************************
+
+
+                  Matched    Matched    Unmatched    Unmatched    Component
+                   Layout     Source       Layout       Source    Type
+                  -------    -------    ---------    ---------    ---------
+   Ports:              51         51            0            0
+
+   Nets:           244848     244848            0            0
+
+   Instances:       12193      12193            0            0    MN(n)
+                    17467      17467            0            0    MP(p)
+                       29         29            0            0    D(dn)
+                       47         47            0            0    PDDW0812SCDG
+                        4          4            0            0    PVDD1CDG
+                        4          4            0            0    PVDD2CDG
+                        1          1            0            0    PVDD2POC
+                        4          4            0            0    PVSS1CDG
+                        4          4            0            0    PVSS2CDG
+                    37726      37726            0            0    _invb
+                   136374     136374            0            0    _invv
+                      773        773            0            0    _invx2v
+                        5          5            0            0    _invx3v
+                       48         48            0            0    _invx4v
+                        4          4            0            0    _invx5v
+                    12171      12171            0            0    _nand2b
+                    10337      10337            0            0    _nand2v
+                      231        231            0            0    _nand3b
+                      669        669            0            0    _nand3v
+                     2831       2831            0            0    _nand4v
+                     1958       1958            0            0    _nor2b
+                     2951       2951            0            0    _nor2v
+                      220        220            0            0    _nor3b
+                      341        341            0            0    _nor3v
+                      405        405            0            0    _nor4v
+                      772        772            0            0    _pdw2v
+                       80         80            0            0    _pdw3v
+                      587        587            0            0    _pmn2b
+                        6          6            0            0    _pmn3b
+                     1245       1245            0            0    _pmp2b
+                        6          6            0            0    _pmp3b
+                    14173      14173            0            0    _pup2v
+                       29         29            0            0    _pup3v
+                    66557      66557            0            0    _sdw2v
+                     5312       5312            0            0    _sdw3v
+                        2          2            0            0    _sdw4v
+                        6          6            0            0    _smn2b
+                        6          6            0            0    _smp2b
+                    57733      57733            0            0    _sup2v
+                      147        147            0            0    _sup3v
+                      117        117            0            0    _tgmb
+                        2          2            0            0    _xr2v
+                  -------    -------    ---------    ---------
+   Total Inst:     383577     383577            0            0
+
+
+o Statistics:
+
+   1 passthrough source net was deleted.
+
+   10301 layout mos transistors were reduced to 2703.
+     7598 mos transistors were deleted by parallel reduction.
+   2982 source mos transistors were reduced to 1122.
+     1860 mos transistors were deleted by parallel reduction.
+
+   215 parallel layout diodes were reduced to 25.
+   215 parallel source diodes were reduced to 25.
+
+   18 layout nets had all their pins removed and were deleted.
+
+   184 instances were matched arbitrarily.
+
+
+o Initial Correspondence Points:
+
+   Ports:        VDDPST VDD VSSPST VSS right_10 right_9 right_8 right_5 right_0 top_4 bottom_4
+                 top_0 bottom_0 left_10 left_9 left_8 left_5 left_0 right_11 right_7 right_6
+                 right_4 right_3 right_2 right_1 top_5 top_6 top_7 top_8 top_9 top_10 top_11
+                 bottom_5 bottom_6 bottom_7 bottom_8 bottom_9 bottom_10 top_1 top_2 top_3
+                 bottom_1 bottom_2 bottom_3 left_11 left_7 left_6 left_4 left_3 left_2 left_1
+
+
+o Ambiguity Resolution Points:
+
+      (Each one of the following objects belongs to a group of indistinguishable objects.
+       The listed objects were matched arbitrarily by the Ambiguity Resolution feature of LVS.
+       Arbitrary matching may be prevented by assigning names to these objects or to adjacent nets).
+
+       Layout                                                    Source
+       ------                                                    ------
+
+                                   Instances
+                                   ---------
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X75/X2262/M3(536.560,1435.315)  MP(P)                     Xi_croc_soc_i_croc_i_uart_i_apb_uart_UART_BG16_g379__5115/M_u1_0  MP(p) 
+         X75/X2262/M4(537.150,1435.315)  MP(P)                     Xi_croc_soc_i_croc_i_uart_i_apb_uart_UART_BG16_g379__5115/MI0_0  MP(p) 
+         X75/X2262/M5(537.740,1435.315)  MP(P)                     Xi_croc_soc_i_croc_i_uart_i_apb_uart_UART_BG16_g379__5115/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X73/X1581/M3(396.400,1639.155)  MP(P)                     Xi_croc_soc_g936686/M_u1_0  MP(p) 
+         X73/X1581/M4(395.810,1639.155)  MP(P)                     Xi_croc_soc_g936686/MI0_0  MP(p) 
+         X73/X1581/M5(395.220,1639.155)  MP(P)                     Xi_croc_soc_g936686/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X73/X1582/M3(424.560,1651.405)  MP(P)                     Xi_croc_soc_g936703/M_u1_0  MP(p) 
+         X73/X1582/M4(425.150,1651.405)  MP(P)                     Xi_croc_soc_g936703/MI0_0  MP(p) 
+         X73/X1582/M5(425.740,1651.405)  MP(P)                     Xi_croc_soc_g936703/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X73/X1589/M3(448.640,1631.315)  MP(P)                     Xi_croc_soc_g936697/M_u1_0  MP(p) 
+         X73/X1589/M4(449.230,1631.315)  MP(P)                     Xi_croc_soc_g936697/MI0_0  MP(p) 
+         X73/X1589/M5(449.820,1631.315)  MP(P)                     Xi_croc_soc_g936697/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X73/X1588/M3(448.640,1623.475)  MP(P)                     Xi_croc_soc_g936710/M_u1_0  MP(p) 
+         X73/X1588/M4(449.230,1623.475)  MP(P)                     Xi_croc_soc_g936710/MI0_0  MP(p) 
+         X73/X1588/M5(449.820,1623.475)  MP(P)                     Xi_croc_soc_g936710/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X73/X1585/M3(446.240,1639.155)  MP(P)                     Xi_croc_soc_g936705/M_u1_0  MP(p) 
+         X73/X1585/M4(445.650,1639.155)  MP(P)                     Xi_croc_soc_g936705/MI0_0  MP(p) 
+         X73/X1585/M5(445.060,1639.155)  MP(P)                     Xi_croc_soc_g936705/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X73/X1583/M3(434.080,1615.635)  MP(P)                     Xi_croc_soc_g936390/M_u1_0  MP(p) 
+         X73/X1583/M4(434.670,1615.635)  MP(P)                     Xi_croc_soc_g936390/MI0_0  MP(p) 
+         X73/X1583/M5(435.260,1615.635)  MP(P)                     Xi_croc_soc_g936390/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X73/X1579/M3(383.520,1612.205)  MP(P)                     Xi_croc_soc_g936684/M_u1_0  MP(p) 
+         X73/X1579/M4(382.930,1612.205)  MP(P)                     Xi_croc_soc_g936684/MI0_0  MP(p) 
+         X73/X1579/M5(382.340,1612.205)  MP(P)                     Xi_croc_soc_g936684/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X73/X1590/M3(450.320,1678.355)  MP(P)                     Xi_croc_soc_g936712/M_u1_0  MP(p) 
+         X73/X1590/M4(450.910,1678.355)  MP(P)                     Xi_croc_soc_g936712/MI0_0  MP(p) 
+         X73/X1590/M5(451.500,1678.355)  MP(P)                     Xi_croc_soc_g936712/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X73/X1578/M3(366.880,1615.635)  MP(P)                     Xi_croc_soc_g936527/M_u1_0  MP(p) 
+         X73/X1578/M4(367.470,1615.635)  MP(P)                     Xi_croc_soc_g936527/MI0_0  MP(p) 
+         X73/X1578/M5(368.060,1615.635)  MP(P)                     Xi_croc_soc_g936527/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X73/X1574/M3(363.920,1615.635)  MP(P)                     Xi_croc_soc_g936539/M_u1_0  MP(p) 
+         X73/X1574/M4(363.330,1615.635)  MP(P)                     Xi_croc_soc_g936539/MI0_0  MP(p) 
+         X73/X1574/M5(362.740,1615.635)  MP(P)                     Xi_croc_soc_g936539/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X73/X1576/M3(368.960,1620.045)  MP(P)                     Xi_croc_soc_g936713/M_u1_0  MP(p) 
+         X73/X1576/M4(368.370,1620.045)  MP(P)                     Xi_croc_soc_g936713/MI0_0  MP(p) 
+         X73/X1576/M5(367.780,1620.045)  MP(P)                     Xi_croc_soc_g936713/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X73/X1587/M3(448.640,1620.045)  MP(P)                     Xi_croc_soc_g936538/M_u1_0  MP(p) 
+         X73/X1587/M4(449.230,1620.045)  MP(P)                     Xi_croc_soc_g936538/MI0_0  MP(p) 
+         X73/X1587/M5(449.820,1620.045)  MP(P)                     Xi_croc_soc_g936538/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X73/X1575/M3(363.920,1623.475)  MP(P)                     Xi_croc_soc_g936388/M_u1_0  MP(p) 
+         X73/X1575/M4(363.330,1623.475)  MP(P)                     Xi_croc_soc_g936388/MI0_0  MP(p) 
+         X73/X1575/M5(362.740,1623.475)  MP(P)                     Xi_croc_soc_g936388/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X73/X1577/M3(368.960,1623.475)  MP(P)                     Xi_croc_soc_g936528/M_u1_0  MP(p) 
+         X73/X1577/M4(368.370,1623.475)  MP(P)                     Xi_croc_soc_g936528/MI0_0  MP(p) 
+         X73/X1577/M5(367.780,1623.475)  MP(P)                     Xi_croc_soc_g936528/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X73/X1586/M3(448.640,1615.635)  MP(P)                     Xi_croc_soc_g936484/M_u1_0  MP(p) 
+         X73/X1586/M4(449.230,1615.635)  MP(P)                     Xi_croc_soc_g936484/MI0_0  MP(p) 
+         X73/X1586/M5(449.820,1615.635)  MP(P)                     Xi_croc_soc_g936484/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X73/X1584/M3(441.920,1615.635)  MP(P)                     Xi_croc_soc_g936707/M_u1_0  MP(p) 
+         X73/X1584/M4(442.510,1615.635)  MP(P)                     Xi_croc_soc_g936707/MI0_0  MP(p) 
+         X73/X1584/M5(443.100,1615.635)  MP(P)                     Xi_croc_soc_g936707/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1322/M3(450.880,1714.125)  MP(P)                     Xi_croc_soc_g936706/M_u1_0  MP(p) 
+         X72/X1322/M4(451.470,1714.125)  MP(P)                     Xi_croc_soc_g936706/MI0_0  MP(p) 
+         X72/X1322/M5(452.060,1714.125)  MP(P)                     Xi_croc_soc_g936706/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X73/X1580/M3(387.040,1635.725)  MP(P)                     Xi_croc_soc_g936696/M_u1_0  MP(p) 
+         X73/X1580/M4(387.630,1635.725)  MP(P)                     Xi_croc_soc_g936696/MI0_0  MP(p) 
+         X73/X1580/M5(388.220,1635.725)  MP(P)                     Xi_croc_soc_g936696/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1300/M3(357.760,1721.965)  MP(P)                     Xi_croc_soc_g936529/M_u1_0  MP(p) 
+         X72/X1300/M4(357.170,1721.965)  MP(P)                     Xi_croc_soc_g936529/MI0_0  MP(p) 
+         X72/X1300/M5(356.580,1721.965)  MP(P)                     Xi_croc_soc_g936529/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1301/M3(358.880,1714.125)  MP(P)                     Xi_croc_soc_g936685/M_u1_0  MP(p) 
+         X72/X1301/M4(358.290,1714.125)  MP(P)                     Xi_croc_soc_g936685/MI0_0  MP(p) 
+         X72/X1301/M5(357.700,1714.125)  MP(P)                     Xi_croc_soc_g936685/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1318/M3(450.320,1725.395)  MP(P)                     Xi_croc_soc_g936483/M_u1_0  MP(p) 
+         X72/X1318/M4(450.910,1725.395)  MP(P)                     Xi_croc_soc_g936483/MI0_0  MP(p) 
+         X72/X1318/M5(451.500,1725.395)  MP(P)                     Xi_croc_soc_g936483/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1302/M3(358.880,1725.395)  MP(P)                     Xi_croc_soc_g936482/M_u1_0  MP(p) 
+         X72/X1302/M4(358.290,1725.395)  MP(P)                     Xi_croc_soc_g936482/MI0_0  MP(p) 
+         X72/X1302/M5(357.700,1725.395)  MP(P)                     Xi_croc_soc_g936482/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1316/M3(427.200,1706.285)  MP(P)                     Xi_croc_soc_g936689/M_u1_0  MP(p) 
+         X72/X1316/M4(426.610,1706.285)  MP(P)                     Xi_croc_soc_g936689/MI0_0  MP(p) 
+         X72/X1316/M5(426.020,1706.285)  MP(P)                     Xi_croc_soc_g936689/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1303/M3(358.880,1729.805)  MP(P)                     Xi_croc_soc_g936530/M_u1_0  MP(p) 
+         X72/X1303/M4(358.290,1729.805)  MP(P)                     Xi_croc_soc_g936530/MI0_0  MP(p) 
+         X72/X1303/M5(357.700,1729.805)  MP(P)                     Xi_croc_soc_g936530/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1304/M3(359.440,1717.555)  MP(P)                     Xi_croc_soc_g936699/M_u1_0  MP(p) 
+         X72/X1304/M4(358.850,1717.555)  MP(P)                     Xi_croc_soc_g936699/MI0_0  MP(p) 
+         X72/X1304/M5(358.260,1717.555)  MP(P)                     Xi_croc_soc_g936699/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1305/M3(360.000,1733.235)  MP(P)                     Xi_croc_soc_g936531/M_u1_0  MP(p) 
+         X72/X1305/M4(359.410,1733.235)  MP(P)                     Xi_croc_soc_g936531/MI0_0  MP(p) 
+         X72/X1305/M5(358.820,1733.235)  MP(P)                     Xi_croc_soc_g936531/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1317/M3(452.960,1694.035)  MP(P)                     Xi_croc_soc_g936702/M_u1_0  MP(p) 
+         X72/X1317/M4(452.370,1694.035)  MP(P)                     Xi_croc_soc_g936702/MI0_0  MP(p) 
+         X72/X1317/M5(451.780,1694.035)  MP(P)                     Xi_croc_soc_g936702/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1326/M3(451.440,1698.445)  MP(P)                     Xi_croc_soc_g936687/M_u1_0  MP(p) 
+         X72/X1326/M4(452.030,1698.445)  MP(P)                     Xi_croc_soc_g936687/MI0_0  MP(p) 
+         X72/X1326/M5(452.620,1698.445)  MP(P)                     Xi_croc_soc_g936687/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1325/M3(450.880,1733.235)  MP(P)                     Xi_croc_soc_g936533/M_u1_0  MP(p) 
+         X72/X1325/M4(451.470,1733.235)  MP(P)                     Xi_croc_soc_g936533/MI0_0  MP(p) 
+         X72/X1325/M5(452.060,1733.235)  MP(P)                     Xi_croc_soc_g936533/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1324/M3(450.880,1729.805)  MP(P)                     Xi_croc_soc_g936532/M_u1_0  MP(p) 
+         X72/X1324/M4(451.470,1729.805)  MP(P)                     Xi_croc_soc_g936532/MI0_0  MP(p) 
+         X72/X1324/M5(452.060,1729.805)  MP(P)                     Xi_croc_soc_g936532/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1315/M3(423.440,1709.715)  MP(P)                     Xi_croc_soc_g936704/M_u1_0  MP(p) 
+         X72/X1315/M4(424.030,1709.715)  MP(P)                     Xi_croc_soc_g936704/MI0_0  MP(p) 
+         X72/X1315/M5(424.620,1709.715)  MP(P)                     Xi_croc_soc_g936704/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1306/M3(364.480,1717.555)  MP(P)                     Xi_croc_soc_g936386/M_u1_0  MP(p) 
+         X72/X1306/M4(363.890,1717.555)  MP(P)                     Xi_croc_soc_g936386/MI0_0  MP(p) 
+         X72/X1306/M5(363.300,1717.555)  MP(P)                     Xi_croc_soc_g936386/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1307/M3(367.840,1721.965)  MP(P)                     Xi_croc_soc_g936480/M_u1_0  MP(p) 
+         X72/X1307/M4(367.250,1721.965)  MP(P)                     Xi_croc_soc_g936480/MI0_0  MP(p) 
+         X72/X1307/M5(366.660,1721.965)  MP(P)                     Xi_croc_soc_g936480/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1312/M3(402.720,1717.555)  MP(P)                     Xi_croc_soc_g936708/M_u1_0  MP(p) 
+         X72/X1312/M4(403.310,1717.555)  MP(P)                     Xi_croc_soc_g936708/MI0_0  MP(p) 
+         X72/X1312/M5(403.900,1717.555)  MP(P)                     Xi_croc_soc_g936708/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1321/M3(450.880,1709.715)  MP(P)                     Xi_croc_soc_g936700/M_u1_0  MP(p) 
+         X72/X1321/M4(451.470,1709.715)  MP(P)                     Xi_croc_soc_g936700/MI0_0  MP(p) 
+         X72/X1321/M5(452.060,1709.715)  MP(P)                     Xi_croc_soc_g936700/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1311/M3(382.000,1717.555)  MP(P)                     Xi_croc_soc_g936387/M_u1_0  MP(p) 
+         X72/X1311/M4(382.590,1717.555)  MP(P)                     Xi_croc_soc_g936387/MI0_0  MP(p) 
+         X72/X1311/M5(383.180,1717.555)  MP(P)                     Xi_croc_soc_g936387/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1310/M3(380.880,1721.965)  MP(P)                     Xi_croc_soc_g936481/M_u1_0  MP(p) 
+         X72/X1310/M4(381.470,1721.965)  MP(P)                     Xi_croc_soc_g936481/MI0_0  MP(p) 
+         X72/X1310/M5(382.060,1721.965)  MP(P)                     Xi_croc_soc_g936481/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1313/M3(406.640,1714.125)  MP(P)                     Xi_croc_soc_g936688/M_u1_0  MP(p) 
+         X72/X1313/M4(407.230,1714.125)  MP(P)                     Xi_croc_soc_g936688/MI0_0  MP(p) 
+         X72/X1313/M5(407.820,1714.125)  MP(P)                     Xi_croc_soc_g936688/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1323/M3(450.880,1721.965)  MP(P)                     Xi_croc_soc_g936385/M_u1_0  MP(p) 
+         X72/X1323/M4(451.470,1721.965)  MP(P)                     Xi_croc_soc_g936385/MI0_0  MP(p) 
+         X72/X1323/M5(452.060,1721.965)  MP(P)                     Xi_croc_soc_g936385/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1309/M3(369.120,1721.965)  MP(P)                     Xi_croc_soc_g936526/M_u1_0  MP(p) 
+         X72/X1309/M4(369.710,1721.965)  MP(P)                     Xi_croc_soc_g936526/MI0_0  MP(p) 
+         X72/X1309/M5(370.300,1721.965)  MP(P)                     Xi_croc_soc_g936526/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1320/M3(450.880,1706.285)  MP(P)                     Xi_croc_soc_g936709/M_u1_0  MP(p) 
+         X72/X1320/M4(451.470,1706.285)  MP(P)                     Xi_croc_soc_g936709/MI0_0  MP(p) 
+         X72/X1320/M5(452.060,1706.285)  MP(P)                     Xi_croc_soc_g936709/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1319/M3(450.880,1701.875)  MP(P)                     Xi_croc_soc_g936701/M_u1_0  MP(p) 
+         X72/X1319/M4(451.470,1701.875)  MP(P)                     Xi_croc_soc_g936701/MI0_0  MP(p) 
+         X72/X1319/M5(452.060,1701.875)  MP(P)                     Xi_croc_soc_g936701/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1314/M3(424.960,1717.555)  MP(P)                     Xi_croc_soc_g936711/M_u1_0  MP(p) 
+         X72/X1314/M4(424.370,1717.555)  MP(P)                     Xi_croc_soc_g936711/MI0_0  MP(p) 
+         X72/X1314/M5(423.780,1717.555)  MP(P)                     Xi_croc_soc_g936711/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X72/X1308/M3(365.760,1717.555)  MP(P)                     Xi_croc_soc_g936698/M_u1_0  MP(p) 
+         X72/X1308/M4(366.350,1717.555)  MP(P)                     Xi_croc_soc_g936698/MI0_0  MP(p) 
+         X72/X1308/M5(366.940,1717.555)  MP(P)                     Xi_croc_soc_g936698/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X62/X5260/M3(1624.480,847.315)  MP(P)                     Xi_croc_soc_g933124/M_u1_0  MP(p) 
+         X62/X5260/M4(1623.890,847.315)  MP(P)                     Xi_croc_soc_g933124/MI0_0  MP(p) 
+         X62/X5260/M5(1623.300,847.315)  MP(P)                     Xi_croc_soc_g933124/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X62/X5263/M3(1655.840,902.195)  MP(P)                     Xi_croc_soc_g934500/M_u1_0  MP(p) 
+         X62/X5263/M4(1655.250,902.195)  MP(P)                     Xi_croc_soc_g934500/MI0_0  MP(p) 
+         X62/X5263/M5(1654.660,902.195)  MP(P)                     Xi_croc_soc_g934500/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X62/X5264/M3(1655.440,898.765)  MP(P)                     Xi_croc_soc_g934520/M_u1_0  MP(p) 
+         X62/X5264/M4(1656.030,898.765)  MP(P)                     Xi_croc_soc_g934520/MI0_0  MP(p) 
+         X62/X5264/M5(1656.620,898.765)  MP(P)                     Xi_croc_soc_g934520/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X62/X5262/M3(1649.840,898.765)  MP(P)                     Xi_croc_soc_g934304/M_u1_0  MP(p) 
+         X62/X5262/M4(1650.430,898.765)  MP(P)                     Xi_croc_soc_g934304/MI0_0  MP(p) 
+         X62/X5262/M5(1651.020,898.765)  MP(P)                     Xi_croc_soc_g934304/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X64/X2959/M3(711.680,671.405)  MP(P)                      Xi_croc_soc_g940126/M_u1_0  MP(p) 
+         X64/X2959/M4(711.090,671.405)  MP(P)                      Xi_croc_soc_g940126/MI0_0  MP(p) 
+         X64/X2959/M5(710.500,671.405)  MP(P)                      Xi_croc_soc_g940126/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X62/X5261/M3(1645.920,902.195)  MP(P)                     Xi_croc_soc_g934299/M_u1_0  MP(p) 
+         X62/X5261/M4(1646.510,902.195)  MP(P)                     Xi_croc_soc_g934299/MI0_0  MP(p) 
+         X62/X5261/M5(1647.100,902.195)  MP(P)                     Xi_croc_soc_g934299/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X84/M20(608.990,555.865)  MP(P)                           Xi_croc_soc_g941358/M_u1  MP(p) 
+         X84/M21(609.540,555.865)  MP(P)                           Xi_croc_soc_g941358/MI1  MP(p) 
+         X84/M22(610.090,555.865)  MP(P)                           Xi_croc_soc_g941358/MI2  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X78/X1362/M3(490.080,1090.355)  MP(P)                     Xi_croc_soc_g934301/M_u1_0  MP(p) 
+         X78/X1362/M4(490.670,1090.355)  MP(P)                     Xi_croc_soc_g934301/MI0_0  MP(p) 
+         X78/X1362/M5(491.260,1090.355)  MP(P)                     Xi_croc_soc_g934301/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X78/X1361/M3(491.600,1098.195)  MP(P)                     Xi_croc_soc_g934303/M_u1_0  MP(p) 
+         X78/X1361/M4(491.010,1098.195)  MP(P)                     Xi_croc_soc_g934303/MI0_0  MP(p) 
+         X78/X1361/M5(490.420,1098.195)  MP(P)                     Xi_croc_soc_g934303/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X78/X1363/M3(490.640,1079.085)  MP(P)                     Xi_croc_soc_g934302/M_u1_0  MP(p) 
+         X78/X1363/M4(491.230,1079.085)  MP(P)                     Xi_croc_soc_g934302/MI0_0  MP(p) 
+         X78/X1363/M5(491.820,1079.085)  MP(P)                     Xi_croc_soc_g934302/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X58/X4685/M3(1655.280,1239.315)  MP(P)                    Xi_croc_soc_g846955/M_u1_0  MP(p) 
+         X58/X4685/M4(1654.690,1239.315)  MP(P)                    Xi_croc_soc_g846955/MI0_0  MP(p) 
+         X58/X4685/M5(1654.100,1239.315)  MP(P)                    Xi_croc_soc_g846955/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X58/X4684/M3(1654.720,1235.885)  MP(P)                    Xi_croc_soc_g846954/M_u1_0  MP(p) 
+         X58/X4684/M4(1654.130,1235.885)  MP(P)                    Xi_croc_soc_g846954/MI0_0  MP(p) 
+         X58/X4684/M5(1653.540,1235.885)  MP(P)                    Xi_croc_soc_g846954/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X58/X4686/M3(1656.560,1239.315)  MP(P)                    Xi_croc_soc_g846953/M_u1_0  MP(p) 
+         X58/X4686/M4(1657.150,1239.315)  MP(P)                    Xi_croc_soc_g846953/MI0_0  MP(p) 
+         X58/X4686/M5(1657.740,1239.315)  MP(P)                    Xi_croc_soc_g846953/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X58/X4687/M3(1657.120,1235.885)  MP(P)                    Xi_croc_soc_g847363/M_u1_0  MP(p) 
+         X58/X4687/M4(1657.710,1235.885)  MP(P)                    Xi_croc_soc_g847363/MI0_0  MP(p) 
+         X58/X4687/M5(1658.300,1235.885)  MP(P)                    Xi_croc_soc_g847363/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X58/X4683/M3(1631.360,1239.315)  MP(P)                    Xi_croc_soc_g844345/M_u1_0  MP(p) 
+         X58/X4683/M4(1631.950,1239.315)  MP(P)                    Xi_croc_soc_g844345/MI0_0  MP(p) 
+         X58/X4683/M5(1632.540,1239.315)  MP(P)                    Xi_croc_soc_g844345/MI1_0  MP(p) 
+
+       (_sup3v)                                                  (_sup3v)
+       Devices: 
+         X63/M7(1004.235,828.205)  MP(P)                           Xi_croc_soc_g931807/MI1-M_u1  MP(p) 
+         X63/M8(1004.845,828.205)  MP(P)                           Xi_croc_soc_g931807/MI1-M_u2  MP(p) 
+         X63/M9(1005.455,828.205)  MP(P)                           Xi_croc_soc_g931807/MI1-M_u3  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X57/X5318/M6(840.360,1431.885)  MP(P)                     Xi_croc_soc_g849687/MU1_0-M_u1  MP(p) 
+         X57/X5318/M7(841.080,1431.885)  MP(P)                     Xi_croc_soc_g849687/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X62/X4901/M6(1526.920,875.245)  MP(P)                     Xi_croc_soc_g759914/MU1_0-M_u1  MP(p) 
+         X62/X4901/M7(1527.640,875.245)  MP(P)                     Xi_croc_soc_g759914/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X103/X388/M6(165.560,428.365)  MP(P)                      Xg941833/MU1_0-M_u1  MP(p) 
+         X103/X388/M7(166.280,428.365)  MP(P)                      Xg941833/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X57/X5322/M6(884.040,1411.795)  MP(P)                     Xi_croc_soc_g937894/MU1_0-M_u1  MP(p) 
+         X57/X5322/M7(884.760,1411.795)  MP(P)                     Xi_croc_soc_g937894/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X78/X1267/M6(356.360,1126.125)  MP(P)                     Xi_croc_soc_g938567/MU1_0-M_u1  MP(p) 
+         X78/X1267/M7(355.640,1126.125)  MP(P)                     Xi_croc_soc_g938567/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X57/X5319/M6(842.040,1424.045)  MP(P)                     Xi_croc_soc_g849686/MU1_0-M_u1  MP(p) 
+         X57/X5319/M7(842.760,1424.045)  MP(P)                     Xi_croc_soc_g849686/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X67/M78(771.740,459.725)  MP(P)                           Xi_croc_soc_g763135/M_u7_0-M_u1  MP(p) 
+         X67/M79(772.460,459.725)  MP(P)                           Xi_croc_soc_g763135/M_u7_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X100/X292/M6(163.320,682.675)  MP(P)                      Xi_croc_soc_g941390/MU1_0-M_u1  MP(p) 
+         X100/X292/M7(164.040,682.675)  MP(P)                      Xi_croc_soc_g941390/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X100/X293/M6(168.360,679.245)  MP(P)                      Xi_croc_soc_g941403/MU1_0-M_u1  MP(p) 
+         X100/X293/M7(169.080,679.245)  MP(P)                      Xi_croc_soc_g941403/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X63/X4551/M6(1057.640,820.365)  MP(P)                     Xi_croc_soc_g931457/MU1_0-M_u1  MP(p) 
+         X63/X4551/M7(1058.360,820.365)  MP(P)                     Xi_croc_soc_g931457/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X57/X5316/M6(827.480,1431.885)  MP(P)                     Xi_croc_soc_g849683/MU1_0-M_u1  MP(p) 
+         X57/X5316/M7(828.200,1431.885)  MP(P)                     Xi_croc_soc_g849683/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X63/X4550/M6(1054.840,828.205)  MP(P)                     Xi_croc_soc_g931456/MU1_0-M_u1  MP(p) 
+         X63/X4550/M7(1055.560,828.205)  MP(P)                     Xi_croc_soc_g931456/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X62/X4899/M6(1049.800,839.475)  MP(P)                     Xi_croc_soc_g931471/MU1_0-M_u1  MP(p) 
+         X62/X4899/M7(1050.520,839.475)  MP(P)                     Xi_croc_soc_g931471/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X62/X4900/M6(1050.360,847.315)  MP(P)                     Xi_croc_soc_g931468/MU1_0-M_u1  MP(p) 
+         X62/X4900/M7(1051.080,847.315)  MP(P)                     Xi_croc_soc_g931468/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X63/X4552/M6(1058.200,815.955)  MP(P)                     Xi_croc_soc_g931458/MU1_0-M_u1  MP(p) 
+         X63/X4552/M7(1058.920,815.955)  MP(P)                     Xi_croc_soc_g931458/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X57/X5321/M6(878.840,1411.795)  MP(P)                     Xi_croc_soc_g937893/MU1_0-M_u1  MP(p) 
+         X57/X5321/M7(878.120,1411.795)  MP(P)                     Xi_croc_soc_g937893/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X57/X5323/M6(890.200,1419.635)  MP(P)                     Xi_croc_soc_g937895/MU1_0-M_u1  MP(p) 
+         X57/X5323/M7(890.920,1419.635)  MP(P)                     Xi_croc_soc_g937895/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X57/X5320/M6(872.840,1411.795)  MP(P)                     Xi_croc_soc_g937892/MU1_0-M_u1  MP(p) 
+         X57/X5320/M7(873.560,1411.795)  MP(P)                     Xi_croc_soc_g937892/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X57/X5317/M6(840.200,1427.475)  MP(P)                     Xi_croc_soc_g849690/MU1_0-M_u1  MP(p) 
+         X57/X5317/M7(839.480,1427.475)  MP(P)                     Xi_croc_soc_g849690/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X81/X1851/M6(253.880,737.555)  MP(P)                      Xi_croc_soc_g941384/MU1_0-M_u1  MP(p) 
+         X81/X1851/M7(253.160,737.555)  MP(P)                      Xi_croc_soc_g941384/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X67/M61(708.865,428.365)  MP(P)                           Xi_croc_soc_i_croc_i_core_wrap_i_ibex_ex_block_i_alu_i_add_105_53_g912/MI16_0-MI13  MP(p) 
+         X67/M63(709.520,428.365)  MP(P)                           Xi_croc_soc_i_croc_i_core_wrap_i_ibex_ex_block_i_alu_i_add_105_53_g912/MI16_0-MI12  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X60/M52(851.200,1065.465)  MP(P)                          Xi_croc_soc_g935180/MI19-MI13  MP(p) 
+         X60/M51(850.700,1065.465)  MP(P)                          Xi_croc_soc_g935180/MI19-MI12  MP(p) 
+
+       (_sdw4v)                                                  (_sdw4v)
+       Devices: 
+         X61/M0(847.555,1053.705)  MN(N)                           Xi_croc_soc_g934537/MI4-M_u8  MN(n) 
+         X61/M1(848.405,1053.705)  MN(N)                           Xi_croc_soc_g934537/MI4-M_u7  MN(n) 
+         X61/M2(849.250,1053.705)  MN(N)                           Xi_croc_soc_g934537/MI4-M_u6  MN(n) 
+         X61/M3(850.110,1053.705)  MN(N)                           Xi_croc_soc_g934537/MI4-M_u5  MN(n) 
+
+       (_sdw3v)                                                  (_sdw3v)
+       Devices: 
+         X81/X2490/M0(280.140,731.575)  MN(N)                      Xi_croc_soc_g939793/MI0_0-M_u6  MN(n) 
+         X81/X2490/M1(280.780,731.575)  MN(N)                      Xi_croc_soc_g939793/MI0_0-M_u5  MN(n) 
+         X81/X2490/M2(281.420,731.575)  MN(N)                      Xi_croc_soc_g939793/MI0_0-M_u4  MN(n) 
+
+       (_sdw3v)                                                  (_sdw3v)
+       Devices: 
+         X67/X5915/M0(702.100,379.465)  MN(N)                      Xi_croc_soc_g761313/MI0_0-M_u6  MN(n) 
+         X67/X5915/M1(701.460,379.465)  MN(N)                      Xi_croc_soc_g761313/MI0_0-M_u5  MN(n) 
+         X67/X5915/M2(700.820,379.465)  MN(N)                      Xi_croc_soc_g761313/MI0_0-M_u4  MN(n) 
+
+       (_sdw3v)                                                  (_sdw3v)
+       Devices: 
+         X67/X5917/M0(770.140,450.025)  MN(N)                      Xi_croc_soc_g763150/MI0_0-M_u6  MN(n) 
+         X67/X5917/M1(770.780,450.025)  MN(N)                      Xi_croc_soc_g763150/MI0_0-M_u5  MN(n) 
+         X67/X5917/M2(771.420,450.025)  MN(N)                      Xi_croc_soc_g763150/MI0_0-M_u4  MN(n) 
+
+       (_sdw3v)                                                  (_sdw3v)
+       Devices: 
+         X67/X5916/M0(762.580,457.175)  MN(N)                      Xi_croc_soc_g763160/MI0_0-M_u6  MN(n) 
+         X67/X5916/M1(761.940,457.175)  MN(N)                      Xi_croc_soc_g763160/MI0_0-M_u5  MN(n) 
+         X67/X5916/M2(761.300,457.175)  MN(N)                      Xi_croc_soc_g763160/MI0_0-M_u4  MN(n) 
+
+       (_sdw3v)                                                  (_sdw3v)
+       Devices: 
+         X67/X5918/M0(772.380,457.175)  MN(N)                      Xi_croc_soc_g763159/MI0_0-M_u6  MN(n) 
+         X67/X5918/M1(773.020,457.175)  MN(N)                      Xi_croc_soc_g763159/MI0_0-M_u5  MN(n) 
+         X67/X5918/M2(773.660,457.175)  MN(N)                      Xi_croc_soc_g763159/MI0_0-M_u4  MN(n) 
+
+       (_sdw3v)                                                  (_sdw3v)
+       Devices: 
+         X66/X6166/M0(751.020,512.055)  MN(N)                      Xi_croc_soc_g762459/M_u4_0-M_u6  MN(n) 
+         X66/X6166/M1(751.795,512.055)  MN(N)                      Xi_croc_soc_g762459/M_u4_0-M_u5  MN(n) 
+         X66/X6166/M2(752.565,512.055)  MN(N)                      Xi_croc_soc_g762459/M_u4_0-M_u4  MN(n) 
+
+       (_sdw3v)                                                  (_sdw3v)
+       Devices: 
+         X61/X6106/M0(852.380,1038.025)  MN(N)                     Xi_croc_soc_g934157/M_u4_0-M_u6  MN(n) 
+         X61/X6106/M1(853.155,1038.025)  MN(N)                     Xi_croc_soc_g934157/M_u4_0-M_u5  MN(n) 
+         X61/X6106/M2(853.925,1038.025)  MN(N)                     Xi_croc_soc_g934157/M_u4_0-M_u4  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X62/X6594/M0(1032.200,833.495)  MN(N)                     Xi_croc_soc_g931485/M_u2_0-M_u4  MN(n) 
+         X62/X6594/M1(1032.920,833.495)  MN(N)                     Xi_croc_soc_g931485/M_u2_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X62/X6051/M0(864.220,943.945)  MN(N)                      Xi_croc_soc_g936732/MU3_0-M_u4  MN(n) 
+         X62/X6051/M1(864.940,943.945)  MN(N)                      Xi_croc_soc_g936732/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X79/X2203/M0(343.140,990.985)  MN(N)                      Xi_croc_soc_g940133/MU3_0-M_u4  MN(n) 
+         X79/X2203/M1(342.420,990.985)  MN(N)                      Xi_croc_soc_g940133/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X61/X5752/M0(847.980,1030.185)  MN(N)                     Xi_croc_soc_g936728/MU3_0-M_u4  MN(n) 
+         X61/X5752/M1(848.700,1030.185)  MN(N)                     Xi_croc_soc_g936728/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X62/X6595/M0(1038.920,833.495)  MN(N)                     Xi_croc_soc_g931486/M_u2_0-M_u4  MN(n) 
+         X62/X6595/M1(1039.640,833.495)  MN(N)                     Xi_croc_soc_g931486/M_u2_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X66/X5942/M0(766.220,535.575)  MN(N)                      Xi_croc_soc_g763175/MU3_0-M_u4  MN(n) 
+         X66/X5942/M1(766.940,535.575)  MN(N)                      Xi_croc_soc_g763175/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X61/X5754/M0(863.660,1006.665)  MN(N)                     Xi_croc_soc_g936901/MU3_0-M_u4  MN(n) 
+         X61/X5754/M1(864.380,1006.665)  MN(N)                     Xi_croc_soc_g936901/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X61/X5747/M0(832.580,1022.345)  MN(N)                     Xi_croc_soc_g936733/MU3_0-M_u4  MN(n) 
+         X61/X5747/M1(831.860,1022.345)  MN(N)                     Xi_croc_soc_g936733/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X62/X6049/M0(860.020,935.415)  MN(N)                      Xi_croc_soc_g936730/MU3_0-M_u4  MN(n) 
+         X62/X6049/M1(859.300,935.415)  MN(N)                      Xi_croc_soc_g936730/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X61/X5755/M0(889.980,1030.185)  MN(N)                     Xi_croc_soc_g936318/MU3_0-M_u4  MN(n) 
+         X61/X5755/M1(890.700,1030.185)  MN(N)                     Xi_croc_soc_g936318/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X61/X5751/M0(847.420,1045.175)  MN(N)                     Xi_croc_soc_g936326/MU3_0-M_u4  MN(n) 
+         X61/X5751/M1(848.140,1045.175)  MN(N)                     Xi_croc_soc_g936326/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X62/X6050/M0(863.660,904.055)  MN(N)                      Xi_croc_soc_g936875/MU3_0-M_u4  MN(n) 
+         X62/X6050/M1(864.380,904.055)  MN(N)                      Xi_croc_soc_g936875/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X62/X6048/M0(858.340,873.385)  MN(N)                      Xi_croc_soc_g937570/MU3_0-M_u4  MN(n) 
+         X62/X6048/M1(857.620,873.385)  MN(N)                      Xi_croc_soc_g937570/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X56/X4906/M1(881.180,1469.225)  MN(N)                     Xi_croc_soc_g847387/MI11  MN(n) 
+         X56/X4906/M2(881.820,1469.225)  MN(N)                     Xi_croc_soc_g847387/MI10  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X73/X1857/M0(448.700,1601.815)  MN(N)                     Xi_croc_soc_g937268/MU3_0-M_u4  MN(n) 
+         X73/X1857/M1(449.420,1601.815)  MN(N)                     Xi_croc_soc_g937268/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X66/X5943/M0(819.980,472.855)  MN(N)                      Xi_croc_soc_g936656/MU3_0-M_u4  MN(n) 
+         X66/X5943/M1(820.700,472.855)  MN(N)                      Xi_croc_soc_g936656/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X61/X5748/M0(836.220,1029.495)  MN(N)                     Xi_croc_soc_g936731/MU3_0-M_u4  MN(n) 
+         X61/X5748/M1(836.940,1029.495)  MN(N)                     Xi_croc_soc_g936731/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X62/X6593/M0(1016.280,834.185)  MN(N)                     Xi_croc_soc_g931483/M_u2_0-M_u4  MN(n) 
+         X62/X6593/M1(1015.560,834.185)  MN(N)                     Xi_croc_soc_g931483/M_u2_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X62/X6053/M0(911.540,936.105)  MN(N)                      Xi_croc_soc_g933404/MU3_0-M_u4  MN(n) 
+         X62/X6053/M1(910.820,936.105)  MN(N)                      Xi_croc_soc_g933404/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X67/X5340/M2(637.660,370.935)  MN(N)                      Xi_croc_soc_g920128/MU36_0-M_u4  MN(n) 
+         X67/X5340/M3(638.380,370.935)  MN(N)                      Xi_croc_soc_g920128/MU36_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X84/X2300/M0(417.900,519.895)  MN(N)                      Xi_croc_soc_g935339/MU3_0-M_u4  MN(n) 
+         X84/X2300/M1(418.620,519.895)  MN(N)                      Xi_croc_soc_g935339/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X84/X1646/M1(550.220,489.225)  MN(N)                      Xi_croc_soc_i_croc_i_core_wrap_i_ibex_ex_block_i_alu_i_add_105_53_g871/MI11  MN(n) 
+         X84/X1646/M2(550.860,489.225)  MN(N)                      Xi_croc_soc_i_croc_i_core_wrap_i_ibex_ex_block_i_alu_i_add_105_53_g871/MI10  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X80/X2456/M0(352.940,896.905)  MN(N)                      Xi_croc_soc_g939570/MU3_0-M_u4  MN(n) 
+         X80/X2456/M1(353.660,896.905)  MN(N)                      Xi_croc_soc_g939570/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X56/X4905/M1(857.660,1469.225)  MN(N)                     Xi_croc_soc_g847214/MI11  MN(n) 
+         X56/X4905/M2(858.300,1469.225)  MN(N)                     Xi_croc_soc_g847214/MI10  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X62/X6054/M0(915.460,872.695)  MN(N)                      Xi_croc_soc_g933129/MU3_0-M_u4  MN(n) 
+         X62/X6054/M1(914.740,872.695)  MN(N)                      Xi_croc_soc_g933129/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X66/X5916/M2(680.220,465.015)  MN(N)                      Xi_croc_soc_g920118/MU36_0-M_u4  MN(n) 
+         X66/X5916/M3(680.940,465.015)  MN(N)                      Xi_croc_soc_g920118/MU36_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X67/X5341/M2(643.260,370.935)  MN(N)                      Xi_croc_soc_g920130/MU36_0-M_u4  MN(n) 
+         X67/X5341/M3(643.980,370.935)  MN(N)                      Xi_croc_soc_g920130/MU36_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X84/X1645/M1(482.980,559.095)  MN(N)                      Xi_croc_soc_g920815/MI11  MN(n) 
+         X84/X1645/M2(482.340,559.095)  MN(N)                      Xi_croc_soc_g920815/MI10  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X79/X2201/M0(303.940,974.615)  MN(N)                      Xi_croc_soc_g939568/MU3_0-M_u4  MN(n) 
+         X79/X2201/M1(303.220,974.615)  MN(N)                      Xi_croc_soc_g939568/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X62/X6003/M2(1655.180,842.025)  MN(N)                     Xi_croc_soc_g759625/MU36_0-M_u4  MN(n) 
+         X62/X6003/M3(1655.900,842.025)  MN(N)                     Xi_croc_soc_g759625/MU36_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X61/X5749/M0(841.260,1029.495)  MN(N)                     Xi_croc_soc_g936897/MU3_0-M_u4  MN(n) 
+         X61/X5749/M1(841.980,1029.495)  MN(N)                     Xi_croc_soc_g936897/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X65/X2689/M1(750.100,591.145)  MN(N)                      Xi_croc_soc_g763184/MI11  MN(n) 
+         X65/X2689/M2(749.460,591.145)  MN(N)                      Xi_croc_soc_g763184/MI10  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X62/X6591/M0(1007.880,834.185)  MN(N)                     Xi_croc_soc_g931481/M_u2_0-M_u4  MN(n) 
+         X62/X6591/M1(1007.160,834.185)  MN(N)                     Xi_croc_soc_g931481/M_u2_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X62/X6592/M0(1009.240,841.335)  MN(N)                     Xi_croc_soc_g931480/M_u2_0-M_u4  MN(n) 
+         X62/X6592/M1(1009.960,841.335)  MN(N)                     Xi_croc_soc_g931480/M_u2_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X100/X255/M1(194.620,668.855)  MN(N)                      Xi_croc_soc_g936669/MI11  MN(n) 
+         X100/X255/M2(195.260,668.855)  MN(N)                      Xi_croc_soc_g936669/MI10  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X60/X3984/M0(638.260,1092.905)  MN(N)                     Xi_croc_soc_g934946/MU3_0-M_u4  MN(n) 
+         X60/X3984/M1(637.540,1092.905)  MN(N)                     Xi_croc_soc_g934946/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X61/X5756/M0(899.500,1006.665)  MN(N)                     Xi_croc_soc_g933398/MU3_0-M_u4  MN(n) 
+         X61/X5756/M1(900.220,1006.665)  MN(N)                     Xi_croc_soc_g933398/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X60/X3985/M0(642.460,1100.055)  MN(N)                     Xi_croc_soc_g935342/MU3_0-M_u4  MN(n) 
+         X60/X3985/M1(643.180,1100.055)  MN(N)                     Xi_croc_soc_g935342/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X81/X2477/M0(422.920,802.825)  MN(N)                      Xg941580/M_u2_0-M_u4  MN(n) 
+         X81/X2477/M1(423.640,802.825)  MN(N)                      Xg941580/M_u2_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X61/X5758/M0(905.100,998.135)  MN(N)                      Xi_croc_soc_g933397/MU3_0-M_u4  MN(n) 
+         X61/X5758/M1(905.820,998.135)  MN(N)                      Xi_croc_soc_g933397/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X79/X2202/M0(306.460,1006.665)  MN(N)                     Xi_croc_soc_g939562/MU3_0-M_u4  MN(n) 
+         X79/X2202/M1(307.180,1006.665)  MN(N)                     Xi_croc_soc_g939562/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X61/X5757/M0(907.060,990.295)  MN(N)                      Xi_croc_soc_g933394/MU3_0-M_u4  MN(n) 
+         X61/X5757/M1(906.340,990.295)  MN(N)                      Xi_croc_soc_g933394/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X60/X3141/M1(643.180,1092.905)  MN(N)                     Xi_croc_soc_g935341/MI11  MN(n) 
+         X60/X3141/M2(643.820,1092.905)  MN(N)                     Xi_croc_soc_g935341/MI10  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X61/X5753/M0(865.620,966.775)  MN(N)                      Xi_croc_soc_g936912/MU3_0-M_u4  MN(n) 
+         X61/X5753/M1(864.900,966.775)  MN(N)                      Xi_croc_soc_g936912/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X81/X2478/M0(432.440,809.975)  MN(N)                      Xg941581/M_u2_0-M_u4  MN(n) 
+         X81/X2478/M1(433.160,809.975)  MN(N)                      Xg941581/M_u2_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X79/X2200/M0(299.180,1006.665)  MN(N)                     Xi_croc_soc_g939567/MU3_0-M_u4  MN(n) 
+         X79/X2200/M1(299.900,1006.665)  MN(N)                     Xi_croc_soc_g939567/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X61/X5750/M0(844.900,1021.655)  MN(N)                     Xi_croc_soc_g937567/MU3_0-M_u4  MN(n) 
+         X61/X5750/M1(844.180,1021.655)  MN(N)                     Xi_croc_soc_g937567/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X60/X3964/M2(852.700,1084.375)  MN(N)                     Xi_croc_soc_g935920/MU36_0-M_u4  MN(n) 
+         X60/X3964/M3(853.420,1084.375)  MN(N)                     Xi_croc_soc_g935920/MU36_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X66/X5915/M2(653.340,465.015)  MN(N)                      Xi_croc_soc_g920126/MU36_0-M_u4  MN(n) 
+         X66/X5915/M3(654.060,465.015)  MN(N)                      Xi_croc_soc_g920126/MU36_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X81/X2373/M0(610.820,755.095)  MN(N)                      Xi_croc_soc_g931959/MU3_0-M_u4  MN(n) 
+         X81/X2373/M1(610.100,755.095)  MN(N)                      Xi_croc_soc_g931959/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X79/X2204/M0(378.700,1022.345)  MN(N)                     Xi_croc_soc_g936660/MU3_0-M_u4  MN(n) 
+         X79/X2204/M1(379.420,1022.345)  MN(N)                     Xi_croc_soc_g936660/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X62/X6052/M0(867.300,936.105)  MN(N)                      Xi_croc_soc_g936729/MU3_0-M_u4  MN(n) 
+         X62/X6052/M1(866.580,936.105)  MN(N)                      Xi_croc_soc_g936729/MU3_0-M_u3  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X63/X6746/M2(1168.255,770.775)  MN(N)                     Xi_croc_soc_g919302/MI12  MN(n) 
+         X63/X6746/M3(1167.600,770.775)  MN(N)                     Xi_croc_soc_g919302/MI2  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X63/X6742/M2(1150.145,771.465)  MN(N)                     Xi_croc_soc_g919292/MI12  MN(n) 
+         X63/X6742/M3(1150.800,771.465)  MN(N)                     Xi_croc_soc_g919292/MI2  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X63/X6740/M2(1149.585,762.935)  MN(N)                     Xi_croc_soc_g919306/MI12  MN(n) 
+         X63/X6740/M3(1150.240,762.935)  MN(N)                     Xi_croc_soc_g919306/MI2  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X63/X6739/M2(1142.495,778.615)  MN(N)                     Xi_croc_soc_g919303/MI12  MN(n) 
+         X63/X6739/M3(1141.840,778.615)  MN(N)                     Xi_croc_soc_g919303/MI2  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X63/X6747/M2(1222.385,794.295)  MN(N)                     Xi_croc_soc_g919316/MI12  MN(n) 
+         X63/X6747/M3(1223.040,794.295)  MN(N)                     Xi_croc_soc_g919316/MI2  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X64/X3750/M2(1117.295,700.905)  MN(N)                     Xi_croc_soc_g918459/MI12  MN(n) 
+         X64/X3750/M3(1116.640,700.905)  MN(N)                     Xi_croc_soc_g918459/MI2  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X63/X6744/M2(1150.705,723.735)  MN(N)                     Xi_croc_soc_g918445/MI12  MN(n) 
+         X63/X6744/M3(1151.360,723.735)  MN(N)                     Xi_croc_soc_g918445/MI2  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X64/X3751/M2(1128.495,693.065)  MN(N)                     Xi_croc_soc_g918453/MI12  MN(n) 
+         X64/X3751/M3(1127.840,693.065)  MN(N)                     Xi_croc_soc_g918453/MI2  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X64/X3752/M2(1133.535,700.215)  MN(N)                     Xi_croc_soc_g918457/MI12  MN(n) 
+         X64/X3752/M3(1132.880,700.215)  MN(N)                     Xi_croc_soc_g918457/MI2  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X63/X6741/M2(1150.145,715.895)  MN(N)                     Xi_croc_soc_g918454/MI12  MN(n) 
+         X63/X6741/M3(1150.800,715.895)  MN(N)                     Xi_croc_soc_g918454/MI2  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X64/X3753/M2(1141.745,700.905)  MN(N)                     Xi_croc_soc_g918456/MI12  MN(n) 
+         X64/X3753/M3(1142.400,700.905)  MN(N)                     Xi_croc_soc_g918456/MI2  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X63/X6745/M2(1159.295,763.625)  MN(N)                     Xi_croc_soc_g919305/MI12  MN(n) 
+         X63/X6745/M3(1158.640,763.625)  MN(N)                     Xi_croc_soc_g919305/MI2  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X63/X6737/M2(1142.495,708.745)  MN(N)                     Xi_croc_soc_g918458/MI12  MN(n) 
+         X63/X6737/M3(1141.840,708.745)  MN(N)                     Xi_croc_soc_g918458/MI2  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X63/X6738/M2(1142.495,771.465)  MN(N)                     Xi_croc_soc_g919300/MI12  MN(n) 
+         X63/X6738/M3(1141.840,771.465)  MN(N)                     Xi_croc_soc_g919300/MI2  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X63/X6743/M2(1150.895,787.145)  MN(N)                     Xi_croc_soc_g919301/MI12  MN(n) 
+         X63/X6743/M3(1150.240,787.145)  MN(N)                     Xi_croc_soc_g919301/MI2  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X63/X6736/M2(1141.185,762.935)  MN(N)                     Xi_croc_soc_g919304/MI12  MN(n) 
+         X63/X6736/M3(1141.840,762.935)  MN(N)                     Xi_croc_soc_g919304/MI2  MN(n) 
+
+       (_sdw2v)                                                  (_sdw2v)
+       Devices: 
+         X60/M16(853.660,1067.695)  MN(N)                          Xi_croc_soc_g935180/MI17_0-M_u11  MN(n) 
+         X60/M17(854.100,1067.695)  MN(N)                          Xi_croc_soc_g935180/MI17_0-M_u10  MN(n) 
+
+       X1/X0(1965.000,794.600)  PVDD2CDG                         XIO_VDDIO_bottom  PVDD2CDG
+       X27/X0(0.000,855.400)  PVDD2CDG                           XIO_VDDIO_left  PVDD2CDG
+       X53/X1(794.600,1851.285)  PVDD2CDG                        XIO_VDDIO_right  PVDD2CDG
+       X70/X9(899.600,0.000)  PVDD1CDG                           XIO_VDD_top  PVDD1CDG
+       X53/X10(899.600,1850.000)  PVDD1CDG                       XIO_VDD_right  PVDD1CDG
+       X26/X0(0.000,960.400)  PVDD1CDG                           XIO_VDD_left  PVDD1CDG
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X84/X2342/M6(444.850,506.765)  MP(P)                      Xi_croc_soc_g941352/MU1_0-M_u1  MP(p) 
+         X84/X2342/M7(444.410,506.765)  MP(P)                      Xi_croc_soc_g941352/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X84/X2342/M9(443.260,506.765)  MP(P)                      Xi_croc_soc_g941352/MU1_1-M_u1  MP(p) 
+         X84/X2342/M8(443.690,506.765)  MP(P)                      Xi_croc_soc_g941352/MU1_1-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X84/X2342/M10(442.540,506.765)  MP(P)                     Xi_croc_soc_g941352/MU1_2-M_u1  MP(p) 
+         X84/X2342/M11(442.110,506.765)  MP(P)                     Xi_croc_soc_g941352/MU1_2-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X79/X2361/M6(316.050,1019.795)  MP(P)                     Xi_croc_soc_g941399/MU1_0-M_u1  MP(p) 
+         X79/X2361/M7(315.610,1019.795)  MP(P)                     Xi_croc_soc_g941399/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X79/X2361/M9(314.460,1019.795)  MP(P)                     Xi_croc_soc_g941399/MU1_1-M_u1  MP(p) 
+         X79/X2361/M8(314.890,1019.795)  MP(P)                     Xi_croc_soc_g941399/MU1_1-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X79/X2361/M10(313.740,1019.795)  MP(P)                    Xi_croc_soc_g941399/MU1_2-M_u1  MP(p) 
+         X79/X2361/M11(313.310,1019.795)  MP(P)                    Xi_croc_soc_g941399/MU1_2-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X84/X2341/M6(430.850,494.515)  MP(P)                      Xi_croc_soc_g761035/MU1_0-M_u1  MP(p) 
+         X84/X2341/M7(430.410,494.515)  MP(P)                      Xi_croc_soc_g761035/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X84/X2341/M9(429.260,494.515)  MP(P)                      Xi_croc_soc_g761035/MU1_1-M_u1  MP(p) 
+         X84/X2341/M8(429.690,494.515)  MP(P)                      Xi_croc_soc_g761035/MU1_1-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X84/X2341/M10(428.540,494.515)  MP(P)                     Xi_croc_soc_g761035/MU1_2-M_u1  MP(p) 
+         X84/X2341/M11(428.110,494.515)  MP(P)                     Xi_croc_soc_g761035/MU1_2-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X67/X5914/M6(775.950,439.635)  MP(P)                      Xi_croc_soc_g763292/MU1_0-M_u1  MP(p) 
+         X67/X5914/M7(776.390,439.635)  MP(P)                      Xi_croc_soc_g763292/MU1_0-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X67/X5914/M9(777.540,439.635)  MP(P)                      Xi_croc_soc_g763292/MU1_1-M_u1  MP(p) 
+         X67/X5914/M8(777.110,439.635)  MP(P)                      Xi_croc_soc_g763292/MU1_1-M_u2  MP(p) 
+
+       (_sup2v)                                                  (_sup2v)
+       Devices: 
+         X67/X5914/M10(778.260,439.635)  MP(P)                     Xi_croc_soc_g763292/MU1_2-M_u1  MP(p) 
+         X67/X5914/M11(778.690,439.635)  MP(P)                     Xi_croc_soc_g763292/MU1_2-M_u2  MP(p) 
+
+       X43/X5(1850.000,1004.600)  PVSS2CDG                       XIO_VSSIO_bottom  PVSS2CDG
+       X53/X22(1004.600,1850.000)  PVSS2CDG                      XIO_VSSIO_left  PVSS2CDG
+       X70/X21(1004.600,0.000)  PVSS2CDG                         XIO_VSSIO_right  PVSS2CDG
+       X70/X8(1109.600,0.000)  PVSS1CDG                          XIO_VSS_top  PVSS1CDG
+       X53/X9(1109.600,1850.000)  PVSS1CDG                       XIO_VSS_right  PVSS1CDG
+       X25/X0(0.000,1170.400)  PVSS1CDG                          XIO_VSS_left  PVSS1CDG
+
+
+
+o Matched Mosfets Which Have Been Unequally Reduced:
+
+       X67/X5914/M2(776.965,441.495)                             Xi_croc_soc_g763292/MU1_0-M_u4
+       X67/X5914/M3(778.880,441.495)                             Xi_croc_soc_g763292/MU1_3-M_u4
+       ** missing smashed mosfet **                              Xi_croc_soc_g763292/MU1_2-M_u4
+       ** missing smashed mosfet **                              Xi_croc_soc_g763292/MU1_1-M_u4
+
+       X67/X5914/M1(775.950,441.495)                             Xi_croc_soc_g763292/MU1_0-M_u3
+       X67/X5914/M4(779.840,441.495)                             Xi_croc_soc_g763292/MU1_3-M_u3
+       ** missing smashed mosfet **                              Xi_croc_soc_g763292/MU1_2-M_u3
+       ** missing smashed mosfet **                              Xi_croc_soc_g763292/MU1_1-M_u3
+
+       X84/X2341/M2(429.835,496.375)                             Xi_croc_soc_g761035/MU1_0-M_u4
+       X84/X2341/M3(427.920,496.375)                             Xi_croc_soc_g761035/MU1_3-M_u4
+       ** missing smashed mosfet **                              Xi_croc_soc_g761035/MU1_2-M_u4
+       ** missing smashed mosfet **                              Xi_croc_soc_g761035/MU1_1-M_u4
+
+       X84/X2341/M1(430.850,496.375)                             Xi_croc_soc_g761035/MU1_0-M_u3
+       X84/X2341/M4(426.960,496.375)                             Xi_croc_soc_g761035/MU1_3-M_u3
+       ** missing smashed mosfet **                              Xi_croc_soc_g761035/MU1_2-M_u3
+       ** missing smashed mosfet **                              Xi_croc_soc_g761035/MU1_1-M_u3
+
+       X79/X2361/M2(315.035,1021.655)                            Xi_croc_soc_g941399/MU1_0-M_u4
+       X79/X2361/M3(313.120,1021.655)                            Xi_croc_soc_g941399/MU1_3-M_u4
+       ** missing smashed mosfet **                              Xi_croc_soc_g941399/MU1_2-M_u4
+       ** missing smashed mosfet **                              Xi_croc_soc_g941399/MU1_1-M_u4
+
+       X79/X2361/M1(316.050,1021.655)                            Xi_croc_soc_g941399/MU1_0-M_u3
+       X79/X2361/M4(312.160,1021.655)                            Xi_croc_soc_g941399/MU1_3-M_u3
+       ** missing smashed mosfet **                              Xi_croc_soc_g941399/MU1_2-M_u3
+       ** missing smashed mosfet **                              Xi_croc_soc_g941399/MU1_1-M_u3
+
+       X84/X2342/M2(443.835,504.905)                             Xi_croc_soc_g941352/MU1_0-M_u4
+       X84/X2342/M3(441.920,504.905)                             Xi_croc_soc_g941352/MU1_3-M_u4
+       ** missing smashed mosfet **                              Xi_croc_soc_g941352/MU1_2-M_u4
+       ** missing smashed mosfet **                              Xi_croc_soc_g941352/MU1_1-M_u4
+
+       X84/X2342/M1(444.850,504.905)                             Xi_croc_soc_g941352/MU1_0-M_u3
+       X84/X2342/M4(440.960,504.905)                             Xi_croc_soc_g941352/MU1_3-M_u3
+       ** missing smashed mosfet **                              Xi_croc_soc_g941352/MU1_2-M_u3
+       ** missing smashed mosfet **                              Xi_croc_soc_g941352/MU1_1-M_u3
+
+       X63/M1(1004.965,826.345)                                  Xi_croc_soc_g931807/MI1-M_u5
+       ** missing smashed mosfet **                              Xi_croc_soc_g931807/MU42-M_u5
+
+       X63/M0(1004.235,826.345)                                  Xi_croc_soc_g931807/MI1-M_u4
+       ** missing smashed mosfet **                              Xi_croc_soc_g931807/MU42-M_u4
+
+       X63/M2(1005.765,826.345)                                  Xi_croc_soc_g931807/MI1-M_u6
+       ** missing smashed mosfet **                              Xi_croc_soc_g931807/MU42-M_u6
+
+       X62/X6331/M0(1203.960,920.485)                            XFE_OFC380_i_croc_soc_n_12232/M_u2_0
+       X62/X6331/M1(1204.680,920.485)                            XFE_OFC380_i_croc_soc_n_12232/M_u2_2
+       ** missing smashed mosfet **                              XFE_OFC380_i_croc_soc_n_12232/M_u2_1
+
+       X72/X1482/M0(424.440,1735.845)                            XFE_OFC915_i_croc_soc_synced_rst_n/M_u2_0
+       X72/X1482/M1(425.160,1735.845)                            XFE_OFC915_i_croc_soc_synced_rst_n/M_u2_2
+       ** missing smashed mosfet **                              XFE_OFC915_i_croc_soc_synced_rst_n/M_u2_1
+
+       X73/X1865/M0(363.400,1593.915)                            XFE_OFC918_i_croc_soc_synced_rst_n/M_u2_0
+       X73/X1865/M1(364.120,1593.915)                            XFE_OFC918_i_croc_soc_synced_rst_n/M_u2_2
+       ** missing smashed mosfet **                              XFE_OFC918_i_croc_soc_synced_rst_n/M_u2_1
+
+       X73/X1864/M0(358.360,1593.915)                            XFE_OFC921_i_croc_soc_synced_rst_n/M_u2_0
+       X73/X1864/M1(359.080,1593.915)                            XFE_OFC921_i_croc_soc_synced_rst_n/M_u2_2
+       ** missing smashed mosfet **                              XFE_OFC921_i_croc_soc_synced_rst_n/M_u2_1
+
+       X73/X1866/M0(475.400,1594.725)                            XFE_OFC917_i_croc_soc_synced_rst_n/M_u2_0
+       X73/X1866/M1(476.120,1594.725)                            XFE_OFC917_i_croc_soc_synced_rst_n/M_u2_2
+       ** missing smashed mosfet **                              XFE_OFC917_i_croc_soc_synced_rst_n/M_u2_1
+
+       X75/X2517/M0(293.400,1414.405)                            XFE_OFC925_i_croc_soc_synced_rst_n/M_u2_0
+       X75/X2517/M1(294.120,1414.405)                            XFE_OFC925_i_croc_soc_synced_rst_n/M_u2_2
+       ** missing smashed mosfet **                              XFE_OFC925_i_croc_soc_synced_rst_n/M_u2_1
+
+       X75/X2516/M0(250.280,1405.755)                            XFE_OFC926_i_croc_soc_synced_rst_n/M_u2_0
+       X75/X2516/M1(251.000,1405.755)                            XFE_OFC926_i_croc_soc_synced_rst_n/M_u2_2
+       ** missing smashed mosfet **                              XFE_OFC926_i_croc_soc_synced_rst_n/M_u2_1
+
+       X74/X2247/M0(358.360,1539.845)                            XFE_OFC920_i_croc_soc_synced_rst_n/M_u2_0
+       X74/X2247/M1(359.080,1539.845)                            XFE_OFC920_i_croc_soc_synced_rst_n/M_u2_2
+       ** missing smashed mosfet **                              XFE_OFC920_i_croc_soc_synced_rst_n/M_u2_1
+
+       X74/X2246/M0(237.400,1539.845)                            XFE_OFC923_i_croc_soc_synced_rst_n/M_u2_0
+       X74/X2246/M1(238.120,1539.845)                            XFE_OFC923_i_croc_soc_synced_rst_n/M_u2_2
+       ** missing smashed mosfet **                              XFE_OFC923_i_croc_soc_synced_rst_n/M_u2_1
+
+       X67/X5485/M0(790.120,441.435)                             XFE_OFC1110_i_croc_soc_n_21314/M_u2_0
+       X67/X5485/M1(790.840,441.435)                             XFE_OFC1110_i_croc_soc_n_21314/M_u2_2
+       ** missing smashed mosfet **                              XFE_OFC1110_i_croc_soc_n_21314/M_u2_1
+
+       X75/X2518/M0(571.160,1343.845)                            XFE_OFC875_i_croc_soc_synced_rst_n/M_u2_0
+       X75/X2518/M1(571.880,1343.845)                            XFE_OFC875_i_croc_soc_synced_rst_n/M_u2_2
+       ** missing smashed mosfet **                              XFE_OFC875_i_croc_soc_synced_rst_n/M_u2_1
+
+       X79/X2292/M0(526.360,998.075)                             XFE_OFC885_i_croc_soc_synced_rst_n/M_u2_0
+       X79/X2292/M1(527.080,998.075)                             XFE_OFC885_i_croc_soc_synced_rst_n/M_u2_2
+       ** missing smashed mosfet **                              XFE_OFC885_i_croc_soc_synced_rst_n/M_u2_1
+
+       X80/X2515/M0(502.280,834.245)                             XFE_OFC931_i_croc_soc_synced_rst_n/M_u2_0
+       X80/X2515/M1(503.000,834.245)                             XFE_OFC931_i_croc_soc_synced_rst_n/M_u2_2
+       ** missing smashed mosfet **                              XFE_OFC931_i_croc_soc_synced_rst_n/M_u2_1
+
+       X61/X5983/M0(1513.640,1021.595)                           XFE_OFC842_i_croc_soc_synced_rst_n/M_u2_0
+       X61/X5983/M1(1514.360,1021.595)                           XFE_OFC842_i_croc_soc_synced_rst_n/M_u2_2
+       ** missing smashed mosfet **                              XFE_OFC842_i_croc_soc_synced_rst_n/M_u2_1
+
+       X77/X1723/M0(564.440,1194.075)                            XFE_OFC880_i_croc_soc_synced_rst_n/M_u2_0
+       X77/X1723/M1(565.160,1194.075)                            XFE_OFC880_i_croc_soc_synced_rst_n/M_u2_2
+       ** missing smashed mosfet **                              XFE_OFC880_i_croc_soc_synced_rst_n/M_u2_1
+
+       X79/X2291/M0(521.320,998.885)                             XFE_OFC884_i_croc_soc_synced_rst_n/M_u2_0
+       X79/X2291/M1(522.040,998.885)                             XFE_OFC884_i_croc_soc_synced_rst_n/M_u2_2
+       ** missing smashed mosfet **                              XFE_OFC884_i_croc_soc_synced_rst_n/M_u2_1
+
+       X72/X1483/M0(435.640,1735.845)                            XFE_OFC912_i_croc_soc_synced_rst_n/M_u2_0
+       X72/X1483/M1(436.360,1735.845)                            XFE_OFC912_i_croc_soc_synced_rst_n/M_u2_2
+       ** missing smashed mosfet **                              XFE_OFC912_i_croc_soc_synced_rst_n/M_u2_1
+
+
+
+**************************************************************************************************************
+                                         SUMMARY
+**************************************************************************************************************
+
+Total CPU Time:      13 sec
+Total Elapsed Time:  14 sec

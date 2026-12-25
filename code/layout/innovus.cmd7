@@ -1,0 +1,88 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Tue Dec  8 22:29:41 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.19-s058_1 (64bit) 04/04/2024 09:59 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.19-s058_1 NR231113-0413/21_19-UB (database version 18.20.605) {superthreading v2.17}
+#@(#)CDS: AAE 21.19-s004 (64bit) 04/04/2024 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.19-s010_1 () Mar 27 2024 01:55:37 ( )
+#@(#)CDS: SYNTECH 21.19-s002_1 () Sep  6 2023 22:17:00 ( )
+#@(#)CDS: CPE v21.19-s026
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s966 (64bit) Wed Mar 8 10:22:20 PST 2023 (Linux 3.10.0-693.el7.x86_64)
+
+read_db out/final_route.db
+#@ source area_breakdown.tcl
+#@ Begin verbose source (pre): source area_breakdown.tcl
+proc cell_kind {c} {
+  if {[string match FILL*    $c]} {return "physical: fillers"}
+  if {[string match TAPCELL* $c]} {return "physical: well taps"}
+  if {[string match ANTENNA* $c]} {return "physical: antenna diodes"}
+  if {[regexp {^P[A-Z0-9]+} $c] && ![regexp {^PRO} $c]} {return "IO pads + pad fillers"}
+  return "logic"
+}
+proc is_seq {c} { return [regexp {^(SDF|EDF|DF|LH|LN)} $c] }
+set groups {
+  "eth: TX buffer (eth_sram)"   *i_user_eth_i_top_i_buf_i_tx_mem*
+  "eth: RX buffer (eth_sram)"   *i_user_eth_i_top_i_buf_i_rx_mem*
+  "eth: buffer control"         *i_user_eth_i_top_i_buf*
+  "eth: ethernet_tx"            *i_user_eth_i_top_i_tx*
+  "eth: ethernet_rx"            *i_user_eth_i_top_i_rx*
+  "eth: eth_regs"               *i_user_eth_i_top_i_regs*
+  "eth: rmii"                   *i_user_eth_i_top_i_rmii*
+  "eth: other"                  *i_user_eth*
+  "croc: CPU core"              *i_core_wrap*
+  "croc: SRAM"                  *sram*
+  "croc: rest of SoC"           *i_croc_soc*
+}
+array set A {};
+array set N {};
+array set S {};
+array set T {}
+foreach i [get_db insts] {
+  set c [get_db $i .base_cell.name]
+  set a [get_db $i .base_cell.area]
+  set k [cell_kind $c]
+  if {$k eq "logic"} {
+    set g "added by Innovus (clock tree, buffers, tie cells)"
+    set n [get_db $i .name]
+    foreach {lbl pat} $groups { if {[string match $pat $n]} { set g $lbl; break } }
+    set k $g
+    if {![info exists T($c)]} { set T($c) 0 }
+    set T($c) [expr {$T($c) + $a}]
+  }
+  foreach arr {A N S} { if {![info exists ${arr}($k)]} { set ${arr}($k) 0 } }
+  set A($k) [expr {$A($k) + $a}]; incr N($k)
+  if {[is_seq $c]} { incr S($k) }
+}
+set core 0
+catch { foreach r [get_db rows] { lassign [join [get_db $r .rect]] x1 y1 x2 y2; set core [expr {$core + ($x2-$x1)*($y2-$y1)}] } }
+set logic 0;
+set eth 0
+foreach k [array names A] {
+  if {![string match physical* $k] && $k ne "IO pads + pad fillers"} { set logic [expr {$logic + $A($k)}] }
+  if {[string match eth:* $k]} { set eth [expr {$eth + $A($k)}] }
+}
+set f [open reports/area_breakdown.rpt w]
+puts $f [format "%-52s %10s %10s %14s %8s" Group Cells Flops "Area (um^2)" "% logic"]
+puts $f [string repeat - 98]
+foreach k [lsort [array names A]] {
+  set pct [expr {[string match physical* $k] || $k eq "IO pads + pad fillers" ? "" : [format %.1f [expr {100.0*$A($k)/$logic}]]}]
+  puts $f [format "%-52s %10d %10d %14.1f %8s" $k $N($k) $S($k) $A($k) $pct]
+}
+puts $f [string repeat - 98]
+puts $f [format "Logic cells total            : %12.1f um^2" $logic]
+puts $f [format "  of which Ethernet port     : %12.1f um^2  (%.1f %%)" $eth [expr {100.0*$eth/$logic}]]
+if {$core > 0} {
+puts $f [format "Core (placeable rows)        : %12.1f um^2" $core]
+puts $f [format "Utilization (logic / core)   : %12.1f %%" [expr {100.0*$logic/$core}]]
+}
+puts $f "\nTop 15 logic cell types by area:"
+set rows {};
+foreach c [array names T] { lappend rows [list $c $T($c)] }
+foreach r [lrange [lsort -real -decreasing -index 1 $rows] 0 14] { puts $f [format "  %-24s %12.1f um^2" {*}$r] }
+close $f
+puts "wrote reports/area_breakdown.rpt"
+#@ End verbose source: area_breakdown.tcl

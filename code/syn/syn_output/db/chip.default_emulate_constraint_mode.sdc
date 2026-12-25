@@ -1,0 +1,108 @@
+# ####################################################################
+
+#  Created by Genus(TM) Synthesis Solution 21.19-s055_1 on Fri Dec 11 02:50:27 EST 2026
+
+# ####################################################################
+
+set sdc_version 2.0
+
+set_units -capacitance 1000fF
+set_units -time 1000ps
+
+# Set the current design
+current_design chip
+
+create_clock -name "clk_sys" -period 20.0 -waveform {0.0 10.0} [get_ports top_0]
+create_clock -name "clk_jtg" -period 20.0 -waveform {0.0 10.0} [get_ports left_0]
+create_clock -name "clk_rtc" -period 20.0 -waveform {0.0 10.0} [get_ports top_4]
+create_clock -name "clk_ro" -period 20.0 -waveform {0.0 10.0} [get_ports right_0]
+set_clock_transition 0.25 [get_clocks clk_sys]
+set_clock_transition 0.25 [get_clocks clk_jtg]
+set_clock_transition 0.25 [get_clocks clk_rtc]
+set_clock_transition 0.25 [get_clocks clk_ro]
+set_load -pin_load 15.0 [get_ports top_6]
+set_load -pin_load 15.0 [get_ports bottom_0]
+set_load -pin_load 15.0 [get_ports bottom_1]
+set_load -pin_load 15.0 [get_ports bottom_2]
+set_load -pin_load 15.0 [get_ports bottom_3]
+set_load -pin_load 15.0 [get_ports bottom_4]
+set_load -pin_load 15.0 [get_ports bottom_5]
+set_load -pin_load 15.0 [get_ports bottom_6]
+set_load -pin_load 15.0 [get_ports bottom_7]
+set_load -pin_load 15.0 [get_ports bottom_8]
+set_load -pin_load 15.0 [get_ports bottom_9]
+set_load -pin_load 15.0 [get_ports bottom_10]
+set_load -pin_load 15.0 [get_ports right_8]
+set_load -pin_load 15.0 [get_ports VDDPST]
+set_load -pin_load 15.0 [get_ports VSSPST]
+set_load -pin_load 15.0 [get_ports VDD]
+set_load -pin_load 15.0 [get_ports VSS]
+set_false_path -from [list \
+  [get_ports top_1]  \
+  [get_ports left_1] ] -hold
+set_false_path -from [get_ports right_1] -to [get_clocks clk_ro]
+set_max_delay 20 -from [list \
+  [get_ports top_1]  \
+  [get_ports left_1] ]
+set_max_delay 20 -from [get_ports right_1] -to [get_clocks clk_ro]
+set_clock_groups -name "clk_groups_async" -allow_paths -asynchronous -group [get_clocks clk_rtc] -group [get_clocks clk_jtg] -group [get_clocks clk_sys] -group [get_clocks clk_ro]
+set_clock_gating_check -setup 0.0 
+set_input_delay -add_delay -max 2.0 [get_ports top_1]
+set_input_delay -clock [get_clocks clk_jtg] -add_delay -min 2.0 [get_ports left_3]
+set_input_delay -clock [get_clocks clk_jtg] -add_delay -min 2.0 [get_ports left_2]
+set_input_delay -clock [get_clocks clk_jtg] -add_delay -max 10.0 [get_ports left_3]
+set_input_delay -clock [get_clocks clk_jtg] -add_delay -max 10.0 [get_ports left_2]
+set_output_delay -clock [get_clocks clk_jtg] -add_delay -min 1.0 [get_ports bottom_0]
+set_output_delay -clock [get_clocks clk_jtg] -add_delay -max 5.0 [get_ports bottom_0]
+set_input_delay -add_delay -max 2.0 [get_ports left_1]
+set_input_delay -clock [get_clocks clk_sys] -add_delay -min 2.0 [get_ports left_4]
+set_input_delay -clock [get_clocks clk_sys] -add_delay -max 6.0 [get_ports left_4]
+set_output_delay -clock [get_clocks clk_sys] -add_delay -min 2.0 [get_ports bottom_1]
+set_output_delay -clock [get_clocks clk_sys] -add_delay -max 6.0 [get_ports bottom_1]
+set_input_delay -clock [get_clocks clk_ro] -add_delay -max 2.0 [get_ports right_1]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports top_0]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports top_1]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports top_2]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports top_3]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports top_4]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports top_5]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports top_7]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports top_8]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports top_9]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports top_10]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports top_11]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports left_0]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports left_1]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports left_2]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports left_3]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports left_4]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports left_5]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports left_6]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports left_7]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports left_8]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports left_9]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports left_10]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports left_11]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports right_0]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports right_1]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports right_2]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports right_3]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports right_4]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports right_5]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports right_6]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports right_7]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports right_9]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports right_10]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "C" [get_ports right_11]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "PAD" [get_ports VDDPST]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "PAD" [get_ports VSSPST]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "PAD" [get_ports VDD]
+set_driving_cell -lib_cell PDDW0812SCDG -library tpd018nvtc -pin "PAD" [get_ports VSS]
+set_clock_uncertainty -setup 0.1 [get_clocks clk_sys]
+set_clock_uncertainty -hold 0.1 [get_clocks clk_sys]
+set_clock_uncertainty -setup 0.1 [get_clocks clk_jtg]
+set_clock_uncertainty -hold 0.1 [get_clocks clk_jtg]
+set_clock_uncertainty -setup 0.1 [get_clocks clk_rtc]
+set_clock_uncertainty -hold 0.1 [get_clocks clk_rtc]
+set_clock_uncertainty -setup 0.1 [get_clocks clk_ro]
+set_clock_uncertainty -hold 0.1 [get_clocks clk_ro]

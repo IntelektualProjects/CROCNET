@@ -1,0 +1,29 @@
+
+
+       #############################################################
+       ##                                                         ##
+       ##               C A L I B R E    S Y S T E M              ##
+       ##                                                         ##
+       ##    C I R C U I T   E X T R A C T I O N   R E P O R T    ##
+       ##                                                         ##
+       #############################################################
+
+
+REPORT FILE NAME:         lvs.rep.ext
+LAYOUT NAME:              chip_with_pins.gds ('chip')
+CREATION TIME:            Fri Dec 11 03:54:37 2026
+CURRENT DIRECTORY:        /home/jmsuarez/finaltest2/finalproject-IntelektualProjects-main/code/finishing/lvs
+USER NAME:                jmsuarez
+CALIBRE VERSION:          v2022.3_33.19    Tue Sep 6 12:10:05 PDT 2022
+
+
+
+Extraction Errors and Warnings for cell "chip"
+----------------------------------------------
+
+WARNING:  Unattached label:
+          Name  "POC"  at location  (1775,50)  on layer  44
+
+
+WARNING: Unattached port "POC" at location (1775,50) in cell "chip"
+

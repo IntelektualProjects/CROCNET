@@ -1,0 +1,18 @@
+################################################################################
+#
+# Innovus mode file
+# Created by Genus(TM) Synthesis Solution on 12/11/2026 02:50:34
+#
+################################################################################
+
+
+# General Mode Settings
+################################################################################
+
+set_db timing_apply_default_primary_input_assertion false
+set_db design_power_effort none
+set_db opt_leakage_to_dynamic_ratio 1.0
+set_db timing_analysis_async_checks no_async
+set_db extract_rc_layer_independent 1
+catch {set_db design_process_node 180}
+set_db place_global_reorder_scan false

@@ -1,0 +1,112 @@
+[12/10 18:39:05      0s] 
+[12/10 18:39:05      0s] Cadence Innovus(TM) Implementation System.
+[12/10 18:39:05      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[12/10 18:39:05      0s] 
+[12/10 18:39:05      0s] Version:	v21.19-s058_1, built Thu Apr 4 09:59:17 PDT 2024
+[12/10 18:39:05      0s] Options:	-stylus -no_gui -files 
+[12/10 18:39:05      0s] Date:		Thu Dec 10 18:39:05 2026
+[12/10 18:39:05      0s] Host:		arc-schaumont-class-vm (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (16cores*16cpus*Intel(R) Xeon(R) CPU E5-2680 v4 @ 2.40GHz 16384KB)
+[12/10 18:39:05      0s] OS:		Red Hat Enterprise Linux Server 7.9 (Maipo)
+[12/10 18:39:05      0s] 
+[12/10 18:39:05      0s] License:
+[12/10 18:39:05      0s] 		[18:39:05.456145] Configured Lic search path (21.01-s002): 5280@arclic02.wpi.edu
+[12/10 18:39:05      0s] 
+[12/10 18:39:05      0s] 		invs	Innovus Implementation System	21.1	checkout succeeded
+[12/10 18:39:05      0s] 		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[12/10 18:39:16     11s] 
+[12/10 18:39:16     11s] 
+[12/10 18:39:16     11s] **ERROR: (IMPSYC-107):	Expecting an argument value after -files.
+[12/10 18:39:16     11s] Usage: innovus
+[12/10 18:39:16     11s]  	[-abort_on_error]
+[12/10 18:39:16     11s]  	[-batch]
+[12/10 18:39:16     11s]  	[-cds_lib_file <in_file>]
+[12/10 18:39:16     11s]  	[-stylus]
+[12/10 18:39:16     11s]  	[-cpus <integer>]
+[12/10 18:39:16     11s]  	[-db <dir>]
+[12/10 18:39:16     11s]  	[-disable_user_startup]
+[12/10 18:39:16     11s]  	[-execute <Tcl_commands>]
+[12/10 18:39:16     11s]  	[-files <in_file_list>]
+[12/10 18:39:16     11s]  	[-help]
+[12/10 18:39:16     11s]  	[-ihdb <dir>]
+[12/10 18:39:16     11s]  	[-lic_multi_cpu <lic_list>]
+[12/10 18:39:16     11s]  	[-lic_options <lic_list>]
+[12/10 18:39:16     11s]  	[-lic_startup <lic_list>]
+[12/10 18:39:16     11s]  	[-lic_startup_options <lic_list>]
+[12/10 18:39:16     11s]  	[-lic_stack <integer>]
+[12/10 18:39:16     11s]  	[-log <prefix>]
+[12/10 18:39:16     11s]  	[-no_gui]
+[12/10 18:39:16     11s]  	[-no_logv]
+[12/10 18:39:16     11s]  	[-no_cmd]
+[12/10 18:39:16     11s]  	[-overwrite]
+[12/10 18:39:16     11s]  	[-version]
+[12/10 18:39:16     11s]  	[-wait <minutes>]
+[12/10 18:39:16     11s] 
+[12/10 18:39:16     11s] Usage: innovus [options]
+[12/10 18:39:16     11s] [-abort_on_error]
+[12/10 18:39:16     11s] 	Exit if an error is detected at any point.
+[12/10 18:39:16     11s] [-batch]
+[12/10 18:39:16     11s] 	No interactive prompt occurs. Exit after -execute and -files options
+[12/10 18:39:16     11s] 	are processed.
+[12/10 18:39:16     11s] [-cds_lib_file <in_file>]
+[12/10 18:39:16     11s] 	Load in_file rather than the default cds.lib file in the current
+[12/10 18:39:16     11s] 	directory to obtain the names and locations of OpenAccess libraries.
+[12/10 18:39:16     11s] [-stylus]
+[12/10 18:39:16     11s] 	Enable Common UI, Stylus flow kit, and Stylus metrics.
+[12/10 18:39:16     11s] [-cpus <integer>]
+[12/10 18:39:16     11s] 	Number of cpus to use for multi-threading on current host.
+[12/10 18:39:16     11s] [-db <dir>]
+[12/10 18:39:16     11s] 	The directory of a DB to read. It is read before -execute or -files are invoked.
+[12/10 18:39:16     11s] [-disable_user_startup]
+[12/10 18:39:16     11s] 	Only read the init file in the installation hierarchy. Do not read
+[12/10 18:39:16     11s] 	init files in the home or current directory.
+[12/10 18:39:16     11s] [-execute <Tcl_commands>]
+[12/10 18:39:16     11s] 	Tcl commands to execute at startup, before -files.
+[12/10 18:39:16     11s] [-files <in_file_list>]
+[12/10 18:39:16     11s] 	One or more Tcl files to source at startup, after -execute. Set shell envar CDS_STYLUS_SOURCE_VERBOSE to 0 if you don't want the source command output to default to verbose in Stylus.
+[12/10 18:39:16     11s] [-help]
+[12/10 18:39:16     11s] 	Write out the usage and options with brief descriptions.
+[12/10 18:39:16     11s] [-ihdb <dir>]
+[12/10 18:39:16     11s] 	Specifies an integrity/integrated Hierarchical Data Base to be read (e.g. xxx/my_design/placed) before -execute or -files are invoked.
+[12/10 18:39:16     11s] [-lic_multi_cpu <lic_list>]
+[12/10 18:39:16     11s] 	Control which licenses to use for higher multi-cpu usage in priority
+[12/10 18:39:16     11s] 	order from left to right. The allowed license names are:
+[12/10 18:39:16     11s] 	"invs_cpu invs invsb fel fexl invs_dcpu"
+[12/10 18:39:16     11s] [-lic_options <lic_list>]
+[12/10 18:39:16     11s] 	Ordered list for dynamic option license checkout in priority order
+[12/10 18:39:16     11s] 	from left to right. These are checked out when needed by a specific
+[12/10 18:39:16     11s] 	Tcl command. Legal names are:
+[12/10 18:39:16     11s] 	"invs_hier invs_ms invs_3d_ic invs_5nm invs_3nm invs_3nmGAA invs_2nmGAA invs_7nm invs_20nm invs_10nm invs_i20nm invs_i10nm
+[12/10 18:39:16     11s] 	 invs_hfr invs_gigaplace invs_gigaplace_gxl qrcaa enclp encan enccco encng vdixl_capacity modus_dft
+[12/10 18:39:16     11s] 	 invs_pi invs_ml invs_ehfs invs_dfm invs_sc invs_automotive midas_user
+[12/10 18:39:16     11s] 	 tpsxl tpsl vtsxl vtsl vtsxm vtsesd vtsaa"
+[12/10 18:39:16     11s] [-lic_startup <lic_list>]
+[12/10 18:39:16     11s] 	Request one of these licenses at startup in priority order from left
+[12/10 18:39:16     11s] 	to right. The supported licenses are:
+[12/10 18:39:16     11s] 	"invs invsb fexl vdixl vdi fel"
+[12/10 18:39:16     11s] [-lic_startup_options <lic_list>]
+[12/10 18:39:16     11s] 	Additional option licenses needed at startup. The allowed license names are:
+[12/10 18:39:16     11s] 	"invs_hier invs_ms invs_3d_ic invs_5nm invs_3nm invs_3nmGAA invs_2nmGAA invs_7nm invs_20nm invs_10nm invs_i20nm invs_i10nm
+[12/10 18:39:16     11s] 	 invs_hfr invs_gigaplace invs_gigaplace_gxl qrcaa enclp encan enccco encng vdixl_capacity modus_dft
+[12/10 18:39:16     11s] 	 invs_pi invs_ml invs_ehfs invs_dfm invs_sc invs_automotive midas_user
+[12/10 18:39:16     11s] 	 tpsxl tpsl vtsxl vtsl vtsxm vtsesd vtsaa"
+[12/10 18:39:16     11s] [-lic_stack <integer>]
+[12/10 18:39:16     11s] 	Number of licenses to stack for stackable licenses.
+[12/10 18:39:16     11s] [-log <prefix>]
+[12/10 18:39:16     11s] 	Prefix for the .log, .cmd, and .logv files. If 3 args are given like
+[12/10 18:39:16     11s] 	-log "a b c" then the 3 names are used without any extension added.
+[12/10 18:39:16     11s] 	If the .log file already exists, an integer is appended to all the
+[12/10 18:39:16     11s] 	names to make the files unique.
+[12/10 18:39:16     11s] [-no_gui]
+[12/10 18:39:16     11s] 	Disable GUI and Tk support. GUI will not be available later in the
+[12/10 18:39:16     11s] 	session.
+[12/10 18:39:16     11s] [-no_logv]
+[12/10 18:39:16     11s] 	Specifies that verbose log file will not be created.
+[12/10 18:39:16     11s] [-no_cmd]
+[12/10 18:39:16     11s] 	Specifies that verbose command file will not be created.
+[12/10 18:39:16     11s] [-overwrite]
+[12/10 18:39:16     11s] 	Overwrite an existing .log file (and associated .cmd, .logv files)
+[12/10 18:39:16     11s] 	instead of adding an integer to make the files unique.
+[12/10 18:39:16     11s] [-version]
+[12/10 18:39:16     11s] 	Return program version information.
+[12/10 18:39:16     11s] [-wait <minutes>]
+[12/10 18:39:16     11s] 	Number of minutes to wait for licenses before exiting. The default is 0.

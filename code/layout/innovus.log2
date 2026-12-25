@@ -1,0 +1,570 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v21.19-s058_1, built Thu Apr 4 09:59:17 PDT 2024
+Options:	-stylus -no_gui -files run_lvsprep.tcl 
+Date:		Mon Dec  7 13:21:48 2026
+Host:		arc-schaumont-class-vm (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (16cores*16cpus*Intel(R) Xeon(R) CPU E5-2680 v4 @ 2.40GHz 16384KB)
+OS:		Red Hat Enterprise Linux Server 7.9 (Maipo)
+
+License:
+		[13:21:48.456089] Configured Lic search path (21.01-s002): 5280@arclic02.wpi.edu
+
+		invs	Innovus Implementation System	21.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+
+
+Create and set the environment variable TMPDIR to /tmp/innovus_temp_21451_arc-schaumont-class-vm_spotnuru_D9uVAN.
+
+Change the soft stacksize limit to 0.2%RAM (64 mbytes). Set global soft_stack_size_limit to change the value.
+
+**INFO:  MMMC transition support version v31-84 
+
+#@ Processing -files option
+@innovus 1> source run_lvsprep.tcl
+#@ Begin verbose source (pre): source run_lvsprep.tcl
+@file 1: # Netlist Extraction from Innovus Database
+@file 2: # Copyright (C) 2025 Worcester Polytechnic Institute
+@file 3: # Patrick Schaumont and Dillibabu Shanmugam
+@file 4:
+@file 5: if {![info exists ::env(STD_CELL_SPI)] } {...}
+@file 9: if {![info exists ::env(IO_CELL_SPI)] } {...}
+@file 13:
+@@file 14: read_db out/final_route.db
+#% Begin load design ... (date=12/07 13:22:11, mem=668.3M)
+Set Default Net Delay as 1000 ps.
+Set Default Net Load as 0.5 pF. 
+AAE_INFO: switching -siAware from false to true ...
+AAE_INFO: The setting is changed from false to true in setDelayCalMode -SIAware
+Set Default Input Pin Transition as 0.1 ps.
+Set Using Default Delay Limit as 1000.
+##  Process: 180           (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Applying the recommended capacitance filtering threshold values for 180nm process node: total_c_th=5, relative_c_th=0.03 and coupling_c_th=3.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	For post_route extract_rc_effort_level low extraction, the coupling_c_th value will be used only when the extract_rc_cap_filter_mode parameter of the set_db command is set to relative_and_coupling or relative_or_coupling. Default value of extract_rc_cap_filter_mode parameter in post_route extraction extract_rc_effort_level low is relative_only.
+	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+**WARN: (IMPUDM-33):	Global variable "timing_enable_separate_device_slew_effect_sensitivities" is obsolete and will be removed in a future release. The obsolete variable still works in this release, but to avoid this warning and to ensure compatibility with future releases, remove the obsolete variable from your script.
+**WARN: (IMPUDM-33):	Global variable "timing_enable_separate_device_slew_effect_sensitivities" is obsolete and will be removed in a future release. The obsolete variable still works in this release, but to avoid this warning and to ensure compatibility with future releases, remove the obsolete variable from your script.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_separate_device_slew_effect_sensitivities' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPUDM-33):	Global variable "timing_enable_separate_device_slew_effect_sensitivities" is obsolete and will be removed in a future release. The obsolete variable still works in this release, but to avoid this warning and to ensure compatibility with future releases, remove the obsolete variable from your script.
+**WARN: (IMPUDM-33):	Global variable "ptnAssignPinsOnLayerM1" is obsolete and will be removed in a future release. The obsolete variable still works in this release, but to avoid this warning and to ensure compatibility with future releases, remove the obsolete variable from your script.
+Set Default Input Pin Transition as 0.1 ps.
+Loading design 'chip' saved by 'Innovus' '21.19-s058_1' on 'Sun Dec 6 23:37:05 2026'.
+Reading default_emulate_libset_max timing library '/opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tcb018gbwp7t_270a/tcb018gbwp7ttc.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'DCAPBWP7T'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tcb018gbwp7t_270a/tcb018gbwp7ttc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DCAP8BWP7T'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tcb018gbwp7t_270a/tcb018gbwp7ttc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DCAP64BWP7T'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tcb018gbwp7t_270a/tcb018gbwp7ttc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DCAP4BWP7T'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tcb018gbwp7t_270a/tcb018gbwp7ttc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DCAP32BWP7T'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tcb018gbwp7t_270a/tcb018gbwp7ttc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'DCAP16BWP7T'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tcb018gbwp7t_270a/tcb018gbwp7ttc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'ANTENNABWP7T'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tcb018gbwp7t_270a/tcb018gbwp7ttc.lib)
+Read 560 cells in library 'tcb018gbwp7ttc' 
+Reading default_emulate_libset_max timing library '/opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'PVSS3CDG'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVSS2CDG'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVSS2ANA'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVSS1CDG'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVSS1ANA'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVDD2POC'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVDD2CDG'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVDD2ANA'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVDD1CDG'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PVDD1ANA'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib)
+**WARN: (TECHLIB-302):	No function defined for cell 'PRCUT'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib)
+Read 45 cells in library 'tpd018nvtc' 
+default_emulate_timing_cond_max
+default_emulate_rc_corner
+
+Loading LEF file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/libs/lef/tcb018gbwp7t_6lm.lef ...
+Set DBUPerIGU to M2 pitch 1120.
+
+Loading LEF file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/libs/lef/tpd018nv_6lm.lef ...
+WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/libs/lef/tpd018nv_6lm.lef at line 7147.
+
+Loading LEF file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/libs/lef/antenna_6lm.lef ...
+**WARN: (IMPLF-58):	MACRO 'PDDW0204CDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+Type 'man IMPLF-58' for more detail.
+**WARN: (IMPLF-58):	MACRO 'PDDW0204SCDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+Type 'man IMPLF-58' for more detail.
+**WARN: (IMPLF-58):	MACRO 'PDDW0408CDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+Type 'man IMPLF-58' for more detail.
+**WARN: (IMPLF-58):	MACRO 'PDDW0408SCDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+Type 'man IMPLF-58' for more detail.
+**WARN: (IMPLF-58):	MACRO 'PDDW0812CDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+Type 'man IMPLF-58' for more detail.
+**WARN: (IMPLF-58):	MACRO 'PDDW0812SCDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+Type 'man IMPLF-58' for more detail.
+**WARN: (IMPLF-58):	MACRO 'PDDW1216CDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+Type 'man IMPLF-58' for more detail.
+**WARN: (IMPLF-58):	MACRO 'PDDW1216SCDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+Type 'man IMPLF-58' for more detail.
+**WARN: (IMPLF-58):	MACRO 'PDUW0204CDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+Type 'man IMPLF-58' for more detail.
+**WARN: (IMPLF-58):	MACRO 'PDUW0204SCDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+Type 'man IMPLF-58' for more detail.
+**WARN: (IMPLF-58):	MACRO 'PDUW0408CDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+Type 'man IMPLF-58' for more detail.
+**WARN: (IMPLF-58):	MACRO 'PDUW0408SCDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+Type 'man IMPLF-58' for more detail.
+**WARN: (IMPLF-58):	MACRO 'PDUW0812CDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+Type 'man IMPLF-58' for more detail.
+**WARN: (IMPLF-58):	MACRO 'PDUW0812SCDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+Type 'man IMPLF-58' for more detail.
+**WARN: (IMPLF-58):	MACRO 'PDUW1216CDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+Type 'man IMPLF-58' for more detail.
+**WARN: (IMPLF-58):	MACRO 'PDUW1216SCDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+Type 'man IMPLF-58' for more detail.
+**WARN: (IMPLF-58):	MACRO 'PRDW0204CDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+Type 'man IMPLF-58' for more detail.
+**WARN: (IMPLF-58):	MACRO 'PRDW0204SCDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+Type 'man IMPLF-58' for more detail.
+**WARN: (IMPLF-58):	MACRO 'PRDW0408CDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+Type 'man IMPLF-58' for more detail.
+**WARN: (IMPLF-58):	MACRO 'PRDW0408SCDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+Type 'man IMPLF-58' for more detail.
+**WARN: (EMS-27):	Message (IMPLF-58) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/libs/lef/antenna_6lm.lef at line 3372.
+
+Loading LEF file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/libs/lef/tpb018v_6lm.lef ...
+WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/libs/lef/tpb018v_6lm.lef at line 329.
+**WARN: (IMPLF-61):	41 duplicated MACRO definitions have been found in the LEF file(s). Their content except DENSITY and PIN ANTENNA* data, and certain properties, have been ignored.
+Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+Type 'man IMPLF-61' for more detail.
+**WARN: (IMPLF-200):	Pin 'VSSPST' in macro 'PVSS2CDG' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'AVSS' in macro 'PVSS2ANA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'AVSS' in macro 'PVSS1ANA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'AVDD' in macro 'PVDD2ANA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'I' in macro 'ANTENNABWP7T' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Loading view definition file from /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/viewDefinition.tcl
+% Begin Load netlist data ... (date=12/07 13:22:14, mem=693.0M)
+*** Begin netlist parsing (mem=963.3M) ***
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR4D2BWP7T' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR4D2BWP7T' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR4D1BWP7T' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR4D1BWP7T' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR4D0BWP7T' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR4D0BWP7T' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3D2BWP7T' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3D2BWP7T' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3D1BWP7T' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3D1BWP7T' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3D0BWP7T' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3D0BWP7T' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2D2BWP7T' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2D2BWP7T' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2D1BWP7T' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2D1BWP7T' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2D0BWP7T' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2D0BWP7T' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNR4D2BWP7T' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNR4D2BWP7T' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+Pin 'VSS' of cell 'PVSS3CDG' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'VSS' of cell 'PVSS1CDG' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'VDD' of cell 'PVDD1CDG' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Created 605 new cells from 2 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilogBinary netlist '/home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/vbin/chip.v.bin'
+
+*** Memory Usage v#1 (Current mem = 995.328M, initial mem = 486.113M) ***
+*** End netlist parsing (cpu=0:00:00.2, real=0:00:00.0, mem=995.3M) ***
+% End Load netlist data ... (date=12/07 13:22:14, total cpu=0:00:00.2, real=0:00:00.0, peak res=719.3M, current mem=719.3M)
+Top level cell is chip.
+Hooked 605 DB cells to tlib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell chip ...
+*** Netlist is unique.
+** info: there are 642 modules.
+** info: there are 55020 stdCell insts.
+** info: there are 64 Pad insts.
+
+*** Memory Usage v#1 (Current mem = 1070.254M, initial mem = 486.113M) ***
+*info: set bottom ioPad orient R0
+Initializing I/O assignment ...
+Adjusting Core to Left to: 60.8400. Core to Bottom to: 60.8400.
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'dcore7T' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'ccore7T' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'bcoreExt7T' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'bcore7T' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+Generated pitch 1.12 in METAL6 is different from 0.9 defined in technology file in preferred direction.
+Pre-connect netlist-defined P/G connections...
+  Updated 8 instances.
+Loading preference file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/gui.pref.tcl ...
+##  Process: 180           (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Applying the recommended capacitance filtering threshold values for 180nm process node: total_c_th=5, relative_c_th=0.03 and coupling_c_th=3.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	For post_route extract_rc_effort_level low extraction, the coupling_c_th value will be used only when the extract_rc_cap_filter_mode parameter of the set_db command is set to relative_and_coupling or relative_or_coupling. Default value of extract_rc_cap_filter_mode parameter in post_route extraction extract_rc_effort_level low is relative_only.
+	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+Effort level <high> specified for tdgp_reg2reg_default path_group
+Slack adjustment of -0 applied on tdgp_reg2reg_default path_group
+Slack adjustment of -0 applied on <default> path group
+Effort level <high> specified for reg2reg path_group
+Slack adjustment of -0 applied on reg2reg path_group
+**WARN: (IMPTCM-77):	Option "-drouteStartIteration" for command setNanoRouteMode is obsolete and will be removed in a future release. The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, remove the obsolete option from your script.
+Change floorplan default-technical-site to 'core7T'.
+*Info: initialize multi-corner CTS.
+Total number of combinational cells: 377
+Total number of sequential cells: 160
+Total number of tristate cells: 7
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 16
+List of usable buffers: BUFFD0BWP7T BUFFD10BWP7T BUFFD12BWP7T BUFFD1BWP7T BUFFD1P5BWP7T BUFFD2BWP7T BUFFD2P5BWP7T CKBD0BWP7T BUFFD3BWP7T BUFFD4BWP7T BUFFD5BWP7T BUFFD6BWP7T BUFFD8BWP7T CKBD10BWP7T CKBD12BWP7T CKBD1BWP7T CKBD2BWP7T CKBD3BWP7T CKBD4BWP7T CKBD6BWP7T CKBD8BWP7T DEL015BWP7T DEL02BWP7T DEL01BWP7T GBUFFD1BWP7T GBUFFD3BWP7T GBUFFD2BWP7T GBUFFD8BWP7T
+Total number of usable buffers: 28
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CKND0BWP7T CKND10BWP7T CKND12BWP7T CKND1BWP7T CKND2BWP7T CKND3BWP7T CKND4BWP7T CKND6BWP7T CKND8BWP7T GINVD2BWP7T GINVD1BWP7T GINVD3BWP7T GINVD8BWP7T INVD0BWP7T INVD10BWP7T INVD12BWP7T INVD1BWP7T INVD2BWP7T INVD1P5BWP7T INVD2P5BWP7T INVD3BWP7T INVD4BWP7T INVD5BWP7T INVD6BWP7T INVD8BWP7T
+Total number of usable inverters: 25
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DEL0BWP7T DEL1BWP7T DEL2BWP7T DEL3BWP7T DEL4BWP7T
+Total number of identified usable delay cells: 5
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+Reading floorplan file - /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/chip.fp.gz (mem = 1390.4M).
+% Begin Load floorplan data ... (date=12/07 13:22:16, mem=1098.8M)
+*info: reset 56440 existing net BottomPreferredLayer and AvoidDetour
+Pre-connect netlist-defined P/G connections...
+  Updated 8 instances.
+Deleting old partition specification.
+Set FPlanBox to (0 0 3930000 3930000)
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'dcore7T' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'ccore7T' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'bcoreExt7T' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'bcore7T' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+Generated pitch 1.12 in METAL6 is different from 0.9 defined in technology file in preferred direction.
+ ... processed partition successfully.
+Reading binary special route file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/chip.fp.spr.gz (Created by Innovus v21.19-s058_1 on Sun Dec  6 23:37:02 2026, version: 1)
+Convert 0 swires and 0 svias from compressed groups
+177 swires and 3800 svias were compressed
+186 swires and 24600 svias were decompressed from small or sparse groups
+Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1101.5M, current mem=1101.5M)
+**WARN: (IMPFP-3392):	IO inst IO_top_11/bnd not found.
+**WARN: (IMPFP-3392):	IO inst IO_top_10/bnd not found.
+**WARN: (IMPFP-3392):	IO inst IO_top_9/bnd not found.
+**WARN: (IMPFP-3392):	IO inst IO_top_8/bnd not found.
+**WARN: (IMPFP-3392):	IO inst IO_top_7/bnd not found.
+**WARN: (IMPFP-3392):	IO inst IO_top_6/bnd not found.
+**WARN: (IMPFP-3392):	IO inst IO_VSS_top/bnd not found.
+**WARN: (IMPFP-3392):	IO inst IO_VSSIO_top/bnd not found.
+**WARN: (IMPFP-3392):	IO inst IO_VDD_top/bnd not found.
+**WARN: (IMPFP-3392):	IO inst IO_VDDIO_top/bnd not found.
+**WARN: (IMPFP-3392):	IO inst IO_top_5/bnd not found.
+**WARN: (IMPFP-3392):	IO inst IO_top_4/bnd not found.
+**WARN: (IMPFP-3392):	IO inst IO_top_3/bnd not found.
+**WARN: (IMPFP-3392):	IO inst IO_top_2/bnd not found.
+**WARN: (IMPFP-3392):	IO inst IO_top_1/bnd not found.
+**WARN: (IMPFP-3392):	IO inst IO_top_0/bnd not found.
+**WARN: (IMPFP-3392):	IO inst IO_left_11/bnd not found.
+**WARN: (IMPFP-3392):	IO inst IO_left_10/bnd not found.
+**WARN: (IMPFP-3392):	IO inst IO_left_9/bnd not found.
+**WARN: (IMPFP-3392):	IO inst IO_left_8/bnd not found.
+**WARN: (EMS-27):	Message (IMPFP-3392) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+There are 408 io inst loaded
+There are 207 nets with weight being set
+There are 207 nets with bottomPreferredRoutingLayer being set
+There are 322 nets with avoidDetour being set
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Delete all existing relative floorplan constraints.
+% End Load floorplan data ... (date=12/07 13:22:16, total cpu=0:00:00.2, real=0:00:00.0, peak res=1103.0M, current mem=1102.9M)
+Reading congestion map file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/chip.route.congmap.gz ...
+% Begin Load SymbolTable ... (date=12/07 13:22:16, mem=1103.1M)
+Suppress "**WARN ..." messages.
+Un-suppress "**WARN ..." messages.
+% End Load SymbolTable ... (date=12/07 13:22:17, total cpu=0:00:00.4, real=0:00:01.0, peak res=1124.2M, current mem=1124.2M)
+Loading place ...
+% Begin Load placement data ... (date=12/07 13:22:17, mem=1123.6M)
+Reading placement file - /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/chip.place.gz.
+** Reading stdCellPlacement_binary (Created by Innovus v21.19-s058_1 on Sun Dec  6 23:37:02 2026, version# 2) ...
+Read Views for adaptive view pruning ...
+Read 0 views from Binary DB for adaptive view pruning
+*** Checked 4 GNC rules.
+*** applyConnectGlobalNets disabled.
+*** Completed restorePlace (cpu=0:00:00.4 real=0:00:00.0 mem=1447.2M) ***
+Total net length = 2.553e+06 (1.224e+06 1.329e+06) (ext = 7.838e+03)
+% End Load placement data ... (date=12/07 13:22:17, total cpu=0:00:00.4, real=0:00:00.0, peak res=1162.8M, current mem=1160.3M)
+Reading PG file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/chip.pg.gz, version#2, (Created by Innovus v21.19-s058_1 on       Sun Dec  6 23:37:02 2026)
+*** Completed restorePGFile (cpu=0:00:00.1 real=0:00:01.0 mem=1446.2M) ***
+% Begin Load routing data ... (date=12/07 13:22:18, mem=1163.3M)
+Reading routing file - /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/chip.route.gz.
+Reading Innovus routing data (Created by Innovus v21.19-s058_1 on Sun Dec  6 23:37:02 2026 Format: 20.1) ...
+*** Total 55697 nets are successfully restored.
+*** Completed restoreRoute (cpu=0:00:00.6 real=0:00:00.0 mem=1528.2M) ***
+% End Load routing data ... (date=12/07 13:22:18, total cpu=0:00:00.7, real=0:00:00.0, peak res=1250.1M, current mem=1250.1M)
+Loading Drc markers ...
+... 98 markers are loaded ...
+... 96 geometry drc markers are loaded ...
+... 0 antenna drc markers are loaded ...
+TAT_INFO: restoreCongMap REAL = 0 : CPU = 0 : MEM = 0.
+Reading property file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/chip.prop
+*** Completed restoreProperty (cpu=0:00:00.1 real=0:00:00.0 mem=1536.2M) ***
+Reading dirtyarea snapshot file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/chip.db.da.gz (Create by Innovus v21.19-s058_1 on Sun Dec  6 23:37:03 2026, version: 6).
+Change floorplan default-technical-site to 'core7T'.
+Loading preRoute extraction data from directory '/home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/extraction/' ...
+Extraction setup Started 
+Initializing multi-corner RC extraction with 1 active RC Corners ...
+Captable file(s) not specified in multi-corner setup. PreRoute extraction will use technology file. For post_route extraction, default value for effort level would be 'medium' and effort level 'low' would not be allowed.
+Reading layer map file '/home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/libs/misc/tsmc180.layermap'.
+Loading preRoute extracted patterns from file '/home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/chip.techData.gz' ...
+Completed (cpu: 0:00:00.4 real: 0:00:03.0)
+Set Shrink Factor to 1.00000
+Summary of Active RC-Corners : 
+ 
+ Analysis View: default_emulate_view
+    RC-Corner Name        : default_emulate_rc_corner
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '/home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/libs/mmmc/default_emulate_rc_corner/qrcTechFile'
+Initializing multi-corner resistance tables ...
+Default value for post_route extraction mode's extract_rc_effort_level (extract_rc_effort_level option of set_db) changed to 'medium'.
+Start generating vias ..
+#Skip building auto via since it is not turned on.
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Via generation completed.
+% Begin Load power constraints ... (date=12/07 13:22:24, mem=1302.7M)
+source /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/chip_power_constraints.tcl
+'set_default_switching_activity' finished successfully.
+% End Load power constraints ... (date=12/07 13:22:24, total cpu=0:00:00.0, real=0:00:00.0, peak res=1302.9M, current mem=1302.9M)
+default_emulate_delay_corner
+% Begin load AAE data ... (date=12/07 13:22:25, mem=1355.7M)
+AAE DB initialization (MEM=1675.65 CPU=0:00:00.1 REAL=0:00:01.0) 
+% End load AAE data ... (date=12/07 13:22:26, total cpu=0:00:00.7, real=0:00:01.0, peak res=1367.6M, current mem=1367.6M)
+Restoring CCOpt config...
+  Extracting original clock gating for clk_sys...
+    clock_tree clk_sys contains 17535 sinks and 0 clock gates.
+  Extracting original clock gating for clk_sys done.
+  Extracting original clock gating for clk_rtc...
+    clock_tree clk_rtc contains 1 sinks and 0 clock gates.
+  Extracting original clock gating for clk_rtc done.
+  Extracting original clock gating for clk_ro...
+    clock_tree clk_ro contains 1 sinks and 0 clock gates.
+  Extracting original clock gating for clk_ro done.
+  Extracting original clock gating for clk_jtg...
+    clock_tree clk_jtg contains 289 sinks and 0 clock gates.
+  Extracting original clock gating for clk_jtg done.
+  The skew group clk_jtg/default_emulate_constraint_mode was created. It contains 289 sinks and 1 sources.
+  The skew group clk_ro/default_emulate_constraint_mode was created. It contains 1 sinks and 1 sources.
+  The skew group clk_rtc/default_emulate_constraint_mode was created. It contains 1 sinks and 1 sources.
+  The skew group clk_sys/default_emulate_constraint_mode was created. It contains 17535 sinks and 1 sources.
+  The skew group clk_jtg/default_emulate_constraint_mode was created. It contains 289 sinks and 1 sources.
+  The skew group clk_ro/default_emulate_constraint_mode was created. It contains 1 sinks and 1 sources.
+  The skew group clk_rtc/default_emulate_constraint_mode was created. It contains 1 sinks and 1 sources.
+  The skew group clk_sys/default_emulate_constraint_mode was created. It contains 17535 sinks and 1 sources.
+Restoring CCOpt config done.
+Total number of combinational cells: 377
+Total number of sequential cells: 160
+Total number of tristate cells: 7
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 16
+List of usable buffers: BUFFD0BWP7T BUFFD10BWP7T BUFFD12BWP7T BUFFD1BWP7T BUFFD1P5BWP7T BUFFD2BWP7T BUFFD2P5BWP7T CKBD0BWP7T BUFFD3BWP7T BUFFD4BWP7T BUFFD5BWP7T BUFFD6BWP7T BUFFD8BWP7T CKBD10BWP7T CKBD12BWP7T CKBD1BWP7T CKBD2BWP7T CKBD3BWP7T CKBD4BWP7T CKBD6BWP7T CKBD8BWP7T DEL015BWP7T DEL02BWP7T DEL01BWP7T
+Total number of usable buffers: 24
+List of unusable buffers: GBUFFD1BWP7T GBUFFD3BWP7T GBUFFD2BWP7T GBUFFD8BWP7T
+Total number of unusable buffers: 4
+List of usable inverters: CKND0BWP7T CKND10BWP7T CKND12BWP7T CKND1BWP7T CKND2BWP7T CKND3BWP7T CKND4BWP7T CKND6BWP7T CKND8BWP7T INVD0BWP7T INVD10BWP7T INVD12BWP7T INVD1BWP7T INVD2BWP7T INVD1P5BWP7T INVD2P5BWP7T INVD3BWP7T INVD4BWP7T INVD5BWP7T INVD6BWP7T INVD8BWP7T
+Total number of usable inverters: 21
+List of unusable inverters: GINVD2BWP7T GINVD1BWP7T GINVD3BWP7T GINVD8BWP7T
+Total number of unusable inverters: 4
+List of identified usable delay cells: DEL0BWP7T DEL1BWP7T DEL2BWP7T DEL3BWP7T DEL4BWP7T
+Total number of identified usable delay cells: 5
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+**WARN: (IMPCTE-107):	The following globals have been obsoleted since version . They will be removed in the next release. 
+timing_enable_separate_device_slew_effect_sensitivities
+#% End load design ... (date=12/07 13:22:26, total cpu=0:00:10.3, real=0:00:15.0, peak res=1407.6M, current mem=1391.4M)
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPLF-58            41  MACRO '%s' has been found in the databas...
+WARNING   IMPLF-61             1  %d duplicated MACRO definitions have bee...
+WARNING   IMPLF-200            5  Pin '%s' in macro '%s' has no ANTENNAGAT...
+WARNING   IMPFP-3392          63  IO inst %s not found.                    
+WARNING   IMPFP-3961          12  The techSite '%s' has no related standar...
+WARNING   IMPDBTCL-321         1  The attribute '%s' still works but will ...
+WARNING   IMPVL-159         1120  Pin '%s' of cell '%s' is defined in LEF ...
+WARNING   IMPCTE-107           1  The following globals have been obsolete...
+WARNING   IMPTCM-77            1  Option "%s" for command %s is obsolete a...
+WARNING   IMPUDM-33            4  Global variable "%s" is obsolete and wil...
+WARNING   TECHLIB-302         18  No function defined for cell '%s'. The c...
+*** Message Summary: 1267 warning(s), 0 error(s)
+
+@file 15:
+@@file 16: write_netlist \
+        -exclude_leaf_cells \
+	-phys \
+	-flatten_bus \
+	-exclude_insts_of_cells {TAPCELLBWP7T FILL64BWP7T FILL32BWP7T FILL16BWP7T FILL8BWP7T FILL4BWP7T FILL2BWP7T FILL1BWP7T PFILLER20 PFILLER10 PFILLER5 PFILLER1 PFILLER05 PFILLER0005 PCORNER PAD50LAU_TRL} \
+	./out/lvs_source_netlist.v
+Writing Netlist "./out/lvs_source_netlist.v" ...
+Pwr name (VDD).
+Gnd name (VSS).
+1 Pwr names and 1 Gnd names.
+@file 22:
+@file 23: v2lvs -log ./reports/v2lvs.log \
+	-v ./out/lvs_source_netlist.v \
+    -lsp [getenv STD_CELL_SPI] \
+	-s [getenv STD_CELL_SPI] \
+    -lsp [getenv IO_CELL_SPI] \
+	-s [getenv IO_CELL_SPI] \
+	-s0 VSS \
+	-s1 VDD \
+	-o ./out/lvs_source_netlist.spi
+WARNING: Software tree location not set or invalid, using $MGC_HOME=/opt/siemens/aoi_cal_2022.3_33.19
+//  v2lvs v2022.3_33.19    Tue Sep 6 12:09:54 PDT 2022
+//
+//  Copyright (c) 1992, 1993 Regents of the University of California
+//         All rights reserved.
+//
+//                   Copyright Siemens 1996-2022
+//                       All Rights Reserved.
+//   THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+//      WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION
+//        OR ITS LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+//
+//  The registered trademark Linux is used pursuant to a sublicense from LMI, the
+//  exclusive licensee of Linus Torvalds, owner of the mark on a world-wide basis.
+//
+//  Mentor Graphics software executing under x86-64 Linux
+//
+//  64 bit virtual addressing enabled
+//
+//  calibrelvs license acquired.
+//  v2lvs authorized.
+//
+//  Starting time: Mon Dec  7 13:22:28 2026
+//
+
+Info: Creating Spice Library Database ...
+Warning: No BUSDELIMITER statement in /opt/libraries/tsmc/tsmc18/digital/Back_End/spice/tcb018gbwp7t_270a/tcb018gbwp7t_270a.spi spice file, it will be set to [
+Warning: No BUSDELIMITER statement in /opt/libraries/tsmc/tsmc18/digital/Back_End/spice/tpd018nv_270a/tpd018nv_1_2.spi spice file, it will be set to [
+Info: Spice Library Database Creation completed. CPU TIME = 0  REAL TIME = 0  MALLOC = 6/6/6  ELAPSED TIME = 0
+
+Info: Creating Verilog Library Database ...
+Info: Verilog Library Database Creation completed. CPU TIME = 0  REAL TIME = 0  MALLOC = 6/6/6  ELAPSED TIME = 0
+
+Info: Creating Design Database of Module Interfaces ...
+Info: Design Database of Module Interfaces Creation completed. CPU TIME = 0  REAL TIME = 0  MALLOC = 6/6/6  ELAPSED TIME = 0
+
+Info: Creating Design Database of Module Instantiations ...
+Info: Design Database of Module Instantiations Creation completed. CPU TIME = 0  REAL TIME = 0  MALLOC = 19/19/19  ELAPSED TIME = 1
+Info: 1 modules parsed, containing 55084 instances and 0 gate instance calls 
+
+Info: Converting Design ...
+Info: Design Conversion completed. CPU TIME = 1  REAL TIME = 1  MALLOC = 68/68/68  ELAPSED TIME = 1
+
+TOTAL CPU TIME = 1  REAL TIME = 1  MALLOC = 68/68/68  ELAPSED TIME = 1
+@file 32:
+@file 33: exit
+
+*** Memory Usage v#1 (Current mem = 1699.133M, initial mem = 486.113M) ***
+*** Message Summary: 1267 warning(s), 0 error(s)
+
+--- Ending "Innovus" (totcpu=0:00:34.1, real=0:00:41.0, mem=1699.1M) ---

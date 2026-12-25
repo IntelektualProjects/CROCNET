@@ -1,0 +1,1485 @@
+[12/06 23:46:56      0s] 
+[12/06 23:46:56      0s] Cadence Innovus(TM) Implementation System.
+[12/06 23:46:56      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[12/06 23:46:56      0s] 
+[12/06 23:46:56      0s] Version:	v21.19-s058_1, built Thu Apr 4 09:59:17 PDT 2024
+[12/06 23:46:56      0s] Options:	-stylus 
+[12/06 23:46:56      0s] Date:		Sun Dec  6 23:46:56 2026
+[12/06 23:46:56      0s] Host:		arc-schaumont-class-vm (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (16cores*16cpus*Intel(R) Xeon(R) CPU E5-2680 v4 @ 2.40GHz 16384KB)
+[12/06 23:46:56      0s] OS:		Red Hat Enterprise Linux Server 7.9 (Maipo)
+[12/06 23:46:56      0s] 
+[12/06 23:46:56      0s] License:
+[12/06 23:46:56      0s] 		[23:46:56.456145] Configured Lic search path (21.01-s002): 5280@arclic02.wpi.edu
+[12/06 23:46:56      0s] 
+[12/06 23:46:56      0s] 		invs	Innovus Implementation System	21.1	checkout succeeded
+[12/06 23:46:56      0s] 		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[12/06 23:47:23     11s] 
+[12/06 23:47:23     11s] 
+[12/06 23:47:29     17s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v21.19-s058_1 (64bit) 04/04/2024 09:59 (Linux 3.10.0-693.el7.x86_64)
+[12/06 23:47:34     20s] @(#)CDS: NanoRoute 21.19-s058_1 NR231113-0413/21_19-UB (database version 18.20.605) {superthreading v2.17}
+[12/06 23:47:34     20s] @(#)CDS: AAE 21.19-s004 (64bit) 04/04/2024 (Linux 3.10.0-693.el7.x86_64)
+[12/06 23:47:34     20s] @(#)CDS: CTE 21.19-s010_1 () Mar 27 2024 01:55:37 ( )
+[12/06 23:47:34     20s] @(#)CDS: SYNTECH 21.19-s002_1 () Sep  6 2023 22:17:00 ( )
+[12/06 23:47:34     20s] @(#)CDS: CPE v21.19-s026
+[12/06 23:47:34     20s] @(#)CDS: IQuantus/TQuantus 21.1.1-s966 (64bit) Wed Mar 8 10:22:20 PST 2023 (Linux 3.10.0-693.el7.x86_64)
+[12/06 23:47:34     20s] @(#)CDS: OA 22.60-p087 Thu Feb  9 09:35:26 2023
+[12/06 23:47:34     20s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
+[12/06 23:47:34     20s] @(#)CDS: RCDB 11.15.0
+[12/06 23:47:34     20s] @(#)CDS: STYLUS 21.12-s019_1 (12/20/2022 05:13 PST)
+[12/06 23:47:34     20s] @(#)CDS: SystemPlanner-21.18-10439 (21.18) (2023-03-01 15:40:03+0800)
+[12/06 23:47:34     20s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_23153_arc-schaumont-class-vm_spotnuru_sJzVqh.
+
+[12/06 23:47:34     20s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_23153_arc-schaumont-class-vm_spotnuru_sJzVqh.
+[12/06 23:47:34     20s] 
+[12/06 23:47:34     20s] Change the soft stacksize limit to 0.2%RAM (64 mbytes). Set global soft_stack_size_limit to change the value.
+[12/06 23:47:41     23s] 
+[12/06 23:47:41     23s] **INFO:  MMMC transition support version v31-84 
+[12/06 23:47:41     23s] 
+[12/06 23:47:50     27s] @innovus 1> read_db out/final_route.db
+[12/06 23:48:25     29s] report_message: '-start_cmd/-end_cmd' can not be nested. Interior calls do nothing. Ignore.
+#% Begin load design ... (date=12/06 23:48:25, mem=727.3M)
+[12/06 23:48:25     29s] Set Default Net Delay as 1000 ps.
+[12/06 23:48:25     29s] Set Default Net Load as 0.5 pF. 
+[12/06 23:48:25     29s] AAE_INFO: switching -siAware from false to true ...
+[12/06 23:48:25     29s] AAE_INFO: The setting is changed from false to true in setDelayCalMode -SIAware
+[12/06 23:48:25     29s] Set Default Input Pin Transition as 0.1 ps.
+[12/06 23:48:25     29s] Set Using Default Delay Limit as 1000.
+[12/06 23:48:25     29s] ##  Process: 180           (User Set)               
+[12/06 23:48:25     29s] ##     Node: (not set)                           
+[12/06 23:48:25     29s] 
+[12/06 23:48:25     29s] ##  Check design process and node:  
+[12/06 23:48:25     29s] ##  Design tech node is not set.
+[12/06 23:48:25     29s] 
+[12/06 23:48:25     29s] Applying the recommended capacitance filtering threshold values for 180nm process node: total_c_th=5, relative_c_th=0.03 and coupling_c_th=3.
+[12/06 23:48:25     29s] 	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+[12/06 23:48:25     29s] 	For post_route extract_rc_effort_level low extraction, the coupling_c_th value will be used only when the extract_rc_cap_filter_mode parameter of the set_db command is set to relative_and_coupling or relative_or_coupling. Default value of extract_rc_cap_filter_mode parameter in post_route extraction extract_rc_effort_level low is relative_only.
+[12/06 23:48:25     29s] 	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+[12/06 23:48:25     29s] 	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+[12/06 23:48:25     29s] **WARN: (IMPUDM-33):	Global variable "timing_enable_separate_device_slew_effect_sensitivities" is obsolete and will be removed in a future release. The obsolete variable still works in this release, but to avoid this warning and to ensure compatibility with future releases, remove the obsolete variable from your script.
+[12/06 23:48:25     29s] **WARN: (IMPUDM-33):	Global variable "timing_enable_separate_device_slew_effect_sensitivities" is obsolete and will be removed in a future release. The obsolete variable still works in this release, but to avoid this warning and to ensure compatibility with future releases, remove the obsolete variable from your script.
+[12/06 23:48:25     29s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_separate_device_slew_effect_sensitivities' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[12/06 23:48:25     29s] **WARN: (IMPUDM-33):	Global variable "timing_enable_separate_device_slew_effect_sensitivities" is obsolete and will be removed in a future release. The obsolete variable still works in this release, but to avoid this warning and to ensure compatibility with future releases, remove the obsolete variable from your script.
+[12/06 23:48:25     29s] **WARN: (IMPUDM-33):	Global variable "ptnAssignPinsOnLayerM1" is obsolete and will be removed in a future release. The obsolete variable still works in this release, but to avoid this warning and to ensure compatibility with future releases, remove the obsolete variable from your script.
+[12/06 23:48:25     29s] Set Default Input Pin Transition as 0.1 ps.
+[12/06 23:48:25     29s] Loading design 'chip' saved by 'Innovus' '21.19-s058_1' on 'Sun Dec 6 23:37:05 2026'.
+[12/06 23:48:26     30s] Reading default_emulate_libset_max timing library '/opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tcb018gbwp7t_270a/tcb018gbwp7ttc.lib' ...
+[12/06 23:48:27     31s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAPBWP7T'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tcb018gbwp7t_270a/tcb018gbwp7ttc.lib)
+[12/06 23:48:27     31s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAP8BWP7T'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tcb018gbwp7t_270a/tcb018gbwp7ttc.lib)
+[12/06 23:48:27     31s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAP64BWP7T'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tcb018gbwp7t_270a/tcb018gbwp7ttc.lib)
+[12/06 23:48:27     31s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAP4BWP7T'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tcb018gbwp7t_270a/tcb018gbwp7ttc.lib)
+[12/06 23:48:27     31s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAP32BWP7T'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tcb018gbwp7t_270a/tcb018gbwp7ttc.lib)
+[12/06 23:48:27     31s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAP16BWP7T'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tcb018gbwp7t_270a/tcb018gbwp7ttc.lib)
+[12/06 23:48:27     31s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNABWP7T'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tcb018gbwp7t_270a/tcb018gbwp7ttc.lib)
+[12/06 23:48:27     31s] Read 560 cells in library 'tcb018gbwp7ttc' 
+[12/06 23:48:27     31s] Reading default_emulate_libset_max timing library '/opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib' ...
+[12/06 23:48:27     31s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS3CDG'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib)
+[12/06 23:48:27     31s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS2CDG'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib)
+[12/06 23:48:27     31s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS2ANA'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib)
+[12/06 23:48:27     31s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS1CDG'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib)
+[12/06 23:48:27     31s] **WARN: (TECHLIB-302):	No function defined for cell 'PVSS1ANA'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib)
+[12/06 23:48:27     31s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD2POC'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib)
+[12/06 23:48:27     31s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD2CDG'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib)
+[12/06 23:48:27     31s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD2ANA'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib)
+[12/06 23:48:27     31s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD1CDG'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib)
+[12/06 23:48:27     31s] **WARN: (TECHLIB-302):	No function defined for cell 'PVDD1ANA'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib)
+[12/06 23:48:27     31s] **WARN: (TECHLIB-302):	No function defined for cell 'PRCUT'. The cell will only be used for analysis. (File /opt/libraries/tsmc/tsmc18/digital/Front_End/timing_power_noise/NLDM/tpd018nv_280a/tpd018nvtc.lib)
+[12/06 23:48:27     31s] Read 45 cells in library 'tpd018nvtc' 
+[12/06 23:48:27     31s] Ending "PreSetAnalysisView" (total cpu=0:00:01.6, real=0:00:01.0, peak res=826.2M, current mem=745.8M)
+[12/06 23:48:27     31s] 
+[12/06 23:48:27     31s] Loading LEF file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/libs/lef/tcb018gbwp7t_6lm.lef ...
+[12/06 23:48:27     31s] Set DBUPerIGU to M2 pitch 1120.
+[12/06 23:48:27     31s] 
+[12/06 23:48:27     31s] Loading LEF file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/libs/lef/tpd018nv_6lm.lef ...
+[12/06 23:48:27     31s] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/libs/lef/tpd018nv_6lm.lef at line 7147.
+[12/06 23:48:27     31s] 
+[12/06 23:48:27     31s] Loading LEF file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/libs/lef/antenna_6lm.lef ...
+[12/06 23:48:27     31s] **WARN: (IMPLF-58):	MACRO 'PDDW0204CDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/06 23:48:27     31s] Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+[12/06 23:48:27     31s] Type 'man IMPLF-58' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-58):	MACRO 'PDDW0204SCDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/06 23:48:27     31s] Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+[12/06 23:48:27     31s] Type 'man IMPLF-58' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-58):	MACRO 'PDDW0408CDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/06 23:48:27     31s] Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+[12/06 23:48:27     31s] Type 'man IMPLF-58' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-58):	MACRO 'PDDW0408SCDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/06 23:48:27     31s] Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+[12/06 23:48:27     31s] Type 'man IMPLF-58' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-58):	MACRO 'PDDW0812CDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/06 23:48:27     31s] Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+[12/06 23:48:27     31s] Type 'man IMPLF-58' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-58):	MACRO 'PDDW0812SCDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/06 23:48:27     31s] Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+[12/06 23:48:27     31s] Type 'man IMPLF-58' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-58):	MACRO 'PDDW1216CDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/06 23:48:27     31s] Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+[12/06 23:48:27     31s] Type 'man IMPLF-58' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-58):	MACRO 'PDDW1216SCDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/06 23:48:27     31s] Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+[12/06 23:48:27     31s] Type 'man IMPLF-58' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-58):	MACRO 'PDUW0204CDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/06 23:48:27     31s] Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+[12/06 23:48:27     31s] Type 'man IMPLF-58' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-58):	MACRO 'PDUW0204SCDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/06 23:48:27     31s] Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+[12/06 23:48:27     31s] Type 'man IMPLF-58' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-58):	MACRO 'PDUW0408CDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/06 23:48:27     31s] Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+[12/06 23:48:27     31s] Type 'man IMPLF-58' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-58):	MACRO 'PDUW0408SCDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/06 23:48:27     31s] Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+[12/06 23:48:27     31s] Type 'man IMPLF-58' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-58):	MACRO 'PDUW0812CDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/06 23:48:27     31s] Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+[12/06 23:48:27     31s] Type 'man IMPLF-58' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-58):	MACRO 'PDUW0812SCDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/06 23:48:27     31s] Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+[12/06 23:48:27     31s] Type 'man IMPLF-58' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-58):	MACRO 'PDUW1216CDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/06 23:48:27     31s] Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+[12/06 23:48:27     31s] Type 'man IMPLF-58' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-58):	MACRO 'PDUW1216SCDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/06 23:48:27     31s] Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+[12/06 23:48:27     31s] Type 'man IMPLF-58' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-58):	MACRO 'PRDW0204CDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/06 23:48:27     31s] Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+[12/06 23:48:27     31s] Type 'man IMPLF-58' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-58):	MACRO 'PRDW0204SCDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/06 23:48:27     31s] Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+[12/06 23:48:27     31s] Type 'man IMPLF-58' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-58):	MACRO 'PRDW0408CDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/06 23:48:27     31s] Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+[12/06 23:48:27     31s] Type 'man IMPLF-58' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-58):	MACRO 'PRDW0408SCDG' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[12/06 23:48:27     31s] Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+[12/06 23:48:27     31s] Type 'man IMPLF-58' for more detail.
+[12/06 23:48:27     31s] **WARN: (EMS-27):	Message (IMPLF-58) has exceeded the current message display limit of 20.
+[12/06 23:48:27     31s] To increase the message display limit, refer to the product command reference manual.
+[12/06 23:48:27     31s] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/libs/lef/antenna_6lm.lef at line 3372.
+[12/06 23:48:27     31s] 
+[12/06 23:48:27     31s] Loading LEF file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/libs/lef/tpb018v_6lm.lef ...
+[12/06 23:48:27     31s] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/libs/lef/tpb018v_6lm.lef at line 329.
+[12/06 23:48:27     31s] **WARN: (IMPLF-61):	41 duplicated MACRO definitions have been found in the LEF file(s). Their content except DENSITY and PIN ANTENNA* data, and certain properties, have been ignored.
+[12/06 23:48:27     31s] Review the LEF files specified in the init_lef_files variable and remove redundant definitions.
+[12/06 23:48:27     31s] Type 'man IMPLF-61' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-200):	Pin 'VSSPST' in macro 'PVSS2CDG' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[12/06 23:48:27     31s] Type 'man IMPLF-200' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-200):	Pin 'AVSS' in macro 'PVSS2ANA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[12/06 23:48:27     31s] Type 'man IMPLF-200' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-200):	Pin 'AVSS' in macro 'PVSS1ANA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[12/06 23:48:27     31s] Type 'man IMPLF-200' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-200):	Pin 'AVDD' in macro 'PVDD2ANA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[12/06 23:48:27     31s] Type 'man IMPLF-200' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPLF-200):	Pin 'I' in macro 'ANTENNABWP7T' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[12/06 23:48:27     31s] Type 'man IMPLF-200' for more detail.
+[12/06 23:48:27     31s] 
+[12/06 23:48:27     31s] ##  Check design process and node:  
+[12/06 23:48:27     31s] ##  Design tech node is not set.
+[12/06 23:48:27     31s] 
+[12/06 23:48:27     31s] Loading view definition file from /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/viewDefinition.tcl
+[12/06 23:48:27     31s] % Begin Load netlist data ... (date=12/06 23:48:27, mem=753.6M)
+[12/06 23:48:27     31s] *** Begin netlist parsing (mem=1024.5M) ***
+[12/06 23:48:27     31s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR4D2BWP7T' is defined in LEF but not in the timing library.
+[12/06 23:48:27     31s] Type 'man IMPVL-159' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR4D2BWP7T' is defined in LEF but not in the timing library.
+[12/06 23:48:27     31s] Type 'man IMPVL-159' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR4D1BWP7T' is defined in LEF but not in the timing library.
+[12/06 23:48:27     31s] Type 'man IMPVL-159' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR4D1BWP7T' is defined in LEF but not in the timing library.
+[12/06 23:48:27     31s] Type 'man IMPVL-159' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR4D0BWP7T' is defined in LEF but not in the timing library.
+[12/06 23:48:27     31s] Type 'man IMPVL-159' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR4D0BWP7T' is defined in LEF but not in the timing library.
+[12/06 23:48:27     31s] Type 'man IMPVL-159' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3D2BWP7T' is defined in LEF but not in the timing library.
+[12/06 23:48:27     31s] Type 'man IMPVL-159' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3D2BWP7T' is defined in LEF but not in the timing library.
+[12/06 23:48:27     31s] Type 'man IMPVL-159' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3D1BWP7T' is defined in LEF but not in the timing library.
+[12/06 23:48:27     31s] Type 'man IMPVL-159' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3D1BWP7T' is defined in LEF but not in the timing library.
+[12/06 23:48:27     31s] Type 'man IMPVL-159' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3D0BWP7T' is defined in LEF but not in the timing library.
+[12/06 23:48:27     31s] Type 'man IMPVL-159' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3D0BWP7T' is defined in LEF but not in the timing library.
+[12/06 23:48:27     31s] Type 'man IMPVL-159' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2D2BWP7T' is defined in LEF but not in the timing library.
+[12/06 23:48:27     31s] Type 'man IMPVL-159' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2D2BWP7T' is defined in LEF but not in the timing library.
+[12/06 23:48:27     31s] Type 'man IMPVL-159' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2D1BWP7T' is defined in LEF but not in the timing library.
+[12/06 23:48:27     31s] Type 'man IMPVL-159' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2D1BWP7T' is defined in LEF but not in the timing library.
+[12/06 23:48:27     31s] Type 'man IMPVL-159' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2D0BWP7T' is defined in LEF but not in the timing library.
+[12/06 23:48:27     31s] Type 'man IMPVL-159' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2D0BWP7T' is defined in LEF but not in the timing library.
+[12/06 23:48:27     31s] Type 'man IMPVL-159' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNR4D2BWP7T' is defined in LEF but not in the timing library.
+[12/06 23:48:27     31s] Type 'man IMPVL-159' for more detail.
+[12/06 23:48:27     31s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNR4D2BWP7T' is defined in LEF but not in the timing library.
+[12/06 23:48:27     31s] Type 'man IMPVL-159' for more detail.
+[12/06 23:48:27     31s] **WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+[12/06 23:48:27     31s] To increase the message display limit, refer to the product command reference manual.
+[12/06 23:48:27     31s] Pin 'VSS' of cell 'PVSS3CDG' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+[12/06 23:48:27     31s] Pin 'VSS' of cell 'PVSS1CDG' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+[12/06 23:48:27     31s] Pin 'VDD' of cell 'PVDD1CDG' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+[12/06 23:48:27     31s] Created 605 new cells from 2 timing libraries.
+[12/06 23:48:27     31s] Reading netlist ...
+[12/06 23:48:27     31s] Backslashed names will retain backslash and a trailing blank character.
+[12/06 23:48:27     31s] Reading verilogBinary netlist '/home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/vbin/chip.v.bin'
+[12/06 23:48:27     32s] 
+[12/06 23:48:27     32s] *** Memory Usage v#1 (Current mem = 1056.480M, initial mem = 494.113M) ***
+[12/06 23:48:27     32s] *** End netlist parsing (cpu=0:00:00.2, real=0:00:00.0, mem=1056.5M) ***
+[12/06 23:48:28     32s] % End Load netlist data ... (date=12/06 23:48:27, total cpu=0:00:00.2, real=0:00:01.0, peak res=780.1M, current mem=780.1M)
+[12/06 23:48:28     32s] Top level cell is chip.
+[12/06 23:48:29     32s] Hooked 605 DB cells to tlib cells.
+[12/06 23:48:29     32s] Ending "BindLib:" (total cpu=0:00:00.1, real=0:00:00.0, peak res=797.5M, current mem=797.5M)
+[12/06 23:48:29     32s] Starting recursive module instantiation check.
+[12/06 23:48:29     32s] No recursion found.
+[12/06 23:48:29     32s] Building hierarchical netlist for Cell chip ...
+[12/06 23:48:29     33s] *** Netlist is unique.
+[12/06 23:48:29     33s] Setting Std. cell height to 7840 DBU (smallest netlist inst).
+[12/06 23:48:29     33s] ** info: there are 642 modules.
+[12/06 23:48:29     33s] ** info: there are 55020 stdCell insts.
+[12/06 23:48:29     33s] ** info: there are 64 Pad insts.
+[12/06 23:48:29     33s] 
+[12/06 23:48:29     33s] *** Memory Usage v#1 (Current mem = 1133.406M, initial mem = 494.113M) ***
+[12/06 23:48:29     33s] *info: set bottom ioPad orient R0
+[12/06 23:48:29     33s] Initializing I/O assignment ...
+[12/06 23:48:29     33s] Adjusting Core to Left to: 60.8400. Core to Bottom to: 60.8400.
+[12/06 23:48:29     33s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/06 23:48:29     33s] Type 'man IMPFP-3961' for more detail.
+[12/06 23:48:29     33s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/06 23:48:29     33s] Type 'man IMPFP-3961' for more detail.
+[12/06 23:48:29     33s] **WARN: (IMPFP-3961):	The techSite 'dcore7T' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/06 23:48:29     33s] Type 'man IMPFP-3961' for more detail.
+[12/06 23:48:29     33s] **WARN: (IMPFP-3961):	The techSite 'ccore7T' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/06 23:48:29     33s] Type 'man IMPFP-3961' for more detail.
+[12/06 23:48:29     33s] **WARN: (IMPFP-3961):	The techSite 'bcoreExt7T' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/06 23:48:29     33s] Type 'man IMPFP-3961' for more detail.
+[12/06 23:48:29     33s] **WARN: (IMPFP-3961):	The techSite 'bcore7T' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/06 23:48:29     33s] Type 'man IMPFP-3961' for more detail.
+[12/06 23:48:29     33s] Start create_tracks
+[12/06 23:48:29     33s] Generated pitch 1.12 in METAL6 is different from 0.9 defined in technology file in preferred direction.
+[12/06 23:48:29     33s] Pre-connect netlist-defined P/G connections...
+[12/06 23:48:29     33s]   Updated 8 instances.
+[12/06 23:48:29     33s] Loading preference file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/gui.pref.tcl ...
+[12/06 23:48:30     33s] ##  Process: 180           (User Set)               
+[12/06 23:48:30     33s] ##     Node: (not set)                           
+[12/06 23:48:30     33s] 
+[12/06 23:48:30     33s] ##  Check design process and node:  
+[12/06 23:48:30     33s] ##  Design tech node is not set.
+[12/06 23:48:30     33s] 
+[12/06 23:48:30     33s] Applying the recommended capacitance filtering threshold values for 180nm process node: total_c_th=5, relative_c_th=0.03 and coupling_c_th=3.
+[12/06 23:48:30     33s] 	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+[12/06 23:48:30     33s] 	For post_route extract_rc_effort_level low extraction, the coupling_c_th value will be used only when the extract_rc_cap_filter_mode parameter of the set_db command is set to relative_and_coupling or relative_or_coupling. Default value of extract_rc_cap_filter_mode parameter in post_route extraction extract_rc_effort_level low is relative_only.
+[12/06 23:48:30     33s] 	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+[12/06 23:48:30     33s] 	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+[12/06 23:48:30     33s] Effort level <high> specified for tdgp_reg2reg_default path_group
+[12/06 23:48:30     33s] Slack adjustment of -0 applied on tdgp_reg2reg_default path_group
+[12/06 23:48:30     33s] Slack adjustment of -0 applied on <default> path group
+[12/06 23:48:30     33s] Effort level <high> specified for reg2reg path_group
+[12/06 23:48:30     33s] Slack adjustment of -0 applied on reg2reg path_group
+[12/06 23:48:30     33s] **WARN: (IMPTCM-77):	Option "-drouteStartIteration" for command setNanoRouteMode is obsolete and will be removed in a future release. The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, remove the obsolete option from your script.
+[12/06 23:48:30     34s] Change floorplan default-technical-site to 'core7T'.
+[12/06 23:48:30     34s] Extraction setup Delayed 
+[12/06 23:48:30     34s] *Info: initialize multi-corner CTS.
+[12/06 23:48:30     34s] Ending "SetAnalysisView" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1165.9M, current mem=886.4M)
+[12/06 23:48:30     34s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[12/06 23:48:30     34s] 
+[12/06 23:48:30     34s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[12/06 23:48:30     34s] Summary for sequential cells identification: 
+[12/06 23:48:30     34s]   Identified SBFF number: 126
+[12/06 23:48:30     34s]   Identified MBFF number: 0
+[12/06 23:48:30     34s]   Identified SB Latch number: 0
+[12/06 23:48:30     34s]   Identified MB Latch number: 0
+[12/06 23:48:30     34s]   Not identified SBFF number: 0
+[12/06 23:48:30     34s]   Not identified MBFF number: 0
+[12/06 23:48:30     34s]   Not identified SB Latch number: 0
+[12/06 23:48:30     34s]   Not identified MB Latch number: 0
+[12/06 23:48:30     34s]   Number of sequential cells which are not FFs: 34
+[12/06 23:48:30     34s] Total number of combinational cells: 377
+[12/06 23:48:30     34s] Total number of sequential cells: 160
+[12/06 23:48:30     34s] Total number of tristate cells: 7
+[12/06 23:48:30     34s] Total number of level shifter cells: 0
+[12/06 23:48:30     34s] Total number of power gating cells: 0
+[12/06 23:48:30     34s] Total number of isolation cells: 0
+[12/06 23:48:30     34s] Total number of power switch cells: 0
+[12/06 23:48:30     34s] Total number of pulse generator cells: 0
+[12/06 23:48:30     34s] Total number of always on buffers: 0
+[12/06 23:48:30     34s] Total number of retention cells: 0
+[12/06 23:48:30     34s] Total number of physical cells: 16
+[12/06 23:48:30     34s] List of usable buffers: BUFFD0BWP7T BUFFD10BWP7T BUFFD12BWP7T BUFFD1BWP7T BUFFD1P5BWP7T BUFFD2BWP7T BUFFD2P5BWP7T CKBD0BWP7T BUFFD3BWP7T BUFFD4BWP7T BUFFD5BWP7T BUFFD6BWP7T BUFFD8BWP7T CKBD10BWP7T CKBD12BWP7T CKBD1BWP7T CKBD2BWP7T CKBD3BWP7T CKBD4BWP7T CKBD6BWP7T CKBD8BWP7T DEL015BWP7T DEL02BWP7T DEL01BWP7T GBUFFD1BWP7T GBUFFD3BWP7T GBUFFD2BWP7T GBUFFD8BWP7T
+[12/06 23:48:30     34s] Total number of usable buffers: 28
+[12/06 23:48:30     34s] List of unusable buffers:
+[12/06 23:48:30     34s] Total number of unusable buffers: 0
+[12/06 23:48:30     34s] List of usable inverters: CKND0BWP7T CKND10BWP7T CKND12BWP7T CKND1BWP7T CKND2BWP7T CKND3BWP7T CKND4BWP7T CKND6BWP7T CKND8BWP7T GINVD2BWP7T GINVD1BWP7T GINVD3BWP7T GINVD8BWP7T INVD0BWP7T INVD10BWP7T INVD12BWP7T INVD1BWP7T INVD2BWP7T INVD1P5BWP7T INVD2P5BWP7T INVD3BWP7T INVD4BWP7T INVD5BWP7T INVD6BWP7T INVD8BWP7T
+[12/06 23:48:30     34s] Total number of usable inverters: 25
+[12/06 23:48:30     34s] List of unusable inverters:
+[12/06 23:48:30     34s] Total number of unusable inverters: 0
+[12/06 23:48:30     34s] List of identified usable delay cells: DEL0BWP7T DEL1BWP7T DEL2BWP7T DEL3BWP7T DEL4BWP7T
+[12/06 23:48:30     34s] Total number of identified usable delay cells: 5
+[12/06 23:48:30     34s] List of identified unusable delay cells:[12/06 23:48:30     34s] 
+[12/06 23:48:30     34s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+
+[12/06 23:48:30     34s] Total number of identified unusable delay cells: 0
+[12/06 23:48:30     34s] 
+[12/06 23:48:30     34s] TimeStamp Deleting Cell Server Begin ...
+[12/06 23:48:30     34s] 
+[12/06 23:48:30     34s] TimeStamp Deleting Cell Server End ...
+[12/06 23:48:30     34s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1165.7M, current mem=1165.7M)
+[12/06 23:48:30     34s] 
+[12/06 23:48:30     34s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[12/06 23:48:30     34s] Summary for sequential cells identification: 
+[12/06 23:48:30     34s]   Identified SBFF number: 126
+[12/06 23:48:30     34s]   Identified MBFF number: 0
+[12/06 23:48:30     34s]   Identified SB Latch number: 0
+[12/06 23:48:30     34s]   Identified MB Latch number: 0
+[12/06 23:48:30     34s]   Not identified SBFF number: 0
+[12/06 23:48:30     34s]   Not identified MBFF number: 0
+[12/06 23:48:30     34s]   Not identified SB Latch number: 0
+[12/06 23:48:30     34s]   Not identified MB Latch number: 0
+[12/06 23:48:30     34s]   Number of sequential cells which are not FFs: 34
+[12/06 23:48:30     34s] 
+[12/06 23:48:30     34s] Trim Metal Layers:
+[12/06 23:48:30     34s]  Visiting view : default_emulate_view
+[12/06 23:48:30     34s]    : PowerDomain = none : Weighted F : unweighted  = 32.00 (1.000) with rcCorner = 0
+[12/06 23:48:30     34s]    : PowerDomain = none : Weighted F : unweighted  = 30.60 (1.000) with rcCorner = -1
+[12/06 23:48:30     34s]  Visiting view : default_emulate_view
+[12/06 23:48:30     34s]    : PowerDomain = none : Weighted F : unweighted  = 32.00 (1.000) with rcCorner = 0
+[12/06 23:48:30     34s]    : PowerDomain = none : Weighted F : unweighted  = 30.60 (1.000) with rcCorner = -1
+[12/06 23:48:30     34s] 
+[12/06 23:48:30     34s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[12/06 23:48:30     34s] 
+[12/06 23:48:30     34s] TimeStamp Deleting Cell Server Begin ...
+[12/06 23:48:30     34s] 
+[12/06 23:48:30     34s] TimeStamp Deleting Cell Server End ...
+[12/06 23:48:30     34s] Reading floorplan file - /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/chip.fp.gz (mem = 1454.6M).
+[12/06 23:48:30     34s] % Begin Load floorplan data ... (date=12/06 23:48:30, mem=1166.3M)
+[12/06 23:48:31     34s] *info: reset 56440 existing net BottomPreferredLayer and AvoidDetour
+[12/06 23:48:31     34s] Pre-connect netlist-defined P/G connections...
+[12/06 23:48:31     34s]   Updated 8 instances.
+[12/06 23:48:31     34s] Deleting old partition specification.
+[12/06 23:48:31     34s] Set FPlanBox to (0 0 3930000 3930000)
+[12/06 23:48:31     34s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/06 23:48:31     34s] Type 'man IMPFP-3961' for more detail.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/06 23:48:31     34s] Type 'man IMPFP-3961' for more detail.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3961):	The techSite 'dcore7T' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/06 23:48:31     34s] Type 'man IMPFP-3961' for more detail.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3961):	The techSite 'ccore7T' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/06 23:48:31     34s] Type 'man IMPFP-3961' for more detail.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3961):	The techSite 'bcoreExt7T' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/06 23:48:31     34s] Type 'man IMPFP-3961' for more detail.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3961):	The techSite 'bcore7T' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/06 23:48:31     34s] Type 'man IMPFP-3961' for more detail.
+[12/06 23:48:31     34s] Start create_tracks
+[12/06 23:48:31     34s] Generated pitch 1.12 in METAL6 is different from 0.9 defined in technology file in preferred direction.
+[12/06 23:48:31     34s]  ... processed partition successfully.
+[12/06 23:48:31     34s] Reading binary special route file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/chip.fp.spr.gz (Created by Innovus v21.19-s058_1 on Sun Dec  6 23:37:02 2026, version: 1)
+[12/06 23:48:31     34s] Convert 0 swires and 0 svias from compressed groups
+[12/06 23:48:31     34s] 177 swires and 3800 svias were compressed
+[12/06 23:48:31     34s] 186 swires and 24600 svias were decompressed from small or sparse groups
+[12/06 23:48:31     34s] Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1169.0M, current mem=1169.0M)
+[12/06 23:48:31     34s] **WARN: (IMPFP-3392):	IO inst IO_top_11/bnd not found.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3392):	IO inst IO_top_10/bnd not found.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3392):	IO inst IO_top_9/bnd not found.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3392):	IO inst IO_top_8/bnd not found.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3392):	IO inst IO_top_7/bnd not found.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3392):	IO inst IO_top_6/bnd not found.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3392):	IO inst IO_VSS_top/bnd not found.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3392):	IO inst IO_VSSIO_top/bnd not found.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3392):	IO inst IO_VDD_top/bnd not found.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3392):	IO inst IO_VDDIO_top/bnd not found.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3392):	IO inst IO_top_5/bnd not found.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3392):	IO inst IO_top_4/bnd not found.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3392):	IO inst IO_top_3/bnd not found.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3392):	IO inst IO_top_2/bnd not found.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3392):	IO inst IO_top_1/bnd not found.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3392):	IO inst IO_top_0/bnd not found.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3392):	IO inst IO_left_11/bnd not found.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3392):	IO inst IO_left_10/bnd not found.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3392):	IO inst IO_left_9/bnd not found.
+[12/06 23:48:31     34s] **WARN: (IMPFP-3392):	IO inst IO_left_8/bnd not found.
+[12/06 23:48:31     34s] **WARN: (EMS-27):	Message (IMPFP-3392) has exceeded the current message display limit of 20.
+[12/06 23:48:31     34s] To increase the message display limit, refer to the product command reference manual.
+[12/06 23:48:31     34s] There are 408 io inst loaded
+[12/06 23:48:31     34s] There are 207 nets with weight being set
+[12/06 23:48:31     34s] There are 207 nets with bottomPreferredRoutingLayer being set
+[12/06 23:48:31     34s] There are 322 nets with avoidDetour being set
+[12/06 23:48:31     34s] Extracting standard cell pins and blockage ...... 
+[12/06 23:48:31     34s] Pin and blockage extraction finished
+[12/06 23:48:31     34s] Delete all existing relative floorplan constraints.
+[12/06 23:48:31     34s] % End Load floorplan data ... (date=12/06 23:48:31, total cpu=0:00:00.1, real=0:00:01.0, peak res=1170.3M, current mem=1170.2M)
+[12/06 23:48:31     34s] Reading congestion map file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/chip.route.congmap.gz ...
+[12/06 23:48:31     34s] % Begin Load SymbolTable ... (date=12/06 23:48:31, mem=1170.6M)
+[12/06 23:48:31     34s] Suppress "**WARN ..." messages.
+[12/06 23:48:31     34s] routingBox: (560 560) (3929520 3929520)
+[12/06 23:48:31     34s] coreBox:    (295680 295680) (3634720 3627680)
+[12/06 23:48:31     34s] Un-suppress "**WARN ..." messages.
+[12/06 23:48:31     35s] % End Load SymbolTable ... (date=12/06 23:48:31, total cpu=0:00:00.4, real=0:00:00.0, peak res=1191.7M, current mem=1191.7M)
+[12/06 23:48:31     35s] Loading place ...
+[12/06 23:48:31     35s] % Begin Load placement data ... (date=12/06 23:48:31, mem=1191.7M)
+[12/06 23:48:31     35s] Reading placement file - /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/chip.place.gz.
+[12/06 23:48:31     35s] ** Reading stdCellPlacement_binary (Created by Innovus v21.19-s058_1 on Sun Dec  6 23:37:02 2026, version# 2) ...
+[12/06 23:48:32     35s] Read Views for adaptive view pruning ...
+[12/06 23:48:32     35s] Read 0 views from Binary DB for adaptive view pruning
+[12/06 23:48:32     35s] *** Checked 4 GNC rules.
+[12/06 23:48:32     35s] *** applyConnectGlobalNets disabled.
+[12/06 23:48:32     35s] *** Completed restorePlace (cpu=0:00:00.4 real=0:00:01.0 mem=1513.3M) ***
+[12/06 23:48:32     35s] Total net length = 2.553e+06 (1.224e+06 1.329e+06) (ext = 7.838e+03)
+[12/06 23:48:32     35s] % End Load placement data ... (date=12/06 23:48:32, total cpu=0:00:00.4, real=0:00:01.0, peak res=1230.9M, current mem=1228.3M)
+[12/06 23:48:32     35s] Reading PG file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/chip.pg.gz, version#2, (Created by Innovus v21.19-s058_1 on       Sun Dec  6 23:37:02 2026)
+[12/06 23:48:32     35s] *** Completed restorePGFile (cpu=0:00:00.1 real=0:00:00.0 mem=1512.3M) ***
+[12/06 23:48:32     35s] % Begin Load routing data ... (date=12/06 23:48:32, mem=1231.3M)
+[12/06 23:48:32     35s] Reading routing file - /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/chip.route.gz.
+[12/06 23:48:32     35s] Reading Innovus routing data (Created by Innovus v21.19-s058_1 on Sun Dec  6 23:37:02 2026 Format: 20.1) ...
+[12/06 23:48:33     36s] *** Total 55697 nets are successfully restored.
+[12/06 23:48:33     36s] *** Completed restoreRoute (cpu=0:00:00.6 real=0:00:01.0 mem=1594.3M) ***
+[12/06 23:48:33     36s] % End Load routing data ... (date=12/06 23:48:33, total cpu=0:00:00.6, real=0:00:01.0, peak res=1315.1M, current mem=1314.6M)
+[12/06 23:48:33     36s] Loading Drc markers ...
+[12/06 23:48:33     36s] ... 98 markers are loaded ...
+[12/06 23:48:33     36s] ... 96 geometry drc markers are loaded ...
+[12/06 23:48:33     36s] ... 0 antenna drc markers are loaded ...
+[12/06 23:48:33     36s] TAT_INFO: restoreCongMap REAL = 0 : CPU = 0 : MEM = 0.
+[12/06 23:48:33     36s] Reading property file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/chip.prop
+[12/06 23:48:33     36s] *** Completed restoreProperty (cpu=0:00:00.1 real=0:00:00.0 mem=1601.3M) ***
+[12/06 23:48:33     36s] Reading dirtyarea snapshot file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/chip.db.da.gz (Create by Innovus v21.19-s058_1 on Sun Dec  6 23:37:03 2026, version: 6).
+[12/06 23:48:34     37s] Change floorplan default-technical-site to 'core7T'.
+[12/06 23:48:34     37s] Loading preRoute extraction data from directory '/home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/extraction/' ...
+[12/06 23:48:34     37s] Restore PreRoute RC Grid meta data successful.
+[12/06 23:48:34     37s] Extraction setup Started 
+[12/06 23:48:34     37s] 
+[12/06 23:48:34     37s] Trim Metal Layers:
+[12/06 23:48:34     37s] Initializing multi-corner RC extraction with 1 active RC Corners ...
+[12/06 23:48:34     37s] Captable file(s) not specified in multi-corner setup. PreRoute extraction will use technology file. For post_route extraction, default value for effort level would be 'medium' and effort level 'low' would not be allowed.
+[12/06 23:48:34     37s] __QRC_SADV_USE_LE__ is set 0
+[12/06 23:48:34     37s] Metal Layer Id 1 is METAL1 
+[12/06 23:48:34     37s] Metal Layer Id 2 is METAL2 
+[12/06 23:48:34     37s] Metal Layer Id 3 is METAL3 
+[12/06 23:48:34     37s] Metal Layer Id 4 is METAL4 
+[12/06 23:48:34     37s] Metal Layer Id 5 is METAL5 
+[12/06 23:48:34     37s] Metal Layer Id 6 is METAL6 
+[12/06 23:48:34     37s] Via Layer Id 33 is CONT 
+[12/06 23:48:34     37s] Via Layer Id 34 is VIA12 
+[12/06 23:48:34     37s] Via Layer Id 35 is VIA23 
+[12/06 23:48:34     37s] Via Layer Id 36 is VIA34 
+[12/06 23:48:34     37s] Via Layer Id 37 is VIA45 
+[12/06 23:48:34     37s] Via Layer Id 38 is VIA56 
+[12/06 23:48:34     37s] 
+[12/06 23:48:34     37s] Trim Metal Layers:
+[12/06 23:48:34     37s] Reading layer map file '/home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/libs/misc/tsmc180.layermap'.
+[12/06 23:48:34     37s] Via Layer Id 0 mapped to 16 
+[12/06 23:48:34     37s] Metal Layer Id 1 mapped to 7 
+[12/06 23:48:34     37s] Via Layer Id 1 mapped to 8 
+[12/06 23:48:34     37s] Metal Layer Id 2 mapped to 9 
+[12/06 23:48:34     37s] Via Layer Id 2 mapped to 10 
+[12/06 23:48:34     37s] Metal Layer Id 3 mapped to 11 
+[12/06 23:48:34     37s] Via Layer Id 3 mapped to 12 
+[12/06 23:48:34     37s] Metal Layer Id 4 mapped to 13 
+[12/06 23:48:34     37s] Via Layer Id 4 mapped to 14 
+[12/06 23:48:34     37s] Metal Layer Id 5 mapped to 15 
+[12/06 23:48:34     37s] Via Layer Id 5 mapped to 18 
+[12/06 23:48:34     37s] Metal Layer Id 6 mapped to 19 
+[12/06 23:48:34     37s] eee: pegPreRouteEnableSaveRestoreRCPatterns:1, retVal:1, doesAnyTechFileNeedExtraction1
+[12/06 23:48:34     37s] eee: Reading patterns meta data.
+[12/06 23:48:34     37s] Restore PreRoute Pattern Extraction data successful in header.
+[12/06 23:48:34     37s] readViaRC viaRead:16, nrVia:16
+[12/06 23:48:34     37s] isWireRCValid Validate checksum:2198088, FromFile:2198088[12/06 23:48:34     37s] Loading preRoute extracted patterns from file '/home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/chip.techData.gz' ...
+accessWirePatterns Pattern count:15120, FromFile:15120 Checksum:2198088, FromFile:2198088
+[12/06 23:48:34     37s] eee: PatternAvail:1, PreRoutePatternReadFailed:0
+[12/06 23:48:34     37s] Restore PreRoute Pattern Extraction data successful.
+[12/06 23:48:34     37s] Completed (cpu: 0:00:00.4 real: 0:00:00.0)
+[12/06 23:48:34     37s] Set Shrink Factor to 1.00000
+[12/06 23:48:34     37s] Summary of Active RC-Corners : 
+[12/06 23:48:34     37s]  
+[12/06 23:48:34     37s]  Analysis View: default_emulate_view
+[12/06 23:48:34     37s]     RC-Corner Name        : default_emulate_rc_corner
+[12/06 23:48:34     37s]     RC-Corner Index       : 0
+[12/06 23:48:34     37s]     RC-Corner Temperature : 25 Celsius
+[12/06 23:48:34     37s]     RC-Corner Cap Table   : ''
+[12/06 23:48:34     37s]     RC-Corner PreRoute Res Factor         : 1
+[12/06 23:48:34     37s]     RC-Corner PreRoute Cap Factor         : 1
+[12/06 23:48:34     37s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[12/06 23:48:34     37s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[12/06 23:48:34     37s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[12/06 23:48:34     37s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[12/06 23:48:34     37s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[12/06 23:48:34     37s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+[12/06 23:48:34     37s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+[12/06 23:48:34     37s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[12/06 23:48:34     37s]     RC-Corner Technology file: '/home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/libs/mmmc/default_emulate_rc_corner/qrcTechFile'
+[12/06 23:48:34     37s] 
+[12/06 23:48:34     37s] Trim Metal Layers:
+[12/06 23:48:34     37s] LayerId::1 widthSet size::1
+[12/06 23:48:34     37s] LayerId::2 widthSet size::1
+[12/06 23:48:34     37s] LayerId::3 widthSet size::1
+[12/06 23:48:34     37s] LayerId::4 widthSet size::1
+[12/06 23:48:34     37s] LayerId::5 widthSet size::1
+[12/06 23:48:34     37s] LayerId::6 widthSet size::1
+[12/06 23:48:34     37s] Checksum of RCGrid density data read::(72 72) passed::1
+[12/06 23:48:34     37s] Restore PreRoute RC Grid data successful.
+[12/06 23:48:34     37s] eee: pegSigSF::1.070000
+[12/06 23:48:34     37s] Initializing multi-corner resistance tables ...
+[12/06 23:48:34     37s] ReadRoutingBlockageFactor status::1
+[12/06 23:48:34     37s] Restore PreRoute Blockage data successful.
+[12/06 23:48:34     37s] eee: Reading Grid unit RC.
+[12/06 23:48:35     37s] pesRestorePreRouteExtractionData::readRCGridUnitRC called for corner::default_emulate_rc_corner
+[12/06 23:48:35     37s] RCCorner in design data Name::default_emulate_rc_corner Tech::/home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/libs/mmmc/default_emulate_rc_corner/qrcTechFile 25.000000 1.000000 1.000000 
+[12/06 23:48:35     37s] RCCorner in saved data Name::default_emulate_rc_corner Tech::/opt/libraries/tsmc/tsmc18/Cadence/RC_extraction/cm018g_1p6m_4x1u_mim5_40k_typical/qrcTechFile 25.000000 1.000000 1.000000 
+[12/06 23:48:35     37s] Unit RC read checksum: 64896, count: 64896, status: 1
+[12/06 23:48:35     37s] Number of RC corner to be extracted::0
+[12/06 23:48:35     37s] eee: l::1 avDens::0.161854 usedTrk::22045.616577 availTrk::136206.913481 sigTrk::22045.616577
+[12/06 23:48:35     37s] eee: l::2 avDens::0.227288 usedTrk::28197.182150 availTrk::124059.305461 sigTrk::28197.182150
+[12/06 23:48:35     37s] eee: l::3 avDens::0.302978 usedTrk::37715.639497 availTrk::124483.101793 sigTrk::37715.639497
+[12/06 23:48:35     37s] eee: l::4 avDens::0.168423 usedTrk::20473.160964 availTrk::121557.838883 sigTrk::20473.160964
+[12/06 23:48:35     37s] eee: l::5 avDens::0.024081 usedTrk::2609.401274 availTrk::108360.000000 sigTrk::2609.401274
+[12/06 23:48:35     37s] eee: l::6 avDens::0.047717 usedTrk::2428.313775 availTrk::50890.000000 sigTrk::2428.313775
+[12/06 23:48:35     37s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.293754 uaWl=1.000000 uaWlH=0.216003 aWlH=0.000000 lMod=0 pMax=0.833100 pMod=82 wcR=0.555600 newSi=0.001600 wHLS=1.389000 siPrev=0 viaL=0.000000 crit=0.000000 shortMod=0.000000 fMod=0.000000 
+[12/06 23:48:35     37s] Restore PreRoute all RC Grid data successful.[12/06 23:48:35     37s] Default value for post_route extraction mode's extract_rc_effort_level (extract_rc_effort_level option of set_db) changed to 'medium'.
+[12/06 23:48:35     37s] Start generating vias ..
+#create default rule from bind_ndr_rule rule=0x7f49e4d065e0 0x7f49ab63a018
+[12/06 23:48:36     38s] ### import design signature (1): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1 via=1110892332 routing_via=1
+[12/06 23:48:36     38s] #Skip building auto via since it is not turned on.
+[12/06 23:48:36     38s] Extracting standard cell pins and blockage ...... 
+[12/06 23:48:36     38s] Pin and blockage extraction finished
+[12/06 23:48:36     38s] Via generation completed.
+[12/06 23:48:36     38s] % Begin Load power constraints ... (date=12/06 23:48:36, mem=1366.3M)
+[12/06 23:48:36     38s] source /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/chip_power_constraints.tcl
+[12/06 23:48:36     38s] 'set_default_switching_activity' finished successfully.
+[12/06 23:48:36     38s] % End Load power constraints ... (date=12/06 23:48:36, total cpu=0:00:00.0, real=0:00:00.0, peak res=1366.5M, current mem=1366.5M)
+[12/06 23:48:36     38s] % Begin load AAE data ... (date=12/06 23:48:36, mem=1419.2M)
+[12/06 23:48:37     39s] AAE DB initialization (MEM=1739.9 CPU=0:00:00.1 REAL=0:00:01.0) 
+[12/06 23:48:37     39s] % End load AAE data ... (date=12/06 23:48:37, total cpu=0:00:00.7, real=0:00:01.0, peak res=1431.1M, current mem=1431.1M)
+[12/06 23:48:37     39s] Restoring CCOpt config...
+[12/06 23:48:37     39s] 
+[12/06 23:48:37     39s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[12/06 23:48:37     39s] Summary for sequential cells identification: 
+[12/06 23:48:37     39s]   Identified SBFF number: 126
+[12/06 23:48:37     39s]   Identified MBFF number: 0
+[12/06 23:48:37     39s]   Identified SB Latch number: 0
+[12/06 23:48:37     39s]   Identified MB Latch number: 0
+[12/06 23:48:37     39s]   Not identified SBFF number: 0
+[12/06 23:48:37     39s]   Not identified MBFF number: 0
+[12/06 23:48:37     39s]   Not identified SB Latch number: 0
+[12/06 23:48:37     39s]   Not identified MB Latch number: 0
+[12/06 23:48:37     39s]   Number of sequential cells which are not FFs: 34
+[12/06 23:48:37     39s]  Visiting view : default_emulate_view
+[12/06 23:48:37     39s]    : PowerDomain = none : Weighted F : unweighted  = 31.90 (1.000) with rcCorner = 0
+[12/06 23:48:37     39s]    : PowerDomain = none : Weighted F : unweighted  = 30.60 (1.000) with rcCorner = -1
+[12/06 23:48:37     39s]  Visiting view : default_emulate_view
+[12/06 23:48:37     39s]    : PowerDomain = none : Weighted F : unweighted  = 31.90 (1.000) with rcCorner = 0
+[12/06 23:48:37     39s]    : PowerDomain = none : Weighted F : unweighted  = 30.60 (1.000) with rcCorner = -1
+[12/06 23:48:37     39s] 
+[12/06 23:48:37     39s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[12/06 23:48:37     39s]   Extracting original clock gating for clk_sys...
+[12/06 23:48:37     40s]     clock_tree clk_sys contains 17535 sinks and 0 clock gates.
+[12/06 23:48:37     40s]   Extracting original clock gating for clk_sys done.
+[12/06 23:48:37     40s]   Extracting original clock gating for clk_rtc...
+[12/06 23:48:37     40s]     clock_tree clk_rtc contains 1 sinks and 0 clock gates.
+[12/06 23:48:37     40s]   Extracting original clock gating for clk_rtc done.
+[12/06 23:48:37     40s]   Extracting original clock gating for clk_ro...
+[12/06 23:48:37     40s]     clock_tree clk_ro contains 1 sinks and 0 clock gates.
+[12/06 23:48:37     40s]   Extracting original clock gating for clk_ro done.
+[12/06 23:48:37     40s]   Extracting original clock gating for clk_jtg...
+[12/06 23:48:37     40s]     clock_tree clk_jtg contains 289 sinks and 0 clock gates.
+[12/06 23:48:37     40s]   Extracting original clock gating for clk_jtg done.
+[12/06 23:48:37     40s]   The skew group clk_jtg/default_emulate_constraint_mode was created. It contains 289 sinks and 1 sources.
+[12/06 23:48:37     40s]   The skew group clk_ro/default_emulate_constraint_mode was created. It contains 1 sinks and 1 sources.
+[12/06 23:48:37     40s]   The skew group clk_rtc/default_emulate_constraint_mode was created. It contains 1 sinks and 1 sources.
+[12/06 23:48:37     40s]   The skew group clk_sys/default_emulate_constraint_mode was created. It contains 17535 sinks and 1 sources.
+[12/06 23:48:37     40s]   The skew group clk_jtg/default_emulate_constraint_mode was created. It contains 289 sinks and 1 sources.
+[12/06 23:48:37     40s]   The skew group clk_ro/default_emulate_constraint_mode was created. It contains 1 sinks and 1 sources.
+[12/06 23:48:37     40s]   The skew group clk_rtc/default_emulate_constraint_mode was created. It contains 1 sinks and 1 sources.
+[12/06 23:48:37     40s]   The skew group clk_sys/default_emulate_constraint_mode was created. It contains 17535 sinks and 1 sources.
+[12/06 23:48:37     40s] Restoring CCOpt config done.
+[12/06 23:48:37     40s] 
+[12/06 23:48:37     40s] TimeStamp Deleting Cell Server Begin ...
+[12/06 23:48:37     40s] 
+[12/06 23:48:37     40s] TimeStamp Deleting Cell Server End ...
+[12/06 23:48:37     40s] 
+[12/06 23:48:37     40s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[12/06 23:48:37     40s] Summary for sequential cells identification: 
+[12/06 23:48:37     40s]   Identified SBFF number: 126
+[12/06 23:48:37     40s]   Identified MBFF number: 0
+[12/06 23:48:37     40s]   Identified SB Latch number: 0
+[12/06 23:48:37     40s]   Identified MB Latch number: 0
+[12/06 23:48:37     40s]   Not identified SBFF number: 0
+[12/06 23:48:37     40s]   Not identified MBFF number: 0
+[12/06 23:48:37     40s]   Not identified SB Latch number: 0
+[12/06 23:48:37     40s]   Not identified MB Latch number: 0
+[12/06 23:48:37     40s]   Number of sequential cells which are not FFs: 34
+[12/06 23:48:37     40s] Total number of combinational cells: 377
+[12/06 23:48:37     40s] Total number of sequential cells: 160
+[12/06 23:48:37     40s] Total number of tristate cells: 7
+[12/06 23:48:37     40s] Total number of level shifter cells: 0
+[12/06 23:48:37     40s] Total number of power gating cells: 0
+[12/06 23:48:37     40s] Total number of isolation cells: 0
+[12/06 23:48:37     40s] Total number of power switch cells: 0
+[12/06 23:48:37     40s] Total number of pulse generator cells: 0
+[12/06 23:48:37     40s] Total number of always on buffers: 0
+[12/06 23:48:37     40s] Total number of retention cells: 0
+[12/06 23:48:37     40s] Total number of physical cells: 16
+[12/06 23:48:37     40s] List of usable buffers: BUFFD0BWP7T BUFFD10BWP7T BUFFD12BWP7T BUFFD1BWP7T BUFFD1P5BWP7T BUFFD2BWP7T BUFFD2P5BWP7T CKBD0BWP7T BUFFD3BWP7T BUFFD4BWP7T BUFFD5BWP7T BUFFD6BWP7T BUFFD8BWP7T CKBD10BWP7T CKBD12BWP7T CKBD1BWP7T CKBD2BWP7T CKBD3BWP7T CKBD4BWP7T CKBD6BWP7T CKBD8BWP7T DEL015BWP7T DEL02BWP7T DEL01BWP7T
+[12/06 23:48:37     40s] Total number of usable buffers: 24
+[12/06 23:48:37     40s] List of unusable buffers: GBUFFD1BWP7T GBUFFD3BWP7T GBUFFD2BWP7T GBUFFD8BWP7T
+[12/06 23:48:37     40s] Total number of unusable buffers: 4
+[12/06 23:48:37     40s] List of usable inverters: CKND0BWP7T CKND10BWP7T CKND12BWP7T CKND1BWP7T CKND2BWP7T CKND3BWP7T CKND4BWP7T CKND6BWP7T CKND8BWP7T INVD0BWP7T INVD10BWP7T INVD12BWP7T INVD1BWP7T INVD2BWP7T INVD1P5BWP7T INVD2P5BWP7T INVD3BWP7T INVD4BWP7T INVD5BWP7T INVD6BWP7T INVD8BWP7T
+[12/06 23:48:37     40s] Total number of usable inverters: 21
+[12/06 23:48:37     40s] List of unusable inverters: GINVD2BWP7T GINVD1BWP7T GINVD3BWP7T GINVD8BWP7T
+[12/06 23:48:37     40s] Total number of unusable inverters: 4
+[12/06 23:48:37     40s] List of identified usable delay cells: DEL0BWP7T[12/06 23:48:37     40s] 
+[12/06 23:48:37     40s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+ DEL1BWP7T DEL2BWP7T DEL3BWP7T DEL4BWP7T
+[12/06 23:48:37     40s] Total number of identified usable delay cells: 5
+[12/06 23:48:37     40s] List of identified unusable delay cells:
+[12/06 23:48:37     40s] Total number of identified unusable delay cells: 0
+[12/06 23:48:37     40s] 
+[12/06 23:48:37     40s] TimeStamp Deleting Cell Server Begin ...
+[12/06 23:48:37     40s] 
+[12/06 23:48:37     40s] TimeStamp Deleting Cell Server End ...
+[12/06 23:48:37     40s] **WARN: (IMPCTE-107):	The following globals have been obsoleted since version . They will be removed in the next release. 
+[12/06 23:48:37     40s] timing_enable_separate_device_slew_effect_sensitivities
+[12/06 23:48:37     40s] #% End load design ... (date=12/06 23:48:37, total cpu=0:00:11.3, real=0:00:12.0, peak res=1471.2M, current mem=1455.0M)
+[12/06 23:48:37     40s] report_message: '-start_cmd/-end_cmd' can not be nested. Interior calls do nothing. Ignore.
+[12/06 23:48:38     40s] 
+[12/06 23:48:38     40s] *** Summary of all messages that are not suppressed in this session:
+[12/06 23:48:38     40s] Severity  ID               Count  Summary                                  
+[12/06 23:48:38     40s] WARNING   IMPLF-58            41  MACRO '%s' has been found in the databas...
+[12/06 23:48:38     40s] WARNING   IMPLF-61             1  %d duplicated MACRO definitions have bee...
+[12/06 23:48:38     40s] WARNING   IMPLF-200            5  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[12/06 23:48:38     40s] WARNING   IMPFP-3392          63  IO inst %s not found.                    
+[12/06 23:48:38     40s] WARNING   IMPFP-3961          12  The techSite '%s' has no related standar...
+[12/06 23:48:38     40s] WARNING   IMPDBTCL-321         1  The attribute '%s' still works but will ...
+[12/06 23:48:38     40s] WARNING   IMPVL-159         1120  Pin '%s' of cell '%s' is defined in LEF ...
+[12/06 23:48:38     40s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[12/06 23:48:38     40s] WARNING   IMPTCM-77            1  Option "%s" for command %s is obsolete a...
+[12/06 23:48:38     40s] WARNING   IMPUDM-33            4  Global variable "%s" is obsolete and wil...
+[12/06 23:48:38     40s] WARNING   TECHLIB-302         18  No function defined for cell '%s'. The c...
+[12/06 23:48:38     40s] *** Message Summary: 1267 warning(s), 0 error(s)
+[12/06 23:48:38     40s] 
+[12/06 23:48:38     40s] 0
+[12/06 23:48:38     40s] @innovus 2> gui_select -point {996.55600 567.06700}
+[12/06 23:50:32     41s] @innovus 3> route_eco -fix_drc
+[12/06 23:50:57     43s] ### Time Record (ecoRoute) is installed.
+**INFO: User settings:
+[12/06 23:51:07     53s] design_bottom_routing_layer                                                                1
+[12/06 23:51:07     53s] design_power_effort                                                                        none
+[12/06 23:51:07     53s] design_process_node                                                                        180
+[12/06 23:51:07     53s] design_top_routing_layer                                                                   4
+[12/06 23:51:07     53s] extract_design_signature                                                                   86154153
+[12/06 23:51:07     53s] extract_rc_model_file                                                                      /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/libs/misc/rc_model.bin
+[12/06 23:51:07     53s] route_design_antenna_cell_name                                                             ANTENNABWP7T
+[12/06 23:51:07     53s] route_design_antenna_diode_insertion                                                       true
+[12/06 23:51:07     53s] route_design_detail_antenna_factor                                                         1.0
+[12/06 23:51:07     53s] route_design_detail_fix_antenna                                                            true
+[12/06 23:51:07     53s] route_design_detail_post_route_spread_wire                                                 auto
+[12/06 23:51:07     53s] route_design_detail_use_lef_pin_taper_rule                                                 true
+[12/06 23:51:07     53s] route_design_detail_use_min_spacing_for_blockage                                           auto
+[12/06 23:51:07     53s] route_design_detail_use_multi_cut_via_effort                                               medium
+[12/06 23:51:07     53s] route_design_extract_third_party_compatible                                                false
+[12/06 23:51:07     53s] route_design_global_exp_timing_driven_std_delay                                            31.9
+[12/06 23:51:07     53s] route_design_global_exp_timing_driven_use_tif_timing_engine_for_import_design              true
+[12/06 23:51:07     53s] route_design_re_insert_filler_cell_list                                                    {FILL64BWP7T FILL32BWP7T FILL16BWP7T FILL8BWP7T FILL4BWP7T FILL2BWP7T FILL1BWP7T}
+[12/06 23:51:07     53s] route_design_re_insert_filler_cell_list_from_file                                          false
+[12/06 23:51:07     53s] route_design_route_side                                                                    none
+[12/06 23:51:07     53s] route_design_si_effort                                                                     high
+[12/06 23:51:07     53s] route_design_strict_honor_route_rule                                                       false
+[12/06 23:51:07     53s] route_design_with_eco                                                                      true
+[12/06 23:51:07     53s] route_design_with_si_driven                                                                true
+[12/06 23:51:07     53s] route_design_with_si_post_route_fix                                                        false
+[12/06 23:51:07     53s] route_design_with_timing_driven                                                            true
+[12/06 23:51:07     53s] setNanoRouteMode -drouteStartIteration                                                     0
+[12/06 23:51:07     53s] setNanoRouteMode -timingEngine                                                             .chip_23153.slk.gz
+[12/06 23:51:07     53s] setActiveLogicViewMode -keepHighFanoutCriticalInsts                                        false
+[12/06 23:51:07     53s] getAnalysisMode -skew                                                                      true
+[12/06 23:51:07     53s] getDelayCalMode -engine                                                                    aae
+[12/06 23:51:07     53s] getHierMode -disableArt                                                                    false
+[12/06 23:51:07     53s] getHierMode -reportPostRouteArtTiming                                                      false
+[12/06 23:51:07     53s] get_power_analysis_mode -honor_net_activity_for_tcf                                        false
+[12/06 23:51:07     53s] get_power_analysis_mode -honor_sublevel_activity                                           true
+[12/06 23:51:07     53s] getNanoRouteMode -drouteStartIteration                                                     0
+[12/06 23:51:07     53s] getNanoRouteMode -timingEngine                                                             .chip_23153.slk.gz
+[12/06 23:51:07     53s] getAnalysisMode -skew                                                                      true
+[12/06 23:51:07     53s] 
+[12/06 23:51:07     53s] route_detail -fix_drc
+[12/06 23:51:07     53s] 
+[12/06 23:51:07     53s] #Start route_detail on Sun Dec  6 23:51:07 2026
+[12/06 23:51:07     53s] #
+[12/06 23:51:07     53s] #WARNING (NRIF-78) The option route_design_with_eco combined with route_design_with_timing_driven is not recommended due to possible high memory usage, increased run-time, and increased routing pattern pertubations. Please use with caution.
+[12/06 23:51:07     53s] #WARNING (NRIF-78) The option route_design_with_eco combined with route_design_with_timing_driven is not recommended due to possible high memory usage, increased run-time, and increased routing pattern pertubations. Please use with caution.
+[12/06 23:51:07     53s] ### Time Record (route_detail) is installed.
+[12/06 23:51:07     53s] ### Time Record (Pre Callback) is installed.
+[12/06 23:51:07     53s] ### Time Record (Pre Callback) is uninstalled.
+[12/06 23:51:07     53s] ### Time Record (DB Import) is installed.
+[12/06 23:51:07     53s] ### Time Record (Timing Data Generation) is installed.
+[12/06 23:51:07     53s] ### Time Record (Timing Data Generation) is uninstalled.
+[12/06 23:51:07     53s] #create default rule from bind_ndr_rule rule=0x7f49e4d065e0 0x7f49ab34e018
+[12/06 23:51:07     53s] 
+[12/06 23:51:07     53s] Trim Metal Layers:
+[12/06 23:51:07     54s] LayerId::1 widthSet size::1
+[12/06 23:51:07     54s] LayerId::2 widthSet size::1
+[12/06 23:51:07     54s] LayerId::3 widthSet size::1
+[12/06 23:51:07     54s] LayerId::4 widthSet size::1
+[12/06 23:51:07     54s] LayerId::5 widthSet size::1
+[12/06 23:51:07     54s] LayerId::6 widthSet size::1
+[12/06 23:51:07     54s] eee: pegSigSF::1.070000
+[12/06 23:51:07     54s] Initializing multi-corner resistance tables ...
+[12/06 23:51:07     54s] eee: l::1 avDens::0.161412 usedTrk::21983.216579 availTrk::136193.342009 sigTrk::21983.216579
+[12/06 23:51:07     54s] eee: l::2 avDens::0.228341 usedTrk::28130.382150 availTrk::123194.830644 sigTrk::28130.382150
+[12/06 23:51:07     54s] eee: l::3 avDens::0.302589 usedTrk::37643.382354 availTrk::124404.269139 sigTrk::37643.382354
+[12/06 23:51:07     54s] eee: l::4 avDens::0.167901 usedTrk::20397.903820 availTrk::121487.815222 sigTrk::20397.903820
+[12/06 23:51:07     54s] eee: l::5 avDens::0.024081 usedTrk::2609.401274 availTrk::108360.000000 sigTrk::2609.401274
+[12/06 23:51:07     54s] eee: l::6 avDens::0.047717 usedTrk::2428.313775 availTrk::50890.000000 sigTrk::2428.313775
+[12/06 23:51:07     54s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.293777 uaWl=1.000000 uaWlH=0.216003 aWlH=0.000000 lMod=0 pMax=0.833100 pMod=82 wcR=0.555600 newSi=0.001600 wHLS=1.389000 siPrev=0 viaL=0.000000 crit=0.000000 shortMod=0.000000 fMod=0.000000 
+[12/06 23:51:08     55s] ### Net info: total nets: 56440
+[12/06 23:51:08     55s] ### Net info: dirty nets: 2
+[12/06 23:51:08     55s] ### Net info: marked as disconnected nets: 0
+[12/06 23:51:10     56s] #num needed restored net=0
+[12/06 23:51:10     56s] #need_extraction net=0 (total=56440)
+[12/06 23:51:10     56s] ### Net info: fully routed nets: 55612
+[12/06 23:51:10     56s] ### Net info: trivial (< 2 pins) nets: 779
+[12/06 23:51:10     56s] ### Net info: unrouted nets: 49
+[12/06 23:51:10     56s] ### Net info: re-extraction nets: 0
+[12/06 23:51:10     56s] ### Net info: ignored nets: 0
+[12/06 23:51:10     56s] ### Net info: skip routing nets: 0
+[12/06 23:51:11     57s] ### import design signature (2): route=346867933 fixed_route=1032877734 flt_obj=0 vio=1023471948 swire=282492057 shield_wire=1 net_attr=1554721522 dirty_area=0 del_dirty_area=0 cell=668705959 placement=1097687136 pin_access=1 inst_pattern=1 via=1110892332 routing_via=1
+[12/06 23:51:11     57s] ### Time Record (DB Import) is uninstalled.
+[12/06 23:51:11     57s] #NanoRoute Version 21.19-s058_1 NR231113-0413/21_19-UB
+[12/06 23:51:11     57s] #RTESIG:78da95954d6be3301086f7dc5f21dc1eb2d0d81ac91ff2b1655b08946c28d9edd1c8b692
+[12/06 23:51:11     57s] #       78234b41920fd95fbf4a0a4dbba45663308cd1e37734ef8ceceb9bdf0fcf2822104339b5
+[12/06 23:51:11     57s] #       386315a0f933a10040a738059a10a8fcd2affbe8eafae6e762497314f1c1698476dabaaa
+[12/06 23:51:11     57s] #       e152d6bcd94668629de9d4fa160d5618648573fee9fbeb4b59899c19049ad45acbb3440e
+[12/06 23:51:11     57s] #       21a26068c5a57d43dabde27dd7a056acf820dd7f34a3213da00582181f2f345949cddd59
+[12/06 23:51:11     57s] #       8efae50b12e7691eac0497af1e8e9b56a424a894a66f4a4e18c5cdfe13ce77ad176d37f4
+[12/06 23:51:11     57s] #       e339595aa04869253c26d4d09f875889580e590a1945934e39b116e62c59fafd5de05de9
+[12/06 23:51:11     57s] #       85a364a37b91d89d766a3043f2b29801c33f1e49de18dd4c673e9b145b3770b930fa8f68
+[12/06 23:51:11     57s] #       9c4d24dfebc125877bd5292e2be34311b77522bbda267d679bc43455af5b21e3ba53e316
+[12/06 23:51:11     57s] #       0006fa71d3e720a0ec4373c60b83835317e1c525380dcf9c57cc1185b80cce3be4387c76
+[12/06 23:51:11     57s] #       7286c31e158ca0e86ebe7c98cfefee5f16c532603c2b318aace3aae5a61d1b404f42784c
+[12/06 23:51:11     57s] #       3d95060b61651162080612660a7f12d78d90b2aab915ed78a904705812c09f86c7d9d353
+[12/06 23:51:11     57s] #       9e1edd43879892530cf92966a7f01dfd1efe42070890705bc961f4a34db7de84c40e1f9d
+[12/06 23:51:11     57s] #       a35a082c830347c8170c23380def9ee02c2c44bdf371b3e97695ff136634b6721bafff7e
+[12/06 23:51:11     57s] #       5ac6b77f047142c9
+[12/06 23:51:11     57s] #
+[12/06 23:51:11     57s] #WARNING (NRDB-942) Reset route_design_exp_with_eco_for_shielding to false because there is no existing shielding wire.
+[12/06 23:51:11     57s] ### Time Record (Data Preparation) is installed.
+[12/06 23:51:11     57s] #Start routing data preparation on Sun Dec  6 23:51:11 2026
+[12/06 23:51:11     57s] #
+[12/06 23:51:11     57s] #Minimum voltage of a net in the design = 0.000.
+[12/06 23:51:11     57s] #Maximum voltage of a net in the design = 1.800.
+[12/06 23:51:11     57s] #Voltage range [0.000 - 1.800] has 56438 nets.
+[12/06 23:51:11     57s] #Voltage range [1.800 - 1.800] has 1 net.
+[12/06 23:51:11     57s] #Voltage range [0.000 - 0.000] has 1 net.
+[12/06 23:51:11     57s] #Build and mark too close pins for the same net.
+[12/06 23:51:11     57s] ### Time Record (Cell Pin Access) is installed.
+[12/06 23:51:11     57s] #Restoring pin access data from file /home/spotnuru/WPI180DF26croc-IntelektualProjects/layout/out/final_route.db/chip.apa ...
+[12/06 23:51:11     57s] #Done restoring pin access data
+[12/06 23:51:11     57s] #Initial pin access analysis.
+[12/06 23:51:11     57s] #Detail pin access analysis.
+[12/06 23:51:11     57s] ### Time Record (Cell Pin Access) is uninstalled.
+[12/06 23:51:12     58s] # METAL1       H   Track-Pitch = 0.56000    Line-2-Via Pitch = 0.48500
+[12/06 23:51:12     58s] # METAL2       V   Track-Pitch = 0.56000    Line-2-Via Pitch = 0.56000
+[12/06 23:51:12     58s] # METAL3       H   Track-Pitch = 0.56000    Line-2-Via Pitch = 0.56000
+[12/06 23:51:12     58s] # METAL4       V   Track-Pitch = 0.56000    Line-2-Via Pitch = 0.56000
+[12/06 23:51:12     58s] # METAL5       H   Track-Pitch = 0.56000    Line-2-Via Pitch = 0.56000
+[12/06 23:51:12     58s] # METAL6       V   Track-Pitch = 1.12000    Line-2-Via Pitch = 0.95000
+[12/06 23:51:12     58s] #Bottom routing layer index=1(METAL1), bottom routing layer for shielding=1(METAL1), bottom shield layer=1(METAL1)
+[12/06 23:51:12     58s] #shield_bottom_stripe_layer=1(METAL1), shield_top_stripe_layer=4(METAL4)
+[12/06 23:51:12     58s] #pin_access_rlayer=2(METAL2)
+[12/06 23:51:12     58s] #shield_top_dpt_rlayer=-1 top_rlayer=4 top_trim_metal_rlayer=-1 rlayer_lowest=1 bottom_rlayer=1
+[12/06 23:51:12     58s] #enable_trim_layer_shield=F enable_dpt_layer_shield=F has_line_end_grid=F
+[12/06 23:51:12     58s] #Processed 112232/0 dirty instances, 0/0 dirty terms, 0/0 dirty fterms, 0/0 dirty pgterms, 0/0 misc dirty regions(112232 insts marked dirty, reset pre-exisiting dirty flag on 112232 insts, 0 nets marked need extraction)
+[12/06 23:51:13     59s] #cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1736.34 (MB), peak = 1739.34 (MB)
+[12/06 23:51:14     60s] #Regenerating Ggrids automatically.
+[12/06 23:51:14     60s] #Auto generating G-grids with size=15 tracks, using layer METAL2's pitch = 0.56000.
+[12/06 23:51:14     60s] #Using automatically generated G-grids.
+[12/06 23:51:14     60s] #Done routing data preparation.
+[12/06 23:51:14     60s] #cpu time = 00:00:03, elapsed time = 00:00:03, memory = 1740.09 (MB)[12/06 23:51:14     60s] ### Time Record (Data Preparation) is uninstalled.
+, peak = 1740.09 (MB)
+[12/06 23:51:14     60s] ### Time Record (Detail Routing) is installed.
+[12/06 23:51:14     60s] #Minimum voltage of a net in the design = 0.000.
+[12/06 23:51:14     60s] #Maximum voltage of a net in the design = 1.800.
+[12/06 23:51:14     60s] #Voltage range [0.000 - 1.800] has 56438 nets.
+[12/06 23:51:14     60s] #Voltage range [1.800 - 1.800] has 1 net.
+[12/06 23:51:14     60s] #Voltage range [0.000 - 0.000] has 1 net.
+[12/06 23:51:14     60s] #Minimum voltage of a net in the design = 0.000.
+[12/06 23:51:14     60s] #Maximum voltage of a net in the design = 1.800.
+[12/06 23:51:14     60s] #Voltage range [0.000 - 1.800] has 56438 nets.
+[12/06 23:51:14     60s] #Voltage range [1.800 - 1.800] has 1 net.
+[12/06 23:51:14     60s] #Voltage range [0.000 - 0.000] has 1 net.
+[12/06 23:51:14     61s] #Minimum voltage of a net in the design = 0.000.
+[12/06 23:51:14     61s] #Maximum voltage of a net in the design = 1.800.
+[12/06 23:51:14     61s] #Voltage range [0.000 - 1.800] has 56438 nets.
+[12/06 23:51:14     61s] #Voltage range [1.800 - 1.800] has 1 net.
+[12/06 23:51:14     61s] #Voltage range [0.000 - 0.000] has 1 net.
+[12/06 23:51:15     61s] ### INFO: Net VDDPST is open and has been skipped in fix_drc mode.
+[12/06 23:51:15     61s] ### INFO: Net VSSPST is open and has been skipped in fix_drc mode.
+[12/06 23:51:15     61s] #INFO: There were 2 open nets and ecoRoute -fix_drc will not route these nets. User needs to use ecoRoute command to route the open nets.
+[12/06 23:51:15     61s] ### drc_pitch = 3520 ( 1.76000 um) drc_range = 2730 ( 1.36500 um) route_pitch = 3520 ( 1.76000 um) patch_pitch = 18480 ( 9.24000 um) top_route_layer = 4 top_pin_layer = 4
+[12/06 23:51:15     61s] #
+[12/06 23:51:15     61s] #Start Detail Routing..
+[12/06 23:51:15     61s] #start initial detail routing ...
+[12/06 23:51:15     62s] ### Design has 0 dirty nets, 112232 dirty-areas)
+[12/06 23:52:20    126s] # ECO: 70.22% of the total area was rechecked for DRC, and 0.00% required routing.
+[12/06 23:52:21    127s] #   number of violations = 38
+[12/06 23:52:21    127s] #
+[12/06 23:52:21    127s] #    By Layer and Type :
+[12/06 23:52:21    127s] #	         MetSpc    Short      Mar   Totals
+[12/06 23:52:21    127s] #	METAL1        4        0        0        4
+[12/06 23:52:21    127s] #	METAL2        0       27        7       34
+[12/06 23:52:21    127s] #	Totals        4       27        7       38
+[12/06 23:52:21    127s] #112232 out of 182173 instances (61.6%) need to be verified(marked ipoed), dirty area = 37.2%.
+[12/06 23:52:21    127s] #7.9% of the total area is being checked for drcs
+[12/06 23:52:21    127s] #7.9% of the total area was checked
+[12/06 23:52:21    127s] ### Gcell dirty-map stats: routing = 0.18%, drc-check-only = 71.23%, dirty-area = 72.26%
+[12/06 23:52:21    127s] #   number of violations = 38
+[12/06 23:52:21    127s] #
+[12/06 23:52:21    127s] #    By Layer and Type :
+[12/06 23:52:21    127s] #	         MetSpc    Short      Mar   Totals
+[12/06 23:52:21    127s] #	METAL1        4        0        0        4
+[12/06 23:52:21    127s] #	METAL2        0       27        7       34
+[12/06 23:52:21    127s] #	Totals        4       27        7       38
+[12/06 23:52:21    127s] #cpu time = 00:01:06, elapsed time = 00:01:06, memory = 1758.90 (MB), peak = 1788.19 (MB)
+[12/06 23:52:27    133s] #start 1st fixing drc iteration ...
+[12/06 23:52:28    135s] ### Gcell dirty-map stats: routing = 0.40%, drc-check-only = 71.01%, dirty-area = 72.26%
+[12/06 23:52:28    135s] #   number of violations = 33
+[12/06 23:52:28    135s] #
+[12/06 23:52:28    135s] #    By Layer and Type :
+[12/06 23:52:28    135s] #	         MetSpc    Short      Mar   Totals
+[12/06 23:52:28    135s] #	METAL1        4        0        0        4
+[12/06 23:52:28    135s] #	METAL2        0       27        2       29
+[12/06 23:52:28    135s] #	Totals        4       27        2       33
+[12/06 23:52:28    135s] #cpu time = 00:00:01, elapsed time = 00:00:01, memory = 1759.46 (MB), peak = 1788.19 (MB)
+[12/06 23:52:28    135s] #start 2nd fixing drc iteration ...
+[12/06 23:52:30    136s] ### Gcell dirty-map stats: routing = 0.46%, drc-check-only = 70.95%, dirty-area = 72.26%
+[12/06 23:52:30    136s] #   number of violations = 32
+[12/06 23:52:30    136s] #
+[12/06 23:52:30    136s] #    By Layer and Type :
+[12/06 23:52:30    136s] #	         MetSpc    Short      Mar   Totals
+[12/06 23:52:30    136s] #	METAL1       12        0        0       12
+[12/06 23:52:30    136s] #	METAL2        0       19        1       20
+[12/06 23:52:30    136s] #	Totals       12       19        1       32
+[12/06 23:52:30    136s] #cpu time = 00:00:01, elapsed time = 00:00:01, memory = 1758.01 (MB), peak = 1788.19 (MB)
+[12/06 23:52:30    136s] #start 3rd fixing drc iteration ...
+[12/06 23:52:31    138s] ### Gcell dirty-map stats: routing = 0.60%, drc-check-only = 70.81%, dirty-area = 72.26%
+[12/06 23:52:31    138s] #   number of violations = 32
+[12/06 23:52:31    138s] #
+[12/06 23:52:31    138s] #    By Layer and Type :
+[12/06 23:52:31    138s] #	         MetSpc    Short      Mar   Totals
+[12/06 23:52:31    138s] #	METAL1       16        0        0       16
+[12/06 23:52:31    138s] #	METAL2        0       15        1       16
+[12/06 23:52:31    138s] #	Totals       16       15        1       32
+[12/06 23:52:31    138s] #cpu time = 00:00:02, elapsed time = 00:00:02, memory = 1758.07 (MB), peak = 1788.82 (MB)
+[12/06 23:52:31    138s] #start 4th fixing drc iteration ...
+[12/06 23:52:34    140s] ### Gcell dirty-map stats: routing = 0.75%, drc-check-only = 70.66%, dirty-area = 72.26%
+[12/06 23:52:34    140s] #   number of violations = 32
+[12/06 23:52:34    140s] #
+[12/06 23:52:34    140s] #    By Layer and Type :
+[12/06 23:52:34    140s] #	         MetSpc    Short   Totals
+[12/06 23:52:34    140s] #	METAL1       18        0       18
+[12/06 23:52:34    140s] #	METAL2        0       14       14
+[12/06 23:52:34    140s] #	Totals       18       14       32
+[12/06 23:52:34    140s] #cpu time = 00:00:02, elapsed time = 00:00:02, memory = 1758.26 (MB), peak = 1788.82 (MB)
+[12/06 23:52:34    140s] #start 5th fixing drc iteration ...
+[12/06 23:52:36    143s] ### Gcell dirty-map stats: routing = 0.83%, drc-check-only = 70.58%, dirty-area = 72.26%
+[12/06 23:52:36    143s] #   number of violations = 32
+[12/06 23:52:36    143s] #
+[12/06 23:52:36    143s] #    By Layer and Type :
+[12/06 23:52:36    143s] #	         MetSpc    Short   Totals
+[12/06 23:52:36    143s] #	METAL1       18        0       18
+[12/06 23:52:36    143s] #	METAL2        0       14       14
+[12/06 23:52:36    143s] #	Totals       18       14       32
+[12/06 23:52:36    143s] #cpu time = 00:00:03, elapsed time = 00:00:03, memory = 1759.75 (MB), peak = 1793.58 (MB)
+[12/06 23:52:36    143s] #start 6th fixing drc iteration ...
+[12/06 23:52:39    146s] ### Gcell dirty-map stats: routing = 0.98%, drc-check-only = 70.43%, dirty-area = 72.26%
+[12/06 23:52:39    146s] #   number of violations = 32
+[12/06 23:52:39    146s] #
+[12/06 23:52:39    146s] #    By Layer and Type :
+[12/06 23:52:39    146s] #	         MetSpc    Short   Totals
+[12/06 23:52:39    146s] #	METAL1       18        0       18
+[12/06 23:52:39    146s] #	METAL2        0       14       14
+[12/06 23:52:39    146s] #	Totals       18       14       32
+[12/06 23:52:39    146s] #cpu time = 00:00:03, elapsed time = 00:00:03, memory = 1764.08 (MB), peak = 1805.13 (MB)
+[12/06 23:52:39    146s] #start 7th fixing drc iteration ...
+[12/06 23:52:42    148s] ### Gcell dirty-map stats: routing = 1.05%, drc-check-only = 70.36%, dirty-area = 72.26%
+[12/06 23:52:42    148s] #   number of violations = 32
+[12/06 23:52:42    148s] #
+[12/06 23:52:42    148s] #    By Layer and Type :
+[12/06 23:52:42    148s] #	         MetSpc    Short   Totals
+[12/06 23:52:42    148s] #	METAL1       18        0       18
+[12/06 23:52:42    148s] #	METAL2        0       14       14
+[12/06 23:52:42    148s] #	Totals       18       14       32
+[12/06 23:52:42    148s] #cpu time = 00:00:02, elapsed time = 00:00:02, memory = 1763.42 (MB), peak = 1807.28 (MB)
+[12/06 23:52:42    148s] #start 8th fixing drc iteration ...
+[12/06 23:52:44    150s] ### Gcell dirty-map stats: routing = 1.09%, drc-check-only = 70.31%, dirty-area = 72.26%
+[12/06 23:52:44    150s] #   number of violations = 32
+[12/06 23:52:44    150s] #
+[12/06 23:52:44    150s] #    By Layer and Type :
+[12/06 23:52:44    150s] #	         MetSpc    Short   Totals
+[12/06 23:52:44    150s] #	METAL1       18        0       18
+[12/06 23:52:44    150s] #	METAL2        0       14       14
+[12/06 23:52:44    150s] #	Totals       18       14       32
+[12/06 23:52:44    150s] #cpu time = 00:00:02, elapsed time = 00:00:02, memory = 1763.43 (MB), peak = 1807.28 (MB)
+[12/06 23:52:44    150s] #start 9th fixing drc iteration ...
+[12/06 23:52:46    152s] ### Gcell dirty-map stats: routing = 1.14%, drc-check-only = 70.27%, dirty-area = 72.26%
+[12/06 23:52:46    152s] #   number of violations = 32
+[12/06 23:52:46    152s] #
+[12/06 23:52:46    152s] #    By Layer and Type :
+[12/06 23:52:46    152s] #	         MetSpc    Short   Totals
+[12/06 23:52:46    152s] #	METAL1       18        0       18
+[12/06 23:52:46    152s] #	METAL2        0       14       14
+[12/06 23:52:46    152s] #	Totals       18       14       32
+[12/06 23:52:46    152s] #cpu time = 00:00:02, elapsed time = 00:00:02, memory = 1763.30 (MB), peak = 1807.28 (MB)
+[12/06 23:52:46    152s] #start 10th fixing drc iteration ...
+[12/06 23:52:48    154s] ### Gcell dirty-map stats: routing = 1.14%, drc-check-only = 70.27%, dirty-area = 72.26%
+[12/06 23:52:48    154s] #   number of violations = 32
+[12/06 23:52:48    154s] #
+[12/06 23:52:48    154s] #    By Layer and Type :
+[12/06 23:52:48    154s] #	         MetSpc    Short   Totals
+[12/06 23:52:48    154s] #	METAL1        3        3        6
+[12/06 23:52:48    154s] #	METAL2        0       26       26
+[12/06 23:52:48    154s] #	Totals        3       29       32
+[12/06 23:52:48    154s] #cpu time = 00:00:02, elapsed time = 00:00:02, memory = 1763.58 (MB), peak = 1807.28 (MB)
+[12/06 23:52:48    154s] #start 11th fixing drc iteration ...
+[12/06 23:52:50    156s] ### Gcell dirty-map stats: routing = 1.14%, drc-check-only = 70.27%, dirty-area = 72.26%
+[12/06 23:52:50    156s] #   number of violations = 32
+[12/06 23:52:50    156s] #
+[12/06 23:52:50    156s] #    By Layer and Type :
+[12/06 23:52:50    156s] #	         MetSpc    Short   Totals
+[12/06 23:52:50    156s] #	METAL1        3        2        5
+[12/06 23:52:50    156s] #	METAL2        0       27       27
+[12/06 23:52:50    156s] #	Totals        3       29       32
+[12/06 23:52:50    156s] #cpu time = 00:00:02, elapsed time = 00:00:02, memory = 1763.20 (MB), peak = 1807.28 (MB)
+[12/06 23:52:50    156s] #start 12th fixing drc iteration ...
+[12/06 23:52:53    159s] ### Gcell dirty-map stats: routing = 1.14%, drc-check-only = 70.27%, dirty-area = 72.26%
+[12/06 23:52:53    159s] #   number of violations = 32
+[12/06 23:52:53    159s] #
+[12/06 23:52:53    159s] #    By Layer and Type :
+[12/06 23:52:53    159s] #	         MetSpc    Short   Totals
+[12/06 23:52:53    159s] #	METAL1        3        1        4
+[12/06 23:52:53    159s] #	METAL2        0       28       28
+[12/06 23:52:53    159s] #	Totals        3       29       32
+[12/06 23:52:53    159s] #cpu time = 00:00:03, elapsed time = 00:00:03, memory = 1763.86 (MB), peak = 1807.28 (MB)
+[12/06 23:52:53    159s] #start 13th fixing drc iteration ...
+[12/06 23:52:55    161s] ### Gcell dirty-map stats: routing = 1.15%, drc-check-only = 70.25%, dirty-area = 72.26%
+[12/06 23:52:55    161s] #   number of violations = 32
+[12/06 23:52:55    161s] #
+[12/06 23:52:55    161s] #    By Layer and Type :
+[12/06 23:52:55    161s] #	         MetSpc    Short   Totals
+[12/06 23:52:55    161s] #	METAL1        3        5        8
+[12/06 23:52:55    161s] #	METAL2        0       24       24
+[12/06 23:52:55    161s] #	Totals        3       29       32
+[12/06 23:52:55    161s] #cpu time = 00:00:02, elapsed time = 00:00:02, memory = 1764.18 (MB), peak = 1807.28 (MB)
+[12/06 23:52:55    161s] #start 14th fixing drc iteration ...
+[12/06 23:52:57    163s] ### Gcell dirty-map stats: routing = 1.15%, drc-check-only = 70.25%, dirty-area = 72.26%
+[12/06 23:52:57    163s] #   number of violations = 32
+[12/06 23:52:57    163s] #
+[12/06 23:52:57    163s] #    By Layer and Type :
+[12/06 23:52:57    163s] #	         MetSpc    Short   Totals
+[12/06 23:52:57    163s] #	METAL1        3        3        6
+[12/06 23:52:57    163s] #	METAL2        0       26       26
+[12/06 23:52:57    163s] #	Totals        3       29       32
+[12/06 23:52:57    163s] #cpu time = 00:00:02, elapsed time = 00:00:02, memory = 1765.19 (MB), peak = 1807.28 (MB)
+[12/06 23:52:57    163s] #start 15th fixing drc iteration ...
+[12/06 23:52:58    165s] ### Gcell dirty-map stats: routing = 1.15%, drc-check-only = 70.25%, dirty-area = 72.26%
+[12/06 23:52:58    165s] #   number of violations = 32
+[12/06 23:52:58    165s] #
+[12/06 23:52:58    165s] #    By Layer and Type :
+[12/06 23:52:58    165s] #	         MetSpc    Short   Totals
+[12/06 23:52:58    165s] #	METAL1        4        2        6
+[12/06 23:52:58    165s] #	METAL2        0       26       26
+[12/06 23:52:58    165s] #	Totals        4       28       32
+[12/06 23:52:58    165s] #cpu time = 00:00:02, elapsed time = 00:00:02, memory = 1764.99 (MB), peak = 1807.28 (MB)
+[12/06 23:52:58    165s] #start 16th fixing drc iteration ...
+[12/06 23:53:00    167s] ### Gcell dirty-map stats: routing = 1.17%, drc-check-only = 70.24%, dirty-area = 72.26%
+[12/06 23:53:00    167s] #   number of violations = 32
+[12/06 23:53:00    167s] #
+[12/06 23:53:00    167s] #    By Layer and Type :
+[12/06 23:53:00    167s] #	         MetSpc    Short   Totals
+[12/06 23:53:00    167s] #	METAL1        5        2        7
+[12/06 23:53:00    167s] #	METAL2        0       25       25
+[12/06 23:53:00    167s] #	Totals        5       27       32
+[12/06 23:53:00    167s] #cpu time = 00:00:02, elapsed time = 00:00:02, memory = 1764.89 (MB), peak = 1807.28 (MB)
+[12/06 23:53:00    167s] #start 17th fixing drc iteration ...
+[12/06 23:53:02    169s] ### Gcell dirty-map stats: routing = 1.17%, drc-check-only = 70.24%, dirty-area = 72.26%
+[12/06 23:53:02    169s] #   number of violations = 32
+[12/06 23:53:02    169s] #
+[12/06 23:53:02    169s] #    By Layer and Type :
+[12/06 23:53:02    169s] #	         MetSpc    Short   Totals
+[12/06 23:53:02    169s] #	METAL1        4        2        6
+[12/06 23:53:02    169s] #	METAL2        0       26       26
+[12/06 23:53:02    169s] #	Totals        4       28       32
+[12/06 23:53:02    169s] #cpu time = 00:00:02, elapsed time = 00:00:02, memory = 1764.89 (MB), peak = 1807.28 (MB)
+[12/06 23:53:02    169s] #start 18th fixing drc iteration ...
+[12/06 23:53:06    172s] ### Gcell dirty-map stats: routing = 1.19%, drc-check-only = 70.21%, dirty-area = 72.26%
+[12/06 23:53:06    172s] #   number of violations = 32
+[12/06 23:53:06    172s] #
+[12/06 23:53:06    172s] #    By Layer and Type :
+[12/06 23:53:06    172s] #	         MetSpc    Short   Totals
+[12/06 23:53:06    172s] #	METAL1        5        1        6
+[12/06 23:53:06    172s] #	METAL2        0       26       26
+[12/06 23:53:06    172s] #	Totals        5       27       32
+[12/06 23:53:06    172s] #cpu time = 00:00:03, elapsed time = 00:00:03, memory = 1764.14 (MB), peak = 1809.19 (MB)
+[12/06 23:53:06    172s] #start 19th fixing drc iteration ...
+[12/06 23:53:08    175s] ### Gcell dirty-map stats: routing = 1.20%, drc-check-only = 70.20%, dirty-area = 72.26%
+[12/06 23:53:08    175s] #   number of violations = 32
+[12/06 23:53:08    175s] #
+[12/06 23:53:08    175s] #    By Layer and Type :
+[12/06 23:53:08    175s] #	         MetSpc    Short   Totals
+[12/06 23:53:08    175s] #	METAL1        3        1        4
+[12/06 23:53:08    175s] #	METAL2        0       28       28
+[12/06 23:53:08    175s] #	Totals        3       29       32
+[12/06 23:53:08    175s] #cpu time = 00:00:02, elapsed time = 00:00:02, memory = 1764.52 (MB), peak = 1809.19 (MB)
+[12/06 23:53:09    175s] #Complete Detail Routing.
+[12/06 23:53:09    175s] #Total number of nets with non-default rule or having extra spacing = 353
+[12/06 23:53:09    175s] #Total wire length = 3466331 um.
+[12/06 23:53:09    175s] #Total half perimeter of net bounding box = 2685229 um.
+[12/06 23:53:09    175s] #Total wire length on LAYER METAL1 = 136375 um.
+[12/06 23:53:09    175s] #Total wire length on LAYER METAL2 = 1085564 um.
+[12/06 23:53:09    175s] #Total wire length on LAYER METAL3 = 1460216 um.
+[12/06 23:53:09    175s] #Total wire length on LAYER METAL4 = 784176 um.
+[12/06 23:53:09    175s] #Total wire length on LAYER METAL5 = 0 um.
+[12/06 23:53:09    175s] #Total wire length on LAYER METAL6 = 0 um.
+[12/06 23:53:09    175s] #Total number of vias = 429625
+[12/06 23:53:09    175s] #Up-Via Summary (total 429625):
+[12/06 23:53:09    175s] #           
+[12/06 23:53:09    175s] #-----------------------
+[12/06 23:53:09    175s] # METAL1         228830
+[12/06 23:53:09    175s] # METAL2         161794
+[12/06 23:53:09    175s] # METAL3          39001
+[12/06 23:53:09    175s] #-----------------------
+[12/06 23:53:09    175s] #                429625 
+[12/06 23:53:09    175s] #
+[12/06 23:53:09    175s] #Total number of DRC violations = 32
+[12/06 23:53:09    175s] #Total number of violations on LAYER METAL1 = 4
+[12/06 23:53:09    175s] #Total number of violations on LAYER METAL2 = 28
+[12/06 23:53:09    175s] #Total number of violations on LAYER METAL3 = 0
+[12/06 23:53:09    175s] #Total number of violations on LAYER METAL4 = 0
+[12/06 23:53:09    175s] #Total number of violations on LAYER METAL5 = 0
+[12/06 23:53:09    175s] #Total number of violations on LAYER METAL6 = 0
+[12/06 23:53:09    175s] ### Time Record (Detail Routing) is uninstalled.
+[12/06 23:53:09    175s] #Cpu time = 00:01:59
+[12/06 23:53:09    175s] #Elapsed time = 00:01:58
+[12/06 23:53:09    175s] #Increased memory = 66.73 (MB)
+[12/06 23:53:09    175s] #Total memory = 1764.55 (MB)
+[12/06 23:53:09    175s] #Peak memory = 1809.19 (MB)
+[12/06 23:53:09    176s] ### detail_route design signature (47): route=1998448992 flt_obj=0 vio=1794747135 shield_wire=1
+[12/06 23:53:09    176s] ### Time Record (DB Export) is installed.
+[12/06 23:53:10    176s] ### export design design signature (48): route=1998448992 fixed_route=1032877734 flt_obj=0 vio=1794747135 swire=282492057 shield_wire=1 net_attr=2066485832 dirty_area=0 del_dirty_area=0 cell=668705959 placement=1097687136 pin_access=1874995490 inst_pattern=1 via=1110892332 routing_via=775217453
+[12/06 23:53:11    178s] ### Time Record (DB Export) is uninstalled.
+[12/06 23:53:11    178s] ### Time Record (Post Callback) is installed.
+[12/06 23:53:11    178s] ### Time Record (Post Callback) is uninstalled.
+[12/06 23:53:11    178s] #
+[12/06 23:53:11    178s] #route_detail statistics:
+[12/06 23:53:11    178s] #Cpu time = 00:02:04
+[12/06 23:53:11    178s] #Elapsed time = 00:02:04
+[12/06 23:53:11    178s] #Increased memory = 122.48 (MB)
+[12/06 23:53:11    178s] #Total memory = 1652.98 (MB)
+[12/06 23:53:11    178s] #Peak memory = 1809.19 (MB)
+[12/06 23:53:11    178s] #Number of warnings = 2
+[12/06 23:53:11    178s] #Total number of warnings = 3
+[12/06 23:53:11    178s] #Number of fails = 0
+[12/06 23:53:11    178s] #Total number of fails = 0
+[12/06 23:53:11    178s] #Complete route_detail on Sun Dec  6 23:53:11 2026
+[12/06 23:53:11    178s] #
+[12/06 23:53:11    178s] ### Time Record (route_detail) is uninstalled.
+[12/06 23:53:11    178s] ### Time Record (ecoRoute) is uninstalled.
+[12/06 23:53:11    178s] ### 
+[12/06 23:53:11    178s] ###   Scalability Statistics
+[12/06 23:53:11    178s] ### 
+[12/06 23:53:11    178s] ### --------------------------------+----------------+----------------+----------------+
+[12/06 23:53:11    178s] ###   ecoRoute                      |        cpu time|    elapsed time|     scalability|
+[12/06 23:53:11    178s] ### --------------------------------+----------------+----------------+----------------+
+[12/06 23:53:11    178s] ###   Pre Callback                  |        00:00:00|        00:00:00|             1.0|
+[12/06 23:53:11    178s] ###   Post Callback                 |        00:00:00|        00:00:00|             1.0|
+[12/06 23:53:11    178s] ###   Timing Data Generation        |        00:00:00|        00:00:00|             1.0|
+[12/06 23:53:11    178s] ###   DB Import                     |        00:00:04|        00:00:04|             1.0|
+[12/06 23:53:11    178s] ###   DB Export                     |        00:00:02|        00:00:02|             1.0|
+[12/06 23:53:11    178s] ###   Cell Pin Access               |        00:00:00|        00:00:00|             1.0|
+[12/06 23:53:11    178s] ###   Data Preparation              |        00:00:03|        00:00:03|             1.0|
+[12/06 23:53:11    178s] ###   Detail Routing                |        00:01:55|        00:01:55|             1.0|
+[12/06 23:53:11    178s] ###   Entire Command                |        00:02:15|        00:02:14|             1.0|
+[12/06 23:53:11    178s] ### --------------------------------+----------------+----------------+----------------+
+[12/06 23:53:11    178s] ### 
+[12/06 23:53:11    178s] @innovus 4> check_drc
+#-check_same_via_cell true               # bool, default=false, user setting
+[12/06 23:54:20    184s]  *** Starting Verify DRC (MEM: 2105.8) ***
+[12/06 23:54:20    184s] 
+[12/06 23:54:20    184s] ### import design signature (49): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1874995490 inst_pattern=1 via=1110892332 routing_via=775217453
+[12/06 23:54:20    184s]   VERIFY DRC ...... Starting Verification
+[12/06 23:54:20    184s]   VERIFY DRC ...... Initializing
+[12/06 23:54:20    184s]   VERIFY DRC ...... Deleting Existing Violations
+[12/06 23:54:20    184s]   VERIFY DRC ...... Creating Sub-Areas
+[12/06 23:54:20    184s]   VERIFY DRC ...... Using new threading
+[12/06 23:54:21    184s]   VERIFY DRC ...... Sub-Area: {0.000 0.000 246.560 246.560} 1 of 64
+[12/06 23:54:21    184s]   VERIFY DRC ...... Sub-Area : 1 complete 0 Viols.
+[12/06 23:54:21    184s]   VERIFY DRC ...... Sub-Area: {246.560 0.000 493.120 246.560} 2 of 64
+[12/06 23:54:21    184s]   VERIFY DRC ...... Sub-Area : 2 complete 0 Viols.
+[12/06 23:54:21    184s]   VERIFY DRC ...... Sub-Area: {493.120 0.000 739.680 246.560} 3 of 64
+[12/06 23:54:21    184s]   VERIFY DRC ...... Sub-Area : 3 complete 0 Viols.
+[12/06 23:54:21    184s]   VERIFY DRC ...... Sub-Area: {739.680 0.000 986.240 246.560} 4 of 64
+[12/06 23:54:21    184s]   VERIFY DRC ...... Sub-Area : 4 complete 3 Viols.
+[12/06 23:54:21    184s]   VERIFY DRC ...... Sub-Area: {986.240 0.000 1232.800 246.560} 5 of 64
+[12/06 23:54:21    184s]   VERIFY DRC ...... Sub-Area : 5 complete 0 Viols.
+[12/06 23:54:21    184s]   VERIFY DRC ...... Sub-Area: {1232.800 0.000 1479.360 246.560} 6 of 64
+[12/06 23:54:21    185s]   VERIFY DRC ...... Sub-Area : 6 complete 0 Viols.
+[12/06 23:54:21    185s]   VERIFY DRC ...... Sub-Area: {1479.360 0.000 1725.920 246.560} 7 of 64
+[12/06 23:54:21    185s]   VERIFY DRC ...... Sub-Area : 7 complete 0 Viols.
+[12/06 23:54:21    185s]   VERIFY DRC ...... Sub-Area: {1725.920 0.000 1965.000 246.560} 8 of 64
+[12/06 23:54:21    185s]   VERIFY DRC ...... Sub-Area : 8 complete 0 Viols.
+[12/06 23:54:21    185s]   VERIFY DRC ...... Sub-Area: {0.000 246.560 246.560 493.120} 9 of 64
+[12/06 23:54:22    185s]   VERIFY DRC ...... Sub-Area : 9 complete 2 Viols.
+[12/06 23:54:22    185s]   VERIFY DRC ...... Sub-Area: {246.560 246.560 493.120 493.120} 10 of 64
+[12/06 23:54:22    185s]   VERIFY DRC ...... Sub-Area : 10 complete 0 Viols.
+[12/06 23:54:22    185s]   VERIFY DRC ...... Sub-Area: {493.120 246.560 739.680 493.120} 11 of 64
+[12/06 23:54:22    186s]   VERIFY DRC ...... Sub-Area : 11 complete 0 Viols.
+[12/06 23:54:22    186s]   VERIFY DRC ...... Sub-Area: {739.680 246.560 986.240 493.120} 12 of 64
+[12/06 23:54:23    186s]   VERIFY DRC ...... Sub-Area : 12 complete 0 Viols.
+[12/06 23:54:23    186s]   VERIFY DRC ...... Sub-Area: {986.240 246.560 1232.800 493.120} 13 of 64
+[12/06 23:54:23    187s]   VERIFY DRC ...... Sub-Area : 13 complete 1 Viols.
+[12/06 23:54:23    187s]   VERIFY DRC ...... Sub-Area: {1232.800 246.560 1479.360 493.120} 14 of 64
+[12/06 23:54:24    187s]   VERIFY DRC ...... Sub-Area : 14 complete 0 Viols.
+[12/06 23:54:24    187s]   VERIFY DRC ...... Sub-Area: {1479.360 246.560 1725.920 493.120} 15 of 64
+[12/06 23:54:24    188s]   VERIFY DRC ...... Sub-Area : 15 complete 0 Viols.
+[12/06 23:54:24    188s]   VERIFY DRC ...... Sub-Area: {1725.920 246.560 1965.000 493.120} 16 of 64
+[12/06 23:54:24    188s]   VERIFY DRC ...... Sub-Area : 16 complete 0 Viols.
+[12/06 23:54:24    188s]   VERIFY DRC ...... Sub-Area: {0.000 493.120 246.560 739.680} 17 of 64
+[12/06 23:54:25    188s]   VERIFY DRC ...... Sub-Area : 17 complete 8 Viols.
+[12/06 23:54:25    188s]   VERIFY DRC ...... Sub-Area: {246.560 493.120 493.120 739.680} 18 of 64
+[12/06 23:54:25    188s]   VERIFY DRC ...... Sub-Area : 18 complete 0 Viols.
+[12/06 23:54:25    188s]   VERIFY DRC ...... Sub-Area: {493.120 493.120 739.680 739.680} 19 of 64
+[12/06 23:54:25    189s]   VERIFY DRC ...... Sub-Area : 19 complete 0 Viols.
+[12/06 23:54:25    189s]   VERIFY DRC ...... Sub-Area: {739.680 493.120 986.240 739.680} 20 of 64
+[12/06 23:54:26    189s]   VERIFY DRC ...... Sub-Area : 20 complete 0 Viols.
+[12/06 23:54:26    189s]   VERIFY DRC ...... Sub-Area: {986.240 493.120 1232.800 739.680} 21 of 64
+[12/06 23:54:26    190s]   VERIFY DRC ...... Sub-Area : 21 complete 0 Viols.
+[12/06 23:54:26    190s]   VERIFY DRC ...... Sub-Area: {1232.800 493.120 1479.360 739.680} 22 of 64
+[12/06 23:54:27    190s]   VERIFY DRC ...... Sub-Area : 22 complete 1 Viols.
+[12/06 23:54:27    190s]   VERIFY DRC ...... Sub-Area: {1479.360 493.120 1725.920 739.680} 23 of 64
+[12/06 23:54:27    190s]   VERIFY DRC ...... Sub-Area : 23 complete 0 Viols.
+[12/06 23:54:27    190s]   VERIFY DRC ...... Sub-Area: {1725.920 493.120 1965.000 739.680} 24 of 64
+[12/06 23:54:27    191s]   VERIFY DRC ...... Sub-Area : 24 complete 0 Viols.
+[12/06 23:54:27    191s]   VERIFY DRC ...... Sub-Area: {0.000 739.680 246.560 986.240} 25 of 64
+[12/06 23:54:27    191s]   VERIFY DRC ...... Sub-Area : 25 complete 16 Viols.
+[12/06 23:54:27    191s]   VERIFY DRC ...... Sub-Area: {246.560 739.680 493.120 986.240} 26 of 64
+[12/06 23:54:28    191s]   VERIFY DRC ...... Sub-Area : 26 complete 0 Viols.
+[12/06 23:54:28    191s]   VERIFY DRC ...... Sub-Area: {493.120 739.680 739.680 986.240} 27 of 64
+[12/06 23:54:28    192s]   VERIFY DRC ...... Sub-Area : 27 complete 0 Viols.
+[12/06 23:54:28    192s]   VERIFY DRC ...... Sub-Area: {739.680 739.680 986.240 986.240} 28 of 64
+[12/06 23:54:29    192s]   VERIFY DRC ...... Sub-Area : 28 complete 0 Viols.
+[12/06 23:54:29    192s]   VERIFY DRC ...... Sub-Area: {986.240 739.680 1232.800 986.240} 29 of 64
+[12/06 23:54:29    193s]   VERIFY DRC ...... Sub-Area : 29 complete 4 Viols.
+[12/06 23:54:29    193s]   VERIFY DRC ...... Sub-Area: {1232.800 739.680 1479.360 986.240} 30 of 64
+[12/06 23:54:30    193s]   VERIFY DRC ...... Sub-Area : 30 complete 0 Viols.
+[12/06 23:54:30    193s]   VERIFY DRC ...... Sub-Area: {1479.360 739.680 1725.920 986.240} 31 of 64
+[12/06 23:54:30    194s]   VERIFY DRC ...... Sub-Area : 31 complete 0 Viols.
+[12/06 23:54:30    194s]   VERIFY DRC ...... Sub-Area: {1725.920 739.680 1965.000 986.240} 32 of 64
+[12/06 23:54:31    194s]   VERIFY DRC ...... Sub-Area : 32 complete 3 Viols.
+[12/06 23:54:31    194s]   VERIFY DRC ...... Sub-Area: {0.000 986.240 246.560 1232.800} 33 of 64
+[12/06 23:54:31    194s]   VERIFY DRC ...... Sub-Area : 33 complete 3 Viols.
+[12/06 23:54:31    194s]   VERIFY DRC ...... Sub-Area: {246.560 986.240 493.120 1232.800} 34 of 64
+[12/06 23:54:31    194s]   VERIFY DRC ...... Sub-Area : 34 complete 0 Viols.
+[12/06 23:54:31    194s]   VERIFY DRC ...... Sub-Area: {493.120 986.240 739.680 1232.800} 35 of 64
+[12/06 23:54:32    195s]   VERIFY DRC ...... Sub-Area : 35 complete 0 Viols.
+[12/06 23:54:32    195s]   VERIFY DRC ...... Sub-Area: {739.680 986.240 986.240 1232.800} 36 of 64
+[12/06 23:54:32    195s]   VERIFY DRC ...... Sub-Area : 36 complete 0 Viols.
+[12/06 23:54:32    195s]   VERIFY DRC ...... Sub-Area: {986.240 986.240 1232.800 1232.800} 37 of 64
+[12/06 23:54:33    196s]   VERIFY DRC ...... Sub-Area : 37 complete 0 Viols.
+[12/06 23:54:33    196s]   VERIFY DRC ...... Sub-Area: {1232.800 986.240 1479.360 1232.800} 38 of 64
+[12/06 23:54:33    196s]   VERIFY DRC ...... Sub-Area : 38 complete 0 Viols.
+[12/06 23:54:33    196s]   VERIFY DRC ...... Sub-Area: {1479.360 986.240 1725.920 1232.800} 39 of 64
+[12/06 23:54:34    197s]   VERIFY DRC ...... Sub-Area : 39 complete 0 Viols.
+[12/06 23:54:34    197s]   VERIFY DRC ...... Sub-Area: {1725.920 986.240 1965.000 1232.800} 40 of 64
+[12/06 23:54:34    197s]   VERIFY DRC ...... Sub-Area : 40 complete 0 Viols.
+[12/06 23:54:34    197s]   VERIFY DRC ...... Sub-Area: {0.000 1232.800 246.560 1479.360} 41 of 64
+[12/06 23:54:34    197s]   VERIFY DRC ...... Sub-Area : 41 complete 0 Viols.
+[12/06 23:54:34    197s]   VERIFY DRC ...... Sub-Area: {246.560 1232.800 493.120 1479.360} 42 of 64
+[12/06 23:54:34    198s]   VERIFY DRC ...... Sub-Area : 42 complete 0 Viols.
+[12/06 23:54:34    198s]   VERIFY DRC ...... Sub-Area: {493.120 1232.800 739.680 1479.360} 43 of 64
+[12/06 23:54:35    198s]   VERIFY DRC ...... Sub-Area : 43 complete 0 Viols.
+[12/06 23:54:35    198s]   VERIFY DRC ...... Sub-Area: {739.680 1232.800 986.240 1479.360} 44 of 64
+[12/06 23:54:35    199s]   VERIFY DRC ...... Sub-Area : 44 complete 0 Viols.
+[12/06 23:54:35    199s]   VERIFY DRC ...... Sub-Area: {986.240 1232.800 1232.800 1479.360} 45 of 64
+[12/06 23:54:36    199s]   VERIFY DRC ...... Sub-Area : 45 complete 0 Viols.
+[12/06 23:54:36    199s]   VERIFY DRC ...... Sub-Area: {1232.800 1232.800 1479.360 1479.360} 46 of 64
+[12/06 23:54:36    200s]   VERIFY DRC ...... Sub-Area : 46 complete 0 Viols.
+[12/06 23:54:36    200s]   VERIFY DRC ...... Sub-Area: {1479.360 1232.800 1725.920 1479.360} 47 of 64
+[12/06 23:54:37    200s]   VERIFY DRC ...... Sub-Area : 47 complete 0 Viols.
+[12/06 23:54:37    200s]   VERIFY DRC ...... Sub-Area: {1725.920 1232.800 1965.000 1479.360} 48 of 64
+[12/06 23:54:37    200s]   VERIFY DRC ...... Sub-Area : 48 complete 0 Viols.
+[12/06 23:54:37    200s]   VERIFY DRC ...... Sub-Area: {0.000 1479.360 246.560 1725.920} 49 of 64
+[12/06 23:54:37    200s]   VERIFY DRC ...... Sub-Area : 49 complete 0 Viols.
+[12/06 23:54:37    200s]   VERIFY DRC ...... Sub-Area: {246.560 1479.360 493.120 1725.920} 50 of 64
+[12/06 23:54:37    200s]   VERIFY DRC ...... Sub-Area : 50 complete 0 Viols.
+[12/06 23:54:37    200s]   VERIFY DRC ...... Sub-Area: {493.120 1479.360 739.680 1725.920} 51 of 64
+[12/06 23:54:38    201s]   VERIFY DRC ...... Sub-Area : 51 complete 0 Viols.
+[12/06 23:54:38    201s]   VERIFY DRC ...... Sub-Area: {739.680 1479.360 986.240 1725.920} 52 of 64
+[12/06 23:54:38    201s]   VERIFY DRC ...... Sub-Area : 52 complete 0 Viols.
+[12/06 23:54:38    201s]   VERIFY DRC ...... Sub-Area: {986.240 1479.360 1232.800 1725.920} 53 of 64
+[12/06 23:54:38    202s]   VERIFY DRC ...... Sub-Area : 53 complete 0 Viols.
+[12/06 23:54:38    202s]   VERIFY DRC ...... Sub-Area: {1232.800 1479.360 1479.360 1725.920} 54 of 64
+[12/06 23:54:38    202s]   VERIFY DRC ...... Sub-Area : 54 complete 0 Viols.
+[12/06 23:54:38    202s]   VERIFY DRC ...... Sub-Area: {1479.360 1479.360 1725.920 1725.920} 55 of 64
+[12/06 23:54:38    202s]   VERIFY DRC ...... Sub-Area : 55 complete 0 Viols.
+[12/06 23:54:38    202s]   VERIFY DRC ...... Sub-Area: {1725.920 1479.360 1965.000 1725.920} 56 of 64
+[12/06 23:54:38    202s]   VERIFY DRC ...... Sub-Area : 56 complete 0 Viols.
+[12/06 23:54:38    202s]   VERIFY DRC ...... Sub-Area: {0.000 1725.920 246.560 1965.000} 57 of 64
+[12/06 23:54:38    202s]   VERIFY DRC ...... Sub-Area : 57 complete 0 Viols.
+[12/06 23:54:38    202s]   VERIFY DRC ...... Sub-Area: {246.560 1725.920 493.120 1965.000} 58 of 64
+[12/06 23:54:38    202s]   VERIFY DRC ...... Sub-Area : 58 complete 0 Viols.
+[12/06 23:54:38    202s]   VERIFY DRC ...... Sub-Area: {493.120 1725.920 739.680 1965.000} 59 of 64
+[12/06 23:54:39    202s]   VERIFY DRC ...... Sub-Area : 59 complete 0 Viols.
+[12/06 23:54:39    202s]   VERIFY DRC ...... Sub-Area: {739.680 1725.920 986.240 1965.000} 60 of 64
+[12/06 23:54:39    202s]   VERIFY DRC ...... Sub-Area : 60 complete 3 Viols.
+[12/06 23:54:39    202s]   VERIFY DRC ...... Sub-Area: {986.240 1725.920 1232.800 1965.000} 61 of 64
+[12/06 23:54:39    202s]   VERIFY DRC ...... Sub-Area : 61 complete 0 Viols.
+[12/06 23:54:39    202s]   VERIFY DRC ...... Sub-Area: {1232.800 1725.920 1479.360 1965.000} 62 of 64
+[12/06 23:54:39    202s]   VERIFY DRC ...... Sub-Area : 62 complete 0 Viols.
+[12/06 23:54:39    202s]   VERIFY DRC ...... Sub-Area: {1479.360 1725.920 1725.920 1965.000} 63 of 64
+[12/06 23:54:39    202s]   VERIFY DRC ...... Sub-Area : 63 complete 0 Viols.
+[12/06 23:54:39    202s]   VERIFY DRC ...... Sub-Area: {1725.920 1725.920 1965.000 1965.000} 64 of 64
+[12/06 23:54:39    202s]   VERIFY DRC ...... Sub-Area : 64 complete 0 Viols.
+[12/06 23:54:39    202s] 
+[12/06 23:54:39    202s]   Verification Complete : 44 Viols.
+[12/06 23:54:39    202s] 
+[12/06 23:54:39    202s] **WARN: (IMPTCM-70):	Option "-droute_vio_display_type_num" for command getNanoRouteMode is obsolete and has been replaced by "-drouteVioDisplayTypeNum". The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, update your script to use "-drouteVioDisplayTypeNum".
+[12/06 23:54:39    202s]  Violation Summary By Layer and Type:
+[12/06 23:54:39    202s] 
+[12/06 23:54:39    202s] 	          Short   MetSpc   Totals
+[12/06 23:54:39    202s] 	METAL1        1        9       10
+[12/06 23:54:39    202s] 	METAL2       28        6       34
+[12/06 23:54:39    202s] 	Totals       29       15       44
+[12/06 23:54:39    202s] 
+[12/06 23:54:39    202s]  *** End Verify DRC (CPU: 0:00:18.2  ELAPSED TIME: 19.00  MEM: 272.1M) ***
+[12/06 23:54:39    202s] 
+[12/06 23:54:39    202s] 1
+[12/06 23:54:39    202s] @innovus 5> check_drc -out_file reports/check_drc_eco.rpt
+#-check_same_via_cell true               # bool, default=false, user setting
+[12/06 23:55:51    209s] #-report reports/check_drc_eco.rpt       # string, default="", user setting
+[12/06 23:55:51    209s]  *** Starting Verify DRC (MEM: 2373.9) ***
+[12/06 23:55:51    209s] 
+[12/06 23:55:51    209s]   VERIFY DRC ...... Starting Verification
+[12/06 23:55:51    209s]   VERIFY DRC ...... Initializing
+[12/06 23:55:51    209s]   VERIFY DRC ...... Deleting Existing Violations
+[12/06 23:55:51    209s]   VERIFY DRC ...... Creating Sub-Areas
+[12/06 23:55:51    209s]   VERIFY DRC ...... Using new threading
+[12/06 23:55:51    209s]   VERIFY DRC ...... Sub-Area: {0.000 0.000 246.560 246.560} 1 of 64
+[12/06 23:55:51    209s]   VERIFY DRC ...... Sub-Area : 1 complete 0 Viols.
+[12/06 23:55:51    209s]   VERIFY DRC ...... Sub-Area: {246.560 0.000 493.120 246.560} 2 of 64
+[12/06 23:55:51    209s]   VERIFY DRC ...... Sub-Area : 2 complete 0 Viols.
+[12/06 23:55:51    209s]   VERIFY DRC ...... Sub-Area: {493.120 0.000 739.680 246.560} 3 of 64
+[12/06 23:55:51    209s]   VERIFY DRC ...... Sub-Area : 3 complete 0 Viols.
+[12/06 23:55:51    209s]   VERIFY DRC ...... Sub-Area: {739.680 0.000 986.240 246.560} 4 of 64
+[12/06 23:55:51    209s]   VERIFY DRC ...... Sub-Area : 4 complete 3 Viols.
+[12/06 23:55:52    209s]   VERIFY DRC ...... Sub-Area: {986.240 0.000 1232.800 246.560} 5 of 64
+[12/06 23:55:52    209s]   VERIFY DRC ...... Sub-Area : 5 complete 0 Viols.
+[12/06 23:55:52    209s]   VERIFY DRC ...... Sub-Area: {1232.800 0.000 1479.360 246.560} 6 of 64
+[12/06 23:55:52    210s]   VERIFY DRC ...... Sub-Area : 6 complete 0 Viols.
+[12/06 23:55:52    210s]   VERIFY DRC ...... Sub-Area: {1479.360 0.000 1725.920 246.560} 7 of 64
+[12/06 23:55:52    210s]   VERIFY DRC ...... Sub-Area : 7 complete 0 Viols.
+[12/06 23:55:52    210s]   VERIFY DRC ...... Sub-Area: {1725.920 0.000 1965.000 246.560} 8 of 64
+[12/06 23:55:52    210s]   VERIFY DRC ...... Sub-Area : 8 complete 0 Viols.
+[12/06 23:55:52    210s]   VERIFY DRC ...... Sub-Area: {0.000 246.560 246.560 493.120} 9 of 64
+[12/06 23:55:52    210s]   VERIFY DRC ...... Sub-Area : 9 complete 2 Viols.
+[12/06 23:55:52    210s]   VERIFY DRC ...... Sub-Area: {246.560 246.560 493.120 493.120} 10 of 64
+[12/06 23:55:53    210s]   VERIFY DRC ...... Sub-Area : 10 complete 0 Viols.
+[12/06 23:55:53    210s]   VERIFY DRC ...... Sub-Area: {493.120 246.560 739.680 493.120} 11 of 64
+[12/06 23:55:53    211s]   VERIFY DRC ...... Sub-Area : 11 complete 0 Viols.
+[12/06 23:55:53    211s]   VERIFY DRC ...... Sub-Area: {739.680 246.560 986.240 493.120} 12 of 64
+[12/06 23:55:53    211s]   VERIFY DRC ...... Sub-Area : 12 complete 0 Viols.
+[12/06 23:55:53    211s]   VERIFY DRC ...... Sub-Area: {986.240 246.560 1232.800 493.120} 13 of 64
+[12/06 23:55:54    212s]   VERIFY DRC ...... Sub-Area : 13 complete 1 Viols.
+[12/06 23:55:54    212s]   VERIFY DRC ...... Sub-Area: {1232.800 246.560 1479.360 493.120} 14 of 64
+[12/06 23:55:54    212s]   VERIFY DRC ...... Sub-Area : 14 complete 0 Viols.
+[12/06 23:55:54    212s]   VERIFY DRC ...... Sub-Area: {1479.360 246.560 1725.920 493.120} 15 of 64
+[12/06 23:55:55    213s]   VERIFY DRC ...... Sub-Area : 15 complete 0 Viols.
+[12/06 23:55:55    213s]   VERIFY DRC ...... Sub-Area: {1725.920 246.560 1965.000 493.120} 16 of 64
+[12/06 23:55:55    213s]   VERIFY DRC ...... Sub-Area : 16 complete 0 Viols.
+[12/06 23:55:55    213s]   VERIFY DRC ...... Sub-Area: {0.000 493.120 246.560 739.680} 17 of 64
+[12/06 23:55:55    213s]   VERIFY DRC ...... Sub-Area : 17 complete 8 Viols.
+[12/06 23:55:55    213s]   VERIFY DRC ...... Sub-Area: {246.560 493.120 493.120 739.680} 18 of 64
+[12/06 23:55:56    213s]   VERIFY DRC ...... Sub-Area : 18 complete 0 Viols.
+[12/06 23:55:56    213s]   VERIFY DRC ...... Sub-Area: {493.120 493.120 739.680 739.680} 19 of 64
+[12/06 23:55:56    214s]   VERIFY DRC ...... Sub-Area : 19 complete 0 Viols.
+[12/06 23:55:56    214s]   VERIFY DRC ...... Sub-Area: {739.680 493.120 986.240 739.680} 20 of 64
+[12/06 23:55:56    214s]   VERIFY DRC ...... Sub-Area : 20 complete 0 Viols.
+[12/06 23:55:56    214s]   VERIFY DRC ...... Sub-Area: {986.240 493.120 1232.800 739.680} 21 of 64
+[12/06 23:55:57    215s]   VERIFY DRC ...... Sub-Area : 21 complete 0 Viols.
+[12/06 23:55:57    215s]   VERIFY DRC ...... Sub-Area: {1232.800 493.120 1479.360 739.680} 22 of 64
+[12/06 23:55:57    215s]   VERIFY DRC ...... Sub-Area : 22 complete 1 Viols.
+[12/06 23:55:57    215s]   VERIFY DRC ...... Sub-Area: {1479.360 493.120 1725.920 739.680} 23 of 64
+[12/06 23:55:58    216s]   VERIFY DRC ...... Sub-Area : 23 complete 0 Viols.
+[12/06 23:55:58    216s]   VERIFY DRC ...... Sub-Area: {1725.920 493.120 1965.000 739.680} 24 of 64
+[12/06 23:55:58    216s]   VERIFY DRC ...... Sub-Area : 24 complete 0 Viols.
+[12/06 23:55:58    216s]   VERIFY DRC ...... Sub-Area: {0.000 739.680 246.560 986.240} 25 of 64
+[12/06 23:55:58    216s]   VERIFY DRC ...... Sub-Area : 25 complete 16 Viols.
+[12/06 23:55:58    216s]   VERIFY DRC ...... Sub-Area: {246.560 739.680 493.120 986.240} 26 of 64
+[12/06 23:55:59    216s]   VERIFY DRC ...... Sub-Area : 26 complete 0 Viols.
+[12/06 23:55:59    216s]   VERIFY DRC ...... Sub-Area: {493.120 739.680 739.680 986.240} 27 of 64
+[12/06 23:55:59    217s]   VERIFY DRC ...... Sub-Area : 27 complete 0 Viols.
+[12/06 23:55:59    217s]   VERIFY DRC ...... Sub-Area: {739.680 739.680 986.240 986.240} 28 of 64
+[12/06 23:55:59    217s]   VERIFY DRC ...... Sub-Area : 28 complete 0 Viols.
+[12/06 23:55:59    217s]   VERIFY DRC ...... Sub-Area: {986.240 739.680 1232.800 986.240} 29 of 64
+[12/06 23:56:00    218s]   VERIFY DRC ...... Sub-Area : 29 complete 4 Viols.
+[12/06 23:56:00    218s]   VERIFY DRC ...... Sub-Area: {1232.800 739.680 1479.360 986.240} 30 of 64
+[12/06 23:56:00    218s]   VERIFY DRC ...... Sub-Area : 30 complete 0 Viols.
+[12/06 23:56:00    218s]   VERIFY DRC ...... Sub-Area: {1479.360 739.680 1725.920 986.240} 31 of 64
+[12/06 23:56:01    219s]   VERIFY DRC ...... Sub-Area : 31 complete 0 Viols.
+[12/06 23:56:01    219s]   VERIFY DRC ...... Sub-Area: {1725.920 739.680 1965.000 986.240} 32 of 64
+[12/06 23:56:01    219s]   VERIFY DRC ...... Sub-Area : 32 complete 3 Viols.
+[12/06 23:56:01    219s]   VERIFY DRC ...... Sub-Area: {0.000 986.240 246.560 1232.800} 33 of 64
+[12/06 23:56:01    219s]   VERIFY DRC ...... Sub-Area : 33 complete 3 Viols.
+[12/06 23:56:01    219s]   VERIFY DRC ...... Sub-Area: {246.560 986.240 493.120 1232.800} 34 of 64
+[12/06 23:56:02    220s]   VERIFY DRC ...... Sub-Area : 34 complete 0 Viols.
+[12/06 23:56:02    220s]   VERIFY DRC ...... Sub-Area: {493.120 986.240 739.680 1232.800} 35 of 64
+[12/06 23:56:02    220s]   VERIFY DRC ...... Sub-Area : 35 complete 0 Viols.
+[12/06 23:56:02    220s]   VERIFY DRC ...... Sub-Area: {739.680 986.240 986.240 1232.800} 36 of 64
+[12/06 23:56:03    221s]   VERIFY DRC ...... Sub-Area : 36 complete 0 Viols.
+[12/06 23:56:03    221s]   VERIFY DRC ...... Sub-Area: {986.240 986.240 1232.800 1232.800} 37 of 64
+[12/06 23:56:03    221s]   VERIFY DRC ...... Sub-Area : 37 complete 0 Viols.
+[12/06 23:56:03    221s]   VERIFY DRC ...... Sub-Area: {1232.800 986.240 1479.360 1232.800} 38 of 64
+[12/06 23:56:04    222s]   VERIFY DRC ...... Sub-Area : 38 complete 0 Viols.
+[12/06 23:56:04    222s]   VERIFY DRC ...... Sub-Area: {1479.360 986.240 1725.920 1232.800} 39 of 64
+[12/06 23:56:04    222s]   VERIFY DRC ...... Sub-Area : 39 complete 0 Viols.
+[12/06 23:56:04    222s]   VERIFY DRC ...... Sub-Area: {1725.920 986.240 1965.000 1232.800} 40 of 64
+[12/06 23:56:04    222s]   VERIFY DRC ...... Sub-Area : 40 complete 0 Viols.
+[12/06 23:56:04    222s]   VERIFY DRC ...... Sub-Area: {0.000 1232.800 246.560 1479.360} 41 of 64
+[12/06 23:56:05    222s]   VERIFY DRC ...... Sub-Area : 41 complete 0 Viols.
+[12/06 23:56:05    222s]   VERIFY DRC ...... Sub-Area: {246.560 1232.800 493.120 1479.360} 42 of 64
+[12/06 23:56:05    223s]   VERIFY DRC ...... Sub-Area : 42 complete 0 Viols.
+[12/06 23:56:05    223s]   VERIFY DRC ...... Sub-Area: {493.120 1232.800 739.680 1479.360} 43 of 64
+[12/06 23:56:06    223s]   VERIFY DRC ...... Sub-Area : 43 complete 0 Viols.
+[12/06 23:56:06    223s]   VERIFY DRC ...... Sub-Area: {739.680 1232.800 986.240 1479.360} 44 of 64
+[12/06 23:56:06    224s]   VERIFY DRC ...... Sub-Area : 44 complete 0 Viols.
+[12/06 23:56:06    224s]   VERIFY DRC ...... Sub-Area: {986.240 1232.800 1232.800 1479.360} 45 of 64
+[12/06 23:56:07    224s]   VERIFY DRC ...... Sub-Area : 45 complete 0 Viols.
+[12/06 23:56:07    224s]   VERIFY DRC ...... Sub-Area: {1232.800 1232.800 1479.360 1479.360} 46 of 64
+[12/06 23:56:07    225s]   VERIFY DRC ...... Sub-Area : 46 complete 0 Viols.
+[12/06 23:56:07    225s]   VERIFY DRC ...... Sub-Area: {1479.360 1232.800 1725.920 1479.360} 47 of 64
+[12/06 23:56:07    225s]   VERIFY DRC ...... Sub-Area : 47 complete 0 Viols.
+[12/06 23:56:07    225s]   VERIFY DRC ...... Sub-Area: {1725.920 1232.800 1965.000 1479.360} 48 of 64
+[12/06 23:56:08    225s]   VERIFY DRC ...... Sub-Area : 48 complete 0 Viols.
+[12/06 23:56:08    225s]   VERIFY DRC ...... Sub-Area: {0.000 1479.360 246.560 1725.920} 49 of 64
+[12/06 23:56:08    225s]   VERIFY DRC ...... Sub-Area : 49 complete 0 Viols.
+[12/06 23:56:08    225s]   VERIFY DRC ...... Sub-Area: {246.560 1479.360 493.120 1725.920} 50 of 64
+[12/06 23:56:08    226s]   VERIFY DRC ...... Sub-Area : 50 complete 0 Viols.
+[12/06 23:56:08    226s]   VERIFY DRC ...... Sub-Area: {493.120 1479.360 739.680 1725.920} 51 of 64
+[12/06 23:56:08    226s]   VERIFY DRC ...... Sub-Area : 51 complete 0 Viols.
+[12/06 23:56:08    226s]   VERIFY DRC ...... Sub-Area: {739.680 1479.360 986.240 1725.920} 52 of 64
+[12/06 23:56:09    226s]   VERIFY DRC ...... Sub-Area : 52 complete 0 Viols.
+[12/06 23:56:09    226s]   VERIFY DRC ...... Sub-Area: {986.240 1479.360 1232.800 1725.920} 53 of 64
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area : 53 complete 0 Viols.
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area: {1232.800 1479.360 1479.360 1725.920} 54 of 64
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area : 54 complete 0 Viols.
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area: {1479.360 1479.360 1725.920 1725.920} 55 of 64
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area : 55 complete 0 Viols.
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area: {1725.920 1479.360 1965.000 1725.920} 56 of 64
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area : 56 complete 0 Viols.
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area: {0.000 1725.920 246.560 1965.000} 57 of 64
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area : 57 complete 0 Viols.
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area: {246.560 1725.920 493.120 1965.000} 58 of 64
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area : 58 complete 0 Viols.
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area: {493.120 1725.920 739.680 1965.000} 59 of 64
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area : 59 complete 0 Viols.
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area: {739.680 1725.920 986.240 1965.000} 60 of 64
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area : 60 complete 3 Viols.
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area: {986.240 1725.920 1232.800 1965.000} 61 of 64
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area : 61 complete 0 Viols.
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area: {1232.800 1725.920 1479.360 1965.000} 62 of 64
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area : 62 complete 0 Viols.
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area: {1479.360 1725.920 1725.920 1965.000} 63 of 64
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area : 63 complete 0 Viols.
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area: {1725.920 1725.920 1965.000 1965.000} 64 of 64
+[12/06 23:56:09    227s]   VERIFY DRC ...... Sub-Area : 64 complete 0 Viols.
+[12/06 23:56:09    227s] 
+[12/06 23:56:09    227s]   Verification Complete : 44 Viols.
+[12/06 23:56:09    227s] 
+[12/06 23:56:09    227s] **WARN: (IMPTCM-70):	Option "-droute_vio_display_type_num" for command getNanoRouteMode is obsolete and has been replaced by "-drouteVioDisplayTypeNum". The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, update your script to use "-drouteVioDisplayTypeNum".
+[12/06 23:56:09    227s]  Violation Summary By Layer and Type:
+[12/06 23:56:09    227s] 
+[12/06 23:56:09    227s] 	          Short   MetSpc   Totals
+[12/06 23:56:09    227s] 	METAL1        1        9       10
+[12/06 23:56:09    227s] 	METAL2       28        6       34
+[12/06 23:56:09    227s] 	Totals       29       15       44
+[12/06 23:56:09    227s] 
+[12/06 23:56:09    227s]  *** End Verify DRC (CPU: 0:00:18.4  ELAPSED TIME: 18.00  MEM: 264.1M) ***
+[12/06 23:56:09    227s] 
+[12/06 23:56:09    227s] 1
+[12/06 23:56:09    227s] @innovus 6> write_db out/final_route_eco.db
+
+[12/06 23:56:16    228s] report_message: '-start_cmd/-end_cmd' can not be nested. Interior calls do nothing. Ignore.
+[12/06 23:56:16    228s] #% Begin save design ... (date=12/06 23:56:16, mem=1665.7M)
+[12/06 23:56:16    228s] % Begin Save ccopt configuration ... (date=12/06 23:56:16, mem=1665.7M)
+[12/06 23:56:17    229s] % End Save ccopt configuration ... (date=12/06 23:56:17, total cpu=0:00:00.6, real=0:00:01.0, peak res=1667.5M, current mem=1667.5M)
+[12/06 23:56:17    229s] % Begin Save netlist data ... (date=12/06 23:56:17, mem=1667.6M)
+[12/06 23:56:17    229s] Writing Binary DB to out/final_route_eco.db/chip.v.bin in single-threaded mode...
+[12/06 23:56:17    229s] % End Save netlist data ... (date=12/06 23:56:17, total cpu=0:00:00.1, real=0:00:00.0, peak res=1667.6M, current mem=1664.7M)
+[12/06 23:56:17    229s] Saving symbol-table file ...
+[12/06 23:56:17    229s] Saving congestion map file out/final_route_eco.db/chip.route.congmap.gz ...
+[12/06 23:56:18    229s] % Begin Save AAE data ... (date=12/06 23:56:18, mem=1665.9M)
+[12/06 23:56:18    229s] Saving AAE Data ...
+[12/06 23:56:18    229s] % End Save AAE data ... (date=12/06 23:56:18, total cpu=0:00:00.0, real=0:00:00.0, peak res=1665.9M, current mem=1665.9M)
+[12/06 23:56:18    230s] Saving preference file out/final_route_eco.db/gui.pref.tcl ...
+[12/06 23:56:19    230s] Saving mode setting ...
+[12/06 23:56:19    230s] Saving root attributes to be loaded post write_db ...
+[12/06 23:56:20    231s] Saving global file ...
+[12/06 23:56:20    231s] Saving root attributes to be loaded previous write_db ...
+[12/06 23:56:21    232s] % Begin Save floorplan data ... (date=12/06 23:56:21, mem=1693.0M)
+[12/06 23:56:21    232s] Saving floorplan file ...
+[12/06 23:56:21    232s] Convert 0 swires and 0 svias from compressed groups
+[12/06 23:56:21    232s] % End Save floorplan data ... (date=12/06 23:56:21, total cpu=0:00:00.2, real=0:00:00.0, peak res=1693.4M, current mem=1693.4M)
+[12/06 23:56:21    232s] Saving PG file out/final_route_eco.db/chip.pg.gz, version#2, (Created by Innovus v21.19-s058_1 on Sun Dec  6 23:56:21 2026)
+[12/06 23:56:21    232s] *** Completed savePGFile (cpu=0:00:00.1 real=0:00:00.0 mem=2129.3M) ***
+[12/06 23:56:21    232s] Saving Drc markers ...
+[12/06 23:56:21    232s] ... 78 markers are saved ...
+[12/06 23:56:21    232s] ... 76 geometry drc markers are saved ...
+[12/06 23:56:21    232s] ... 0 antenna drc markers are saved ...
+[12/06 23:56:21    232s] % Begin Save placement data ... (date=12/06 23:56:21, mem=1692.3M)
+[12/06 23:56:21    232s] ** Saving stdCellPlacement_binary (version# 2) ...
+[12/06 23:56:21    232s] Save Adaptive View Pruning View Names to Binary file
+[12/06 23:56:21    232s] *** Completed savePlace (cpu=0:00:00.1 real=0:00:00.0 mem=2130.3M) ***
+[12/06 23:56:21    232s] % End Save placement data ... (date=12/06 23:56:21, total cpu=0:00:00.1, real=0:00:00.0, peak res=1692.4M, current mem=1692.4M)
+[12/06 23:56:21    232s] % Begin Save routing data ... (date=12/06 23:56:21, mem=1692.4M)
+[12/06 23:56:21    232s] Saving route file ...
+[12/06 23:56:22    233s] *** Completed saveRoute (cpu=0:00:00.6 real=0:00:01.0 mem=2127.3M) ***
+[12/06 23:56:22    233s] % End Save routing data ... (date=12/06 23:56:22, total cpu=0:00:00.6, real=0:00:01.0, peak res=1692.4M, current mem=1692.4M)
+[12/06 23:56:22    233s] Saving property file out/final_route_eco.db/chip.prop
+[12/06 23:56:22    233s] *** Completed saveProperty (cpu=0:00:00.1 real=0:00:00.0 mem=2130.3M) ***
+[12/06 23:56:23    233s] #Saving pin access data to file out/final_route_eco.db/chip.apa ...
+[12/06 23:56:23    234s] #
+[12/06 23:56:23    234s] Saving preRoute extracted patterns in file 'out/final_route_eco.db/chip.techData.gz' ...
+[12/06 23:56:23    234s] Saving preRoute extraction data in directory 'out/final_route_eco.db/extraction/' ...
+[12/06 23:56:23    234s] Checksum of RCGrid density data::72
+[12/06 23:56:23    234s] % Begin Save power constraints data ... (date=12/06 23:56:23, mem=1693.4M)
+[12/06 23:56:23    234s] % End Save power constraints data ... (date=12/06 23:56:23, total cpu=0:00:00.0, real=0:00:00.0, peak res=1693.5M, current mem=1693.5M)
+[12/06 23:56:23    234s] Generated self-contained design final_route_eco.db
+[12/06 23:56:23    234s] #% End save design ... (date=12/06 23:56:23, total cpu=0:00:05.9, real=0:00:07.0, peak res=1694.5M, current mem=1694.5M)
+[12/06 23:56:23    234s] report_message: '-start_cmd/-end_cmd' can not be nested. Interior calls do nothing. Ignore.
+[12/06 23:56:23    234s] *** Message Summary: 0 warning(s), 0 error(s)
+[12/06 23:56:23    234s] 
+[12/06 23:56:23    234s] 0
+[12/06 23:56:23    234s] @innovus 7> exit
+
+[12/06 23:56:27    234s] *** Memory Usage v#1 (Current mem = 2189.617M, initial mem = 494.113M) ***
+[12/06 23:56:27    234s] 
+[12/06 23:56:27    234s] *** Summary of all messages that are not suppressed in this session:
+[12/06 23:56:27    234s] Severity  ID               Count  Summary                                  
+[12/06 23:56:27    234s] WARNING   IMPLF-58            41  MACRO '%s' has been found in the databas...
+[12/06 23:56:27    234s] WARNING   IMPLF-61             1  %d duplicated MACRO definitions have bee...
+[12/06 23:56:27    234s] WARNING   IMPLF-200            5  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[12/06 23:56:27    234s] WARNING   IMPFP-3392          63  IO inst %s not found.                    
+[12/06 23:56:27    234s] WARNING   IMPFP-3961          12  The techSite '%s' has no related standar...
+[12/06 23:56:27    234s] WARNING   IMPDBTCL-321         1  The attribute '%s' still works but will ...
+[12/06 23:56:27    234s] WARNING   IMPVL-159         1120  Pin '%s' of cell '%s' is defined in LEF ...
+[12/06 23:56:27    234s] WARNING   NRDB-942             1  Reset route_design_exp_with_eco_for_shie...
+[12/06 23:56:27    234s] WARNING   NRIF-78              1  The option route_design_with_eco combine...
+[12/06 23:56:27    234s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[12/06 23:56:27    234s] WARNING   IMPTCM-70            2  Option "%s" for command %s is obsolete a...
+[12/06 23:56:27    234s] WARNING   IMPTCM-77            1  Option "%s" for command %s is obsolete a...
+[12/06 23:56:27    234s] WARNING   IMPUDM-33            4  Global variable "%s" is obsolete and wil...
+[12/06 23:56:27    234s] WARNING   TECHLIB-302         18  No function defined for cell '%s'. The c...
+[12/06 23:56:27    234s] *** Message Summary: 1271 warning(s), 0 error(s)
+[12/06 23:56:27    234s] 
+[12/06 23:56:27    234s] --- Ending "Innovus" (totcpu=0:03:55, real=0:09:31, mem=2189.6M) ---
